@@ -8,8 +8,10 @@
 - **Never in the hand-in:** the assignment PDF and the provided starter files (`fertility.py`, `REPORT_v0.md`,
   `corpus_sample/`, `bench/`); local environments and caches; the FLORES-200 tarball; `partA/data/flores200/working/`
   (rebuilt by the setup command in `README.md`).
-- **Files not taken from the source commit:** this file, and `.gitignore` (the source repository's `.gitignore` at
-  that commit with the `submission/` prefix removed, since this folder is the repository root here).
+- **Files not taken from the source commit:** this file, and `.gitignore`. `.gitignore` was generated from the source
+  repository's `.gitignore` at that commit with the `submission/` prefix removed, since this folder is the
+  repository root here. Package commit `5e7eebe` then changed the rule on its second line from `.venv/` to `.venv`, so that a
+  `.venv` directory and a `.venv` symlink are both ignored. `.cache/` remains ignored.
 - **Derived from provided materials:** `partA/experiments/` holds one-change copies of the provided `fertility.py`
   (the A2 experiments, with diffs); `partA/data/synthetic/` holds two edited copies of the Hindi sample; the
   E-004 files in `reports/human_review/` quote the 20 sample sentences.
