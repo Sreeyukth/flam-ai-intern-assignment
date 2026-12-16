@@ -1,5 +1,5 @@
 # environments and caches (reproducible from requirements.lock / downloads)
-.venv/
+.venv
 .cache/
 __pycache__/
 .pytest_cache/
