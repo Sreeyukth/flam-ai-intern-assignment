@@ -5054,3 +5054,13 @@ have run.
 ### Limitations
 The tiktoken download was not exercised; the command was checked offline against the cache file names (SHA-1
 of the URLs) and tiktoken's own hash check.
+
+## PROC-011: Defence checklist left out of the hand-in (2026-12-16, hand-in package)
+
+After the final submission audit, the user decided to remove `reports/defense_checklist.md`, their own preparation
+sheet for the live defence, from this hand-in package. It is kept unchanged in the working repository (branch
+`experiment/indicbert`, `submission/reports/defense_checklist.md`). The PROC-007 table above still names it in rows
+D1, D2, D3–D9 and D10; those rows are left as written. The D1 pasted-text snippet and the D2 copy-and-edit commands
+were only in the checklist and are not in this package; the numbers it summarised are in `partB/answers.md` and
+the ledger rows named in those rows. No result, evidence status or caveat changed. With this entry and the removal,
+`NOTEBOOK.md` and the file list no longer match the source commit named in `PROVENANCE.md` exactly.
