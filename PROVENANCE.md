@@ -8,7 +8,10 @@
 - **Never in the hand-in:** the assignment PDF and the provided starter files (`fertility.py`, `REPORT_v0.md`,
   `corpus_sample/`, `bench/`); local environments and caches; the FLORES-200 tarball; `partA/data/flores200/working/`
   (rebuilt by the setup command in `README.md`).
-- **Files not taken from the source commit:** this file, and `.gitignore`. `.gitignore` was generated from the source
+- **Files that differ from the source commit:** this file, `.gitignore` and `NOTEBOOK.md`; `reports/defense_checklist.md`
+  is in the source commit but not here. Package commit `4b7dc5c` removed the checklist (the user's own preparation
+  sheet for the live defence) and appended one entry, PROC-011, to the end of `NOTEBOOK.md` to record the removal;
+  the rest of `NOTEBOOK.md` is unchanged from the source commit. `.gitignore` was generated from the source
   repository's `.gitignore` at that commit with the `submission/` prefix removed, since this folder is the
   repository root here. Package commit `5e7eebe` then changed the rule on its second line from `.venv/` to `.venv`, so that a
   `.venv` directory and a `.venv` symlink are both ignored. `.cache/` remains ignored.
