@@ -1,0 +1,719 @@
+{
+ "inputs_used": {
+  "capacity": {
+   "full_sequences": 25,
+   "kv_bytes_per_token": 114688,
+   "kv_pool_bytes": 12080000000.0,
+   "weight_bytes": 8400000000.0
+  },
+  "config": {
+   "_readme": "Every Part C input. status: GIVEN (assignment text or bench/model_spec.md), SOURCE-BACKED (primary source, see sources/S*.md), ASSUMED (our choice; sensitivity via low/medium/high), CALCULATED-INPUT (derived in prose from other inputs). Scenario keys: low = least demanding plausible value, high = most demanding. Verified results read from files, not this config: L4 KV pool and bytes/token (Part B E-046/E-047), language parity (Part A E-042).",
+   "inputs": {
+    "a100_bandwidth_gb_s": {
+     "source": "NVIDIA A100 datasheet (Jun21): 2,039 GB/s 80GB SXM; 1,935 GB/s 80GB PCIe. Form factor not given, so high uses PCIe",
+     "status": "SOURCE-BACKED (S1 \u00a71)",
+     "value": {
+      "high": 1935,
+      "low": 2039,
+      "medium": 2039
+     }
+    },
+    "a100_bf16_dense_tflops": {
+     "source": "NVIDIA A100 datasheet: BF16 Tensor Core 312 TFLOPS dense (624 only with sparsity)",
+     "status": "SOURCE-BACKED (S1 \u00a71)",
+     "value": 312
+    },
+    "a100_days": {
+     "source": "assignment Part C: one A100-80GB for 2 weeks",
+     "status": "GIVEN",
+     "value": 14
+    },
+    "a100_usable_fraction": {
+     "source": "share of wall-clock hours doing useful GPU work (setup, debugging, failed runs, idle nights excluded)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.5,
+      "low": 0.85,
+      "medium": 0.7
+     }
+    },
+    "base_weight_bytes_per_param": {
+     "source": "QLoRA: NF4 4 bits + double-quantized constants 0.127 bits = 4.127/8 B/param (low); bf16 2 B/param (medium, high)",
+     "status": "SOURCE-BACKED (S1 \u00a73)",
+     "value": {
+      "high": 2,
+      "low": 0.5159,
+      "medium": 2
+     }
+    },
+    "calibration_hours": {
+     "source": "rubric agreement with the reviewer before any scored judgment",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 2,
+      "medium": 3
+     }
+    },
+    "day1_review_hours": {
+     "source": "day-1 experiment",
+     "status": "ASSUMED (allocation choice)",
+     "value": 3
+    },
+    "duplicate_fraction": {
+     "source": "share of items repeated blind to measure test-retest consistency",
+     "status": "ASSUMED",
+     "value": 0.1
+    },
+    "epochs": {
+     "source": "passes over the SFT set",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 2,
+      "medium": 3
+     }
+    },
+    "few_shot_k": {
+     "source": "in-language casual examples in the prompt",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 0,
+      "medium": 2
+     }
+    },
+    "final_eval_hours": {
+     "source": "PLAN.md section 6",
+     "status": "ASSUMED (allocation choice)",
+     "value": 8
+    },
+    "full_ft_bytes_per_param": {
+     "source": "S1",
+     "status": "SOURCE-BACKED (S1 \u00a74, \u00a710): ZeRO 16 B/param (fp16 grads); HF memory guide 18 B/param (fp32 grads)",
+     "value": {
+      "high": 18,
+      "low": 16,
+      "medium": 16
+     }
+    },
+    "generation_batch": {
+     "source": "concurrent sequences during offline generation on the A100",
+     "status": "ASSUMED",
+     "value": {
+      "high": 16,
+      "low": 64,
+      "medium": 32
+     }
+    },
+    "generation_efficiency": {
+     "source": "achieved share of the bandwidth-bound decode ceiling",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.25,
+      "low": 0.6,
+      "medium": 0.4
+     }
+    },
+    "generation_oversample": {
+     "source": "casual candidates generated per kept pair (filtering discards the rest)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 5,
+      "low": 2,
+      "medium": 3
+     }
+    },
+    "instruction_tokens": {
+     "source": "English style instruction added to the system prompt",
+     "status": "ASSUMED",
+     "value": {
+      "high": 400,
+      "low": 100,
+      "medium": 200
+     }
+    },
+    "judgments_per_hour": {
+     "source": "blind pairwise judgment of two short replies plus a meaning-change flag",
+     "status": "ASSUMED; measured on day 1",
+     "value": {
+      "high": 30,
+      "low": 90,
+      "medium": 60
+     }
+    },
+    "l4_bandwidth_gb_s": {
+     "source": "bench/model_spec.md",
+     "status": "GIVEN (spec) / ASSUMED production GPU",
+     "value": 300
+    },
+    "l4_fp16_dense_tflops": {
+     "source": "bench/model_spec.md",
+     "status": "GIVEN (spec) / ASSUMED production GPU",
+     "value": 121
+    },
+    "live_layer_factor": {
+     "source": "Korthikanti et al. 2022 Eq. 1: s*b*h*(34 + 5as/h) bytes/layer, GPT-style layer; the 5as/h term dropped assuming FlashAttention (our inference, S1 \u00a710d). SwiGLU/GQA constants differ",
+     "status": "SOURCE-BACKED (S1 \u00a710c) with caveat",
+     "value": 34
+    },
+    "logits_bytes_per_elem": {
+     "source": "logits kept in bf16 (low) or upcast to fp32 for the loss (medium, high); tensor size is CALCULATED from shape",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 2,
+      "medium": 4
+     }
+    },
+    "lora_flops_per_param_token": {
+     "source": "forward 2N + activation-gradient backward 2N; weight gradients of frozen weights skipped. high = no saving",
+     "status": "ASSUMED (derived): PaLM App. B splits 6N as 2N forward + 4N backward (S1 \u00a77); with frozen base weights we assume the backward halves to 2N (activation gradients only). No source states the LoRA factor (S1: NOT VERIFIED)",
+     "value": {
+      "high": 6,
+      "low": 4,
+      "medium": 4
+     }
+    },
+    "lora_mlp": {
+     "source": "adapters on MLP matrices too",
+     "status": "ASSUMED",
+     "value": {
+      "high": 1,
+      "low": 0,
+      "medium": 1
+     }
+    },
+    "lora_rank": {
+     "source": "S1 (LoRA paper ranks)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 64,
+      "low": 8,
+      "medium": 16
+     }
+    },
+    "main_params": {
+     "source": "bench/model_spec.md",
+     "status": "GIVEN (spec) / ASSUMED applicable",
+     "value": 4200000000.0
+    },
+    "meaning_change_cap": {
+     "source": "maximum tolerated meaning-change rate, upper 95% bound",
+     "status": "ASSUMED (policy)",
+     "value": 0.05
+    },
+    "meaning_change_observed": {
+     "source": "share of candidate replies flagged as changing meaning",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.03,
+      "low": 0.01,
+      "medium": 0.02
+     }
+    },
+    "prefill_mfu": {
+     "source": "achieved share of L4 peak during rewriter prefill",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.3,
+      "low": 0.5,
+      "medium": 0.4
+     }
+    },
+    "prompt_tokens_per_example": {
+     "source": "user turn and template per training example",
+     "status": "ASSUMED",
+     "value": {
+      "high": 250,
+      "low": 100,
+      "medium": 150
+     }
+    },
+    "reply_english_tokens": {
+     "source": "length of one assistant reply if it were English; scaled per language by parity",
+     "status": "ASSUMED",
+     "value": {
+      "high": 350,
+      "low": 120,
+      "medium": 200
+     }
+    },
+    "reviewer_hours_per_week": {
+     "source": "assignment Part C",
+     "status": "GIVEN",
+     "value": 10
+    },
+    "reviewer_weeks_before_review": {
+     "source": "launch review is at week 3; part of week 3 may be spent preparing it",
+     "status": "ASSUMED",
+     "value": {
+      "high": 2,
+      "low": 3,
+      "medium": 2.5
+     }
+    },
+    "rewrite_instruction_tokens": {
+     "source": "rewriter instruction per call",
+     "status": "ASSUMED",
+     "value": 100
+    },
+    "rewriter_concurrent_rewrites": {
+     "source": "rewrites in flight at once; 25 = one per full main-model sequence (E-047)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 25,
+      "low": 8,
+      "medium": 16
+     }
+    },
+    "rewriter_kv_bytes_per_token": {
+     "source": "2 x layers x kv_heads x head_dim x 2 B; Gemma value is an upper bound (sliding-window layers)",
+     "status": "CALCULATED from configs (S2 \u00a72)",
+     "value": {
+      "high": 114688,
+      "low": 12288,
+      "medium": 26624
+     }
+    },
+    "rewriter_params": {
+     "source": "S2 \u00a72: low Qwen2.5-0.5B-Instruct; medium gemma-3-1b-it; high Qwen3-0.6B as stored (output layer stored separately)",
+     "status": "SOURCE-BACKED (S2: Hub metadata + config recount)",
+     "value": {
+      "high": 751632384.0,
+      "low": 494032768.0,
+      "medium": 999885952.0
+     }
+    },
+    "rewriter_parity_same_as_main": {
+     "source": "rewriter tokenizer parity taken equal to the main-model proxy parity (S2: not measured for the candidates)",
+     "status": "ASSUMED",
+     "value": 1
+    },
+    "sft_pairs": {
+     "source": "low: LIMA 1,000 (65B, English); medium: LIMA footnote 5, >=2,000 for stability at 7B; high: ~9.2k (QLoRA OASST1 9,209; AlpaGasus 9,229 kept). None measured register, a 4B model or Indic languages",
+     "status": "ASSUMED, anchored on sources (S3 \u00a71, S1 \u00a73)",
+     "value": {
+      "high": 9200,
+      "low": 1000,
+      "medium": 2000
+     }
+    },
+    "shot_english_tokens": {
+     "source": "one example exchange, English-equivalent length",
+     "status": "ASSUMED",
+     "value": {
+      "high": 200,
+      "low": 80,
+      "medium": 120
+     }
+    },
+    "target_win_rate": {
+     "source": "share of blind pairwise judgments preferring the candidate as more conversational",
+     "status": "ASSUMED effect size",
+     "value": {
+      "high": 0.6,
+      "low": 0.7,
+      "medium": 0.65
+     }
+    },
+    "tied_embeddings": {
+     "source": "spec does not say; only changes the inferred MLP width",
+     "status": "UNKNOWN -> ASSUMED",
+     "value": {
+      "high": 1,
+      "low": 0,
+      "medium": 0
+     }
+    },
+    "train_micro_batch": {
+     "source": "sequences per micro-batch",
+     "status": "ASSUMED",
+     "value": {
+      "high": 16,
+      "low": 4,
+      "medium": 8
+     }
+    },
+    "train_seq_len": {
+     "source": "padded/packed training sequence length",
+     "status": "ASSUMED",
+     "value": {
+      "high": 2048,
+      "low": 1024,
+      "medium": 1024
+     }
+    },
+    "training_mfu": {
+     "source": "S1 \u00a78",
+     "status": "ASSUMED (S1 \u00a78: reported MFU at scale 21.3-46.2%, MT-NLG on A100 30.2%; no source for a single-GPU LoRA run)",
+     "value": {
+      "high": 0.15,
+      "low": 0.45,
+      "medium": 0.3
+     }
+    },
+    "typical_request_tokens": {
+     "source": "prompt + history + reply of a typical chat request",
+     "status": "ASSUMED",
+     "value": {
+      "high": 2500,
+      "low": 1000,
+      "medium": 1500
+     }
+    }
+   },
+   "main_arch": {
+    "_status": "ASSUMED applicable: bench/model_spec.md describes the serving stack of 'our' benchmark; Part C names no model",
+    "_vocab_note": "spec says '128k'; 128000 vs 131072 changes the inferred MLP width by under 1%",
+    "d_model": 3072,
+    "head_dim": 128,
+    "kv_heads": 8,
+    "layers": 28,
+    "q_heads": 24,
+    "vocab": 128000
+   }
+  },
+  "parity": {
+   "low": {
+    "ben_Beng": 1.361305893480317,
+    "hin_Deva": 1.2465673004794364,
+    "kan_Knda": 1.3521737712403379,
+    "mar_Deva": 1.209125599295522,
+    "tam_Taml": 1.3401715534392225,
+    "tel_Telu": 1.3027950816998792
+   },
+   "medium": {
+    "ben_Beng": 1.7077363896848137,
+    "hin_Deva": 1.5720983887173,
+    "kan_Knda": 1.967997618427418,
+    "mar_Deva": 1.8125627953708183,
+    "tam_Taml": 1.9767796673240798,
+    "tel_Telu": 1.9260224016671008
+   }
+  }
+ },
+ "scenarios": {
+  "high": {
+   "a100_usable_hours": 168.0,
+   "a100_wall_hours": 336,
+   "day1_unique_per_language": 40.5,
+   "final_eval_unique_per_language": 108.0,
+   "final_eval_wilson_at_target": [
+    0.505707332338621,
+    0.6874231957120676
+   ],
+   "memory_gb": {
+    "activations_checkpointed_incl_logits": 25.83691264,
+    "full_ft_states": 75.6,
+    "full_ft_total_lower_bound": 101.43691264,
+    "inferred_d_ff": 12021.565476190477,
+    "lora_adapter_states": 2.121177024,
+    "lora_base_weights": 8.4,
+    "lora_total": 36.358089664000005,
+    "lora_trainable_params": 117843168.00000001
+   },
+   "n_needed_lower_above_half_at_target": 97,
+   "n_needed_meaning_upper_below_cap": 457,
+   "prompting": {
+    "ben_Beng": {
+     "kv_mb_per_request": 202.56069684813752,
+     "overhead_tokens": 1766.189111747851,
+     "parity_used": 1.7077363896848137,
+     "seqs_at_typical_after": 24,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.4311985136103152
+    },
+    "hin_Deva": {
+     "kv_mb_per_request": 190.11585600416777,
+     "overhead_tokens": 1657.67871097384,
+     "parity_used": 1.5720983887173,
+     "seqs_at_typical_after": 25,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.40470671654634766
+    },
+    "kan_Knda": {
+     "kv_mb_per_request": 226.43976868976296,
+     "overhead_tokens": 1974.3980947419343,
+     "parity_used": 1.967997618427418,
+     "seqs_at_typical_after": 23,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.48203078484910505
+    },
+    "mar_Deva": {
+     "kv_mb_per_request": 212.17856150039074,
+     "overhead_tokens": 1850.0502362966547,
+     "parity_used": 1.8125627953708183,
+     "seqs_at_typical_after": 24,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.45167242097086296
+    },
+    "tam_Taml": {
+     "kv_mb_per_request": 227.24552518885125,
+     "overhead_tokens": 1981.4237338592638,
+     "parity_used": 1.9767796673240798,
+     "seqs_at_typical_after": 23,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.48374602877423434
+    },
+    "tel_Telu": {
+     "kv_mb_per_request": 222.58852576191717,
+     "overhead_tokens": 1940.8179213336807,
+     "parity_used": 1.9260224016671008,
+     "seqs_at_typical_after": 23,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.47383250032560564
+    }
+   },
+   "reviewer": {
+    "repeats": 48.0,
+    "total": 480,
+    "unique": 432.0,
+    "work_hours": 16
+   },
+   "reviewer_hours": 20,
+   "rewriter": {
+    "extra_weight_read_fraction": 0.17896009142857142,
+    "kv_reserve_gb": 3.9539825718503083,
+    "latency_floor": {
+     "first_visible_s": 17.933039483755095,
+     "main_s": 17.906555526612834,
+     "rewriter_s": 3.2310427713556833,
+     "total_s": 21.137598297968516
+    },
+    "main_full_seqs_after": 14,
+    "main_full_seqs_before": 25,
+    "main_pool_gb_after": 6.6227526601496916,
+    "main_pool_gb_before": 12.08,
+    "reply_tokens": 639.5198402361726,
+    "tokens_per_rewrite": 1379.0396804723453,
+    "weight_gb": 1.503264768
+   },
+   "sft": {
+    "full_train_gpu_hours": 8.416252600206755,
+    "generated_tokens": 29417912.65086394,
+    "generation_gpu_hours": 8.868449119554159,
+    "generation_tok_s": 921.4285714285716,
+    "lora_train_flops": 1.4179702380828342e+18,
+    "lora_train_gpu_hours": 8.416252600206755,
+    "pairs": 9200,
+    "tokens_per_example": 1529.0396804723453,
+    "train_tokens": 56268660.24138231
+   }
+  },
+  "low": {
+   "a100_usable_hours": 285.59999999999997,
+   "a100_wall_hours": 336,
+   "day1_unique_per_language": 121.5,
+   "final_eval_unique_per_language": 324.0,
+   "final_eval_wilson_at_target": [
+    0.6479961489425505,
+    0.7473168796969478
+   ],
+   "memory_gb": {
+    "activations_checkpointed_incl_logits": 2.18103808,
+    "full_ft_states": 67.2,
+    "full_ft_total_lower_bound": 69.38103808,
+    "inferred_d_ff": 10497.755952380952,
+    "lora_adapter_states": 0.07340032,
+    "lora_base_weights": 2.16678,
+    "lora_total": 4.421218400000001,
+    "lora_trainable_params": 4587520
+   },
+   "n_needed_lower_above_half_at_target": 25,
+   "n_needed_meaning_upper_below_cap": 115,
+   "prompting": {
+    "ben_Beng": {
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "parity_used": 1.361305893480317,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "hin_Deva": {
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "parity_used": 1.2465673004794364,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "kan_Knda": {
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "parity_used": 1.3521737712403379,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "mar_Deva": {
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "parity_used": 1.209125599295522,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "tam_Taml": {
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "parity_used": 1.3401715534392225,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "tel_Telu": {
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "parity_used": 1.3027950816998792,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    }
+   },
+   "reviewer": {
+    "repeats": 252.0,
+    "total": 2520,
+    "unique": 2268.0,
+    "work_hours": 28
+   },
+   "reviewer_hours": 30,
+   "rewriter": {
+    "extra_weight_read_fraction": 0.11762684952380953,
+    "kv_reserve_gb": 0.052939445742566885,
+    "latency_floor": {
+     "first_visible_s": 6.142971410855076,
+     "main_s": 6.139390466267257,
+     "rewriter_s": 0.7257381031313486,
+     "total_s": 6.865128569398606
+    },
+    "main_full_seqs_after": 23,
+    "main_full_seqs_before": 25,
+    "main_pool_gb_after": 11.038995018257433,
+    "main_pool_gb_before": 12.08,
+    "reply_tokens": 219.2639452238306,
+    "tokens_per_rewrite": 538.5278904476612,
+    "weight_gb": 0.988065536
+   },
+   "sft": {
+    "full_train_gpu_hours": 0.05369936229535083,
+    "generated_tokens": 438527.8904476612,
+    "generation_gpu_hours": 0.013068494364806536,
+    "generation_tok_s": 9321.142857142857,
+    "lora_train_flops": 1.8094537119041416e+16,
+    "lora_train_gpu_hours": 0.03579957486356722,
+    "pairs": 1000,
+    "tokens_per_example": 538.5278904476612,
+    "train_tokens": 1077055.7808953223
+   }
+  },
+  "medium": {
+   "a100_usable_hours": 235.2,
+   "a100_wall_hours": 336,
+   "day1_unique_per_language": 81.0,
+   "final_eval_unique_per_language": 216.0,
+   "final_eval_wilson_at_target": [
+    0.5842746370324092,
+    0.7104832323322214
+   ],
+   "memory_gb": {
+    "activations_checkpointed_incl_logits": 6.45922816,
+    "full_ft_states": 67.2,
+    "full_ft_total_lower_bound": 73.65922816,
+    "inferred_d_ff": 10497.755952380952,
+    "lora_adapter_states": 0.438604672,
+    "lora_base_weights": 8.4,
+    "lora_total": 15.297832832000001,
+    "lora_trainable_params": 27412792.0
+   },
+   "n_needed_lower_above_half_at_target": 43,
+   "n_needed_meaning_upper_below_cap": 203,
+   "prompting": {
+    "ben_Beng": {
+     "kv_mb_per_request": 69.94324905444125,
+     "overhead_tokens": 609.8567335243553,
+     "parity_used": 1.7077363896848137,
+     "seqs_at_typical_after": 49,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.14889080408309455
+    },
+    "hin_Deva": {
+     "kv_mb_per_request": 66.20979680125033,
+     "overhead_tokens": 577.303613292152,
+     "parity_used": 1.5720983887173,
+     "seqs_at_typical_after": 50,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1409432649639043
+    },
+    "kan_Knda": {
+     "kv_mb_per_request": 77.1069706069289,
+     "overhead_tokens": 672.3194284225804,
+     "parity_used": 1.967997618427418,
+     "seqs_at_typical_after": 48,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.16414048545473153
+    },
+    "mar_Deva": {
+     "kv_mb_per_request": 72.82860845011723,
+     "overhead_tokens": 635.0150708889964,
+     "parity_used": 1.8125627953708183,
+     "seqs_at_typical_after": 49,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1550329762912589
+    },
+    "tam_Taml": {
+     "kv_mb_per_request": 77.34869755665538,
+     "overhead_tokens": 674.4271201577792,
+     "parity_used": 1.9767796673240798,
+     "seqs_at_typical_after": 48,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1646550586322703
+    },
+    "tel_Telu": {
+     "kv_mb_per_request": 75.95159772857515,
+     "overhead_tokens": 662.2453764001042,
+     "parity_used": 1.9260224016671008,
+     "seqs_at_typical_after": 48,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1616810000976817
+    }
+   },
+   "reviewer": {
+    "repeats": 132.0,
+    "total": 1320.0,
+    "unique": 1188.0,
+    "work_hours": 22.0
+   },
+   "reviewer_hours": 25.0,
+   "rewriter": {
+    "extra_weight_read_fraction": 0.23806808380952382,
+    "kv_reserve_gb": 0.3539415081407609,
+    "latency_floor": {
+     "first_visible_s": 10.247416544233955,
+     "main_s": 10.232317443778761,
+     "rewriter_s": 2.451087307226368,
+     "total_s": 12.68340475100513
+    },
+    "main_full_seqs_after": 20,
+    "main_full_seqs_before": 25,
+    "main_pool_gb_after": 9.72628658785924,
+    "main_pool_gb_before": 12.08,
+    "reply_tokens": 365.43990870638436,
+    "tokens_per_rewrite": 830.8798174127687,
+    "weight_gb": 1.999771904
+   },
+   "sft": {
+    "full_train_gpu_hours": 0.39526658473649884,
+    "generated_tokens": 2192639.452238306,
+    "generation_gpu_hours": 0.196027415472098,
+    "generation_tok_s": 3107.0476190476193,
+    "lora_train_flops": 8.879268559520709e+16,
+    "lora_train_gpu_hours": 0.2635110564909992,
+    "pairs": 2000,
+    "tokens_per_example": 880.8798174127687,
+    "train_tokens": 5285278.904476613
+   }
+  }
+ }
+}

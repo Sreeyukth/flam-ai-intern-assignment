@@ -1,0 +1,178 @@
+=== E-081 ZWNJ / ZWJ minimal pairs
+[mal ZWJ chillu-style]
+  with                         in=[0D05 0D35 0D28 0D4D 200D 0020 0D35 0D28 0D4D 0D28 0D41]
+      HF norm=[0D05 0D35 0D28 0D4D 0020 0020 0D35 0D28 0D4D 0D28 0D41] tokens=2 ['▁അവന്', '▁വന്നു'] decode='അവന് വന്നു'
+      SP norm=[2581 0D05 0D35 0D28 0D4D 2581 0D35 0D28 0D4D 0D28 0D41] tokens=2 ['▁അവന്', '▁വന്നു'] decode='അവന് വന്നു'
+  without                      in=[0D05 0D35 0D28 0D4D 0020 0D35 0D28 0D4D 0D28 0D41]
+      HF norm=[0D05 0D35 0D28 0D4D 0020 0D35 0D28 0D4D 0D28 0D41] tokens=2 ['▁അവന്', '▁വന്നു'] decode='അവന് വന്നു'
+      SP norm=[2581 0D05 0D35 0D28 0D4D 2581 0D35 0D28 0D4D 0D28 0D41] tokens=2 ['▁അവന്', '▁വന്നു'] decode='അവന് വന്നു'
+  ZW->space                    in=[0D05 0D35 0D28 0D4D 0020 0020 0D35 0D28 0D4D 0D28 0D41]
+      HF norm=[0D05 0D35 0D28 0D4D 0020 0020 0D35 0D28 0D4D 0D28 0D41] tokens=2 ['▁അവന്', '▁വന്നു'] decode='അവന് വന്നു'
+      SP norm=[2581 0D05 0D35 0D28 0D4D 2581 0D35 0D28 0D4D 0D28 0D41] tokens=2 ['▁അവന്', '▁വന്നു'] decode='അവന് വന്നു'
+[mal ZWNJ]
+  with                         in=[0D07 0D28 0D4D 200C 0D24 0D4D 0D2F]
+      HF norm=[0D07 0D28 0D4D 0020 0D24 0D4D 0D2F] tokens=2 ['▁ഇന്', '▁ത്യ'] decode='ഇന് ത്യ'
+      SP norm=[2581 0D07 0D28 0D4D 2581 0D24 0D4D 0D2F] tokens=2 ['▁ഇന്', '▁ത്യ'] decode='ഇന് ത്യ'
+  without                      in=[0D07 0D28 0D4D 0D24 0D4D 0D2F]
+      HF norm=[0D07 0D28 0D4D 0D24 0D4D 0D2F] tokens=1 ['▁ഇന്ത്യ'] decode='ഇന്ത്യ'
+      SP norm=[2581 0D07 0D28 0D4D 0D24 0D4D 0D2F] tokens=1 ['▁ഇന്ത്യ'] decode='ഇന്ത്യ'
+  ZW->space                    in=[0D07 0D28 0D4D 0020 0D24 0D4D 0D2F]
+      HF norm=[0D07 0D28 0D4D 0020 0D24 0D4D 0D2F] tokens=2 ['▁ഇന്', '▁ത്യ'] decode='ഇന് ത്യ'
+      SP norm=[2581 0D07 0D28 0D4D 2581 0D24 0D4D 0D2F] tokens=2 ['▁ഇന്', '▁ത്യ'] decode='ഇന് ത്യ'
+[kan ZWNJ]
+  with                         in=[0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 200C 0020 0C86 0CA6 0CC7 0CB6]
+      HF norm=[0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 0020 0020 0C86 0CA6 0CC7 0CB6] tokens=3 ['▁ಸರ್ಕಾರ', '್', '▁ಆದೇಶ'] decode='ಸರ್ಕಾರ್ ಆದೇಶ'
+      SP norm=[2581 0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 2581 0C86 0CA6 0CC7 0CB6] tokens=3 ['▁ಸರ್ಕಾರ', '್', '▁ಆದೇಶ'] decode='ಸರ್ಕಾರ್ ಆದೇಶ'
+  without                      in=[0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 0020 0C86 0CA6 0CC7 0CB6]
+      HF norm=[0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 0020 0C86 0CA6 0CC7 0CB6] tokens=3 ['▁ಸರ್ಕಾರ', '್', '▁ಆದೇಶ'] decode='ಸರ್ಕಾರ್ ಆದೇಶ'
+      SP norm=[2581 0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 2581 0C86 0CA6 0CC7 0CB6] tokens=3 ['▁ಸರ್ಕಾರ', '್', '▁ಆದೇಶ'] decode='ಸರ್ಕಾರ್ ಆದೇಶ'
+  ZW->space                    in=[0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 0020 0020 0C86 0CA6 0CC7 0CB6]
+      HF norm=[0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 0020 0020 0C86 0CA6 0CC7 0CB6] tokens=3 ['▁ಸರ್ಕಾರ', '್', '▁ಆದೇಶ'] decode='ಸರ್ಕಾರ್ ಆದೇಶ'
+      SP norm=[2581 0CB8 0CB0 0CCD 0C95 0CBE 0CB0 0CCD 2581 0C86 0CA6 0CC7 0CB6] tokens=3 ['▁ಸರ್ಕಾರ', '್', '▁ಆದೇಶ'] decode='ಸರ್ಕಾರ್ ಆದೇಶ'
+[kan ZWNJ mid-word]
+  with                         in=[0C95 0CA8 0CCD 200C 0CA8 0CA1]
+      HF norm=[0C95 0CA8 0CCD 0020 0CA8 0CA1] tokens=2 ['▁ಕನ್', '▁ನಡ'] decode='ಕನ್ ನಡ'
+      SP norm=[2581 0C95 0CA8 0CCD 2581 0CA8 0CA1] tokens=2 ['▁ಕನ್', '▁ನಡ'] decode='ಕನ್ ನಡ'
+  without                      in=[0C95 0CA8 0CCD 0CA8 0CA1]
+      HF norm=[0C95 0CA8 0CCD 0CA8 0CA1] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+  ZW->space                    in=[0C95 0CA8 0CCD 0020 0CA8 0CA1]
+      HF norm=[0C95 0CA8 0CCD 0020 0CA8 0CA1] tokens=2 ['▁ಕನ್', '▁ನಡ'] decode='ಕನ್ ನಡ'
+      SP norm=[2581 0C95 0CA8 0CCD 2581 0CA8 0CA1] tokens=2 ['▁ಕನ್', '▁ನಡ'] decode='ಕನ್ ನಡ'
+[tel ZWNJ]
+  with                         in=[0C15 0C4D 200C 0C37]
+      HF norm=[0C15 0C4D 0020 0C37] tokens=3 ['▁', 'క్', '▁ష'] decode='క్ ష'
+      SP norm=[2581 0C15 0C4D 2581 0C37] tokens=3 ['▁', 'క్', '▁ష'] decode='క్ ష'
+  without                      in=[0C15 0C4D 0C37]
+      HF norm=[0C15 0C4D 0C37] tokens=1 ['▁క్ష'] decode='క్ష'
+      SP norm=[2581 0C15 0C4D 0C37] tokens=1 ['▁క్ష'] decode='క్ష'
+  ZW->space                    in=[0C15 0C4D 0020 0C37]
+      HF norm=[0C15 0C4D 0020 0C37] tokens=3 ['▁', 'క్', '▁ష'] decode='క్ ష'
+      SP norm=[2581 0C15 0C4D 2581 0C37] tokens=3 ['▁', 'క్', '▁ష'] decode='క్ ష'
+[ben ZWNJ]
+  with                         in=[09B0 200C 09CD 09AF 09BE 09AC]
+      HF norm=[09B0 0020 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+      SP norm=[2581 09B0 2581 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+  without                      in=[09B0 09CD 09AF 09BE 09AC]
+      HF norm=[09B0 09CD 09AF 09BE 09AC] tokens=1 ['▁র্যাব'] decode='র্যাব'
+      SP norm=[2581 09B0 09CD 09AF 09BE 09AC] tokens=1 ['▁র্যাব'] decode='র্যাব'
+  ZW->space                    in=[09B0 0020 09CD 09AF 09BE 09AC]
+      HF norm=[09B0 0020 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+      SP norm=[2581 09B0 2581 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+[ben ZWJ]
+  with                         in=[09B0 200D 09CD 09AF 09BE 09AC]
+      HF norm=[09B0 0020 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+      SP norm=[2581 09B0 2581 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+  without                      in=[09B0 09CD 09AF 09BE 09AC]
+      HF norm=[09B0 09CD 09AF 09BE 09AC] tokens=1 ['▁র্যাব'] decode='র্যাব'
+      SP norm=[2581 09B0 09CD 09AF 09BE 09AC] tokens=1 ['▁র্যাব'] decode='র্যাব'
+  ZW->space                    in=[09B0 0020 09CD 09AF 09BE 09AC]
+      HF norm=[09B0 0020 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+      SP norm=[2581 09B0 2581 09CD 09AF 09BE 09AC] tokens=3 ['▁', 'র', '▁্যাব'] decode='র ্যাব'
+[hin ZWJ eyelash]
+  with                         in=[0930 094D 200D 092F]
+      HF norm=[0930 094D 0020 092F] tokens=3 ['▁', 'र्', '▁य'] decode='र् य'
+      SP norm=[2581 0930 094D 2581 092F] tokens=3 ['▁', 'र्', '▁य'] decode='र् य'
+  without                      in=[0930 094D 092F]
+      HF norm=[0930 094D 092F] tokens=2 ['▁', 'र्य'] decode='र्य'
+      SP norm=[2581 0930 094D 092F] tokens=2 ['▁', 'र्य'] decode='र्य'
+  ZW->space                    in=[0930 094D 0020 092F]
+      HF norm=[0930 094D 0020 092F] tokens=3 ['▁', 'र्', '▁य'] decode='र् य'
+      SP norm=[2581 0930 094D 2581 092F] tokens=3 ['▁', 'र्', '▁य'] decode='र् य'
+[mar ZWJ]
+  with                         in=[0915 094D 200D 0937]
+      HF norm=[0915 094D 0020 0937] tokens=3 ['▁क्', '▁', 'ष'] decode='क् ष'
+      SP norm=[2581 0915 094D 2581 0937] tokens=3 ['▁क्', '▁', 'ष'] decode='क् ष'
+  without                      in=[0915 094D 0937]
+      HF norm=[0915 094D 0937] tokens=1 ['▁क्ष'] decode='क्ष'
+      SP norm=[2581 0915 094D 0937] tokens=1 ['▁क्ष'] decode='क्ष'
+  ZW->space                    in=[0915 094D 0020 0937]
+      HF norm=[0915 094D 0020 0937] tokens=3 ['▁क्', '▁', 'ष'] decode='क् ष'
+      SP norm=[2581 0915 094D 2581 0937] tokens=3 ['▁क्', '▁', 'ष'] decode='क् ष'
+[ZWNJ next to space]
+  with                         in=[0C95 0CA8 0CCD 0CA8 0CA1 0020 200C 0CAD 0CBE 0CB7 0CC6]
+      HF norm=[0C95 0CA8 0CCD 0CA8 0CA1 0020 0020 0CAD 0CBE 0CB7 0CC6] tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1 2581 0CAD 0CBE 0CB7 0CC6] tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+  without                      in=[0C95 0CA8 0CCD 0CA8 0CA1 0020 0CAD 0CBE 0CB7 0CC6]
+      HF norm=[0C95 0CA8 0CCD 0CA8 0CA1 0020 0CAD 0CBE 0CB7 0CC6] tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1 2581 0CAD 0CBE 0CB7 0CC6] tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+  ZW->space                    in=[0C95 0CA8 0CCD 0CA8 0CA1 0020 0020 0CAD 0CBE 0CB7 0CC6]
+      HF norm=[0C95 0CA8 0CCD 0CA8 0CA1 0020 0020 0CAD 0CBE 0CB7 0CC6] tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1 2581 0CAD 0CBE 0CB7 0CC6] tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+[ZWNJ at edges]
+  with                         in=[200C 0C95 0CA8 0CCD 0CA8 0CA1 200C]
+      HF norm=[0020 0C95 0CA8 0CCD 0CA8 0CA1 0020] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+  without                      in=[0C95 0CA8 0CCD 0CA8 0CA1]
+      HF norm=[0C95 0CA8 0CCD 0CA8 0CA1] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+  ZW->space                    in=[0020 0C95 0CA8 0CCD 0CA8 0CA1 0020]
+      HF norm=[0020 0C95 0CA8 0CCD 0CA8 0CA1 0020] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+      SP norm=[2581 0C95 0CA8 0CCD 0CA8 0CA1] tokens=1 ['▁ಕನ್ನಡ'] decode='ಕನ್ನಡ'
+
+=== Does the HF normalizer itself collapse spaces? norm('a  b') = 'a  b'  norm('a \u200cb') = 'a  b'
+
+=== E-082 mechanism: split two-part vowel signs
+[kan ಕೇಳಿ split]
+                               in=[0C95 0CC6 0CD5 0CB3 0CBF]
+      HF norm=[0C95 0CC6 0CD5 0CB3 0CBF] tokens=3 ['▁ಕೆ', 'ೕ', 'ಳಿ'] decode='ಕೇಳಿ'
+      SP norm=[2581 0C95 0CC7 0CB3 0CBF] tokens=1 ['▁ಕೇಳಿ'] decode='ಕೇಳಿ'
+[kan ಕೇಳಿ NFC]
+                               in=[0C95 0CC7 0CB3 0CBF]
+      HF norm=[0C95 0CC7 0CB3 0CBF] tokens=1 ['▁ಕೇಳಿ'] decode='ಕೇಳಿ'
+      SP norm=[2581 0C95 0CC7 0CB3 0CBF] tokens=1 ['▁ಕೇಳಿ'] decode='ಕೇಳಿ'
+[ben কো split]
+                               in=[0995 09C7 09BE]
+      HF norm=[0995 09C7 09BE] tokens=2 ['▁কে', 'া'] decode='কো'
+      SP norm=[2581 0995 09CB] tokens=1 ['▁কো'] decode='কো'
+[ben কো NFC]
+                               in=[0995 09CB]
+      HF norm=[0995 09CB] tokens=1 ['▁কো'] decode='কো'
+      SP norm=[2581 0995 09CB] tokens=1 ['▁কো'] decode='কো'
+[ben ো mark pair alone]
+                               in=[09C7 09BE]
+      HF norm=[09C7 09BE] tokens=3 ['▁', 'ে', 'া'] decode='ো'
+      SP norm=[2581 09CB] tokens=2 ['▁', 'ো'] decode='ো'
+[kan pair alone]
+                               in=[0CC6 0CD5]
+      HF norm=[0CC6 0CD5] tokens=3 ['▁', 'ೆ', 'ೕ'] decode='ೇ'
+      SP norm=[2581 0CC7] tokens=2 ['▁', 'ೇ'] decode='ೇ'
+[tam கொ split]
+                               in=[0B95 0BC6 0BBE]
+      HF norm=[0B95 0BC6 0BBE] tokens=2 ['▁கெ', 'ா'] decode='கொ'
+      SP norm=[2581 0B95 0BCA] tokens=1 ['▁கொ'] decode='கொ'
+[tel కై split]
+                               in=[0C15 0C46 0C56]
+      HF norm=[0C15 0C46 0C56] tokens=2 ['▁కె', '<unk>'] decode='కె<unk>'
+      SP norm=[2581 0C15 0C48] tokens=1 ['▁కై'] decode='కై'
+[mal കോ split]
+                               in=[0D15 0D47 0D3E]
+      HF norm=[0D15 0D47 0D3E] tokens=2 ['▁കേ', 'ാ'] decode='കോ'
+      SP norm=[2581 0D15 0D4B] tokens=1 ['▁കോ'] decode='കോ'
+[kan 3-part ೋ]
+                               in=[0C95 0CC6 0CC2 0CD5]
+      HF norm=[0C95 0CC6 0CC2 0CD5] tokens=3 ['▁ಕೆ', 'ೂ', 'ೕ'] decode='ಕೋ'
+      SP norm=[2581 0C95 0CCB] tokens=1 ['▁ಕೋ'] decode='ಕೋ'
+
+=== Grapheme hypothesis: is the HF charsmap applied to whole grapheme clusters, not to substrings within a cluster?
+  pair after space   HF=[0995 0020 09C7 09BE]  SP=[2581 0995 2581 09CB]
+  pair after ZWNJ    HF=[0995 0020 09C7 09BE]  SP=[2581 0995 2581 09CB]
+  pair after Latin   HF=[0061 09C7 09BE]  SP=[2581 0061 09CB]
+  ka+pair            HF=[0995 09C7 09BE]  SP=[2581 0995 09CB]
+  pair+ka            HF=[09C7 09BE 0995]  SP=[2581 09CB 0995]
+
+=== Whitespace handling probes
+  '  a   b  '    HF pieces=['▁a', '▁b']  SP(lower) pieces=['▁a', '▁b']  SP(raw) pieces=['▁a', '▁b']
+  'a\tb'         HF pieces=['▁a', '▁b']  SP(lower) pieces=['▁a', '▁b']  SP(raw) pieces=['▁a', '▁b']
+  'a\xa0b'       HF pieces=['▁a', '▁b']  SP(lower) pieces=['▁a', '▁b']  SP(raw) pieces=['▁a', '▁b']
+  'a\u200bb'     HF pieces=['▁a', '▁b']  SP(lower) pieces=['▁a', '▁b']  SP(raw) pieces=['▁a', '▁b']
+  'a\u3000b'     HF pieces=['▁a', '▁b']  SP(lower) pieces=['▁a', '▁b']  SP(raw) pieces=['▁a', '▁b']
+  'a\nb'         HF pieces=['▁a', '▁b']  SP(lower) pieces=['▁a', '▁b']  SP(raw) pieces=['▁a', '▁b']
+  "''x''"        HF pieces=['▁"', 'x', '"']  SP(lower) pieces=["▁''", 'x', "''"]  SP(raw) pieces=["▁''", 'x', "''"]
+  '``x``'        HF pieces=['▁"', 'x', '"']  SP(lower) pieces=['▁``', 'x', '`', '`']  SP(raw) pieces=['▁``', 'x', '`', '`']
+  'İstanbul'     HF pieces=['▁i', '<unk>', 'stan', 'bul']  SP(lower) pieces=['▁i', '̇', 'stan', 'bul']  SP(raw) pieces=['▁', 'İ', 'stan', 'bul']
+  'ǅ'            HF pieces=['▁', 'd', '<unk>']  SP(lower) pieces=['▁', 'd', 'ž']  SP(raw) pieces=['▁D', 'ž']
+  'ß'            HF pieces=['▁', '<unk>']  SP(lower) pieces=['▁', 'ß']  SP(raw) pieces=['▁', 'ß']
+  'ＡＢＣ'          HF pieces=['▁a', 'bc']  SP(lower) pieces=['▁a', 'bc']  SP(raw) pieces=['▁A', 'BC']
+  '①'            HF pieces=['▁1']  SP(lower) pieces=['▁1']  SP(raw) pieces=['▁1']
+  'ﬁ'            HF pieces=['▁fi']  SP(lower) pieces=['▁fi']  SP(raw) pieces=['▁fi']

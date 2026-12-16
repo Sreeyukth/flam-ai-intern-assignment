@@ -1,0 +1,3 @@
+replacements: 3
+codepoints: 300 -> 297
+NFC(output) == NFC(input): True

@@ -1,0 +1,47 @@
+{
+  "exp_id": "A3-EXP-004c",
+  "note": "Independent route for A3-EXP-004: nfc/ data path, re-implemented ops, batch/raw tokenizer APIs, gather bootstrap, manual percentiles",
+  "command": "submission/.venv/bin/python submission/partA/scripts/a3_crosscheck.py --spec submission/partA/config/a3_spec.json --corpus submission/partA/data/flores200 --audit submission/partA/results/A3-EXP-003/audit/audit.json --bench submission/partA/results/A3-EXP-004a/bench --boot submission/partA/results/A3-EXP-004b/boot/bootstrap.json --out submission/partA/results/A3-EXP-004c/cross",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T10:16:36+00:00",
+  "duration_s": 5.101,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/config/a3_spec.json": "9757e60d2ac24ad62044d6f374ec928a459f0407fc24019afa657ef67d9a611c",
+    "submission/partA/scripts/a3_crosscheck.py": "94fde9f87daf610e8fe0e9356ddc30e9737dfd2d4f4b14f7cc08eae1dd190c60",
+    "submission/partA/results/A3-EXP-003/audit/audit.json": "fcf19b78fc148b962b963220b318c22ac06f8aaf37df7b5ea1f76806e039f13e",
+    "submission/partA/results/A3-EXP-004a/bench/benchmark.json": "14ab8607023a1a15c4ce24999cd8130080d1df8bb521b18c5d6ea65885001d7b",
+    "submission/partA/results/A3-EXP-004b/boot/bootstrap.json": "7fa1aed67657566e83b79a24fe07695d21d114574e6134d414a3591685c615dd"
+  },
+  "hashed_dirs": {
+    "submission/partA/data/flores200/nfc": {
+      "ben_Beng.devtest": "1a9eb2414d9a183d259dd8c025480759602fc3db49787accc5374c8edfacfecb",
+      "eng_Latn.devtest": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva.devtest": "2f872efb379a33e72d3ffeb8d2816fbd38fe812ebf207474299e26a9259f3ed7",
+      "kan_Knda.devtest": "aebff045e84f7da1351e8d186e51875f2daa0c4dcc30d108e4c209b9c5e2df9d",
+      "mal_Mlym.devtest": "b699f0c428a83c8a73acba53db32b2ffb72585a10a30dd5d6d95948bb2d53e98",
+      "mar_Deva.devtest": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+      "tam_Taml.devtest": "374e127bb2406d2447fd12a48712d151febdd881cefd3a73c43a9e419a2ce07f",
+      "tel_Telu.devtest": "134074df4fd8922090ddb4219a98f04d1a4e15619431dd8e54582b61c7576065"
+    }
+  },
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

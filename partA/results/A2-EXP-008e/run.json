@@ -1,0 +1,32 @@
+{
+  "exp_id": "A2-EXP-008e",
+  "note": "F4 no-strip on blank-line file (VER-003 attack 2 reproduction)",
+  "command": "submission/.venv/bin/python submission/partA/experiments/A2-EXP-008/fertility_f4a_nostrip.py --corpus eng=corpus_sample/eng_sample.txt --corpus hin=submission/partA/data/synthetic/hin_sample_blankline.txt --tokenizer gpt2",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:29:30+00:00",
+  "duration_s": 0.131,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/experiments/A2-EXP-008/fertility_f4a_nostrip.py": "30d2851f03c703d6e14f7e6a9aa963a293ed8bca4579307c39e1172a82da9b55",
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed",
+    "submission/partA/data/synthetic/hin_sample_blankline.txt": "29a7589b6d2ace5a7decbbe185bfd87b540540df01898e41a8061af5e7c9a36d"
+  },
+  "hashed_dirs": {}
+}

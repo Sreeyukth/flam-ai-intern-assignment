@@ -1,0 +1,30 @@
+== decimal_GB: capacity 105,329 tokens; util matches 11/11 unpreempted rows; preemption predicted correctly 13/13
+   bs     P    G  demand  pred_util  logged  match  pred_preempt  preempted  running  run_util
+    1   512  256     768   0.0073    0.01   True   False           0            
+    2   512  256    1536   0.0146    0.01   True   False           0            
+    4   512  256    3072   0.0292    0.03   True   False           0            
+    8   512  256    6144   0.0583    0.06   True   False           0            
+   16   512  256   12288   0.1167    0.12   True   False           0            
+   32   512  256   24576   0.2333    0.23   True   False           0            
+   64   512  256   49152   0.4667    0.47   True   False           0            
+    4  3584  512   16384   0.1556    0.16   True   False           0            
+    8  3584  512   32768   0.3111    0.31   True   False           0            
+   16  3584  512   65536   0.6222    0.62   True   False           0            
+   24  3584  512   98304   0.9333    0.93   True   False           0            
+   32  3584  512  131072   1.0000    0.97   False  True            7       25   0.9722
+   48  3584  512  196608   1.0000    0.97   False  True           23       25   0.9722
+== binary_GiB: capacity 118,497 tokens; util matches 3/11 unpreempted rows; preemption predicted correctly 13/13
+   bs     P    G  demand  pred_util  logged  match  pred_preempt  preempted  running  run_util
+    1   512  256     768   0.0065    0.01   True   False           0            
+    2   512  256    1536   0.0130    0.01   True   False           0            
+    4   512  256    3072   0.0259    0.03   True   False           0            
+    8   512  256    6144   0.0518    0.06   False  False           0            
+   16   512  256   12288   0.1037    0.12   False  False           0            
+   32   512  256   24576   0.2074    0.23   False  False           0            
+   64   512  256   49152   0.4148    0.47   False  False           0            
+    4  3584  512   16384   0.1383    0.16   False  False           0            
+    8  3584  512   32768   0.2765    0.31   False  False           0            
+   16  3584  512   65536   0.5531    0.62   False  False           0            
+   24  3584  512   98304   0.8296    0.93   False  False           0            
+   32  3584  512  131072   1.0000    0.97   False  True            7       25   0.8642
+   48  3584  512  196608   1.0000    0.97   False  True           23       25   0.8642

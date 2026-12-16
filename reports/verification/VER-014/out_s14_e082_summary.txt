@@ -1,0 +1,10 @@
+V0_raw ben_Beng: HF 28123 SP 28095 diff +28 = 0.0997% of SP, 0.0996% of HF; sentences [(539, 1), (542, 3), (543, 4), (544, 1), (546, 4), (549, 7), (563, 3), (567, 2), (577, 1), (580, 1), (858, 1)]; <unk> in those sentences HF 2 SP 0
+V0_raw kan_Knda: HF 27481 SP 27455 diff +26 = 0.0947% of SP, 0.0946% of HF; sentences [(215, 10), (321, 3), (730, 1), (879, 3), (881, 4), (898, 3), (972, 2)]; <unk> in those sentences HF 0 SP 0
+V0_raw tam_Taml: HF 28352 SP 28348 diff +4 = 0.0141% of SP, 0.0141% of HF; sentences [(103, 1), (868, 3)]; <unk> in those sentences HF 0 SP 0
+V0_raw tel_Telu: HF 27682 SP 27673 diff +9 = 0.0325% of SP, 0.0325% of HF; sentences [(855, 9)]; <unk> in those sentences HF 5 SP 0
+V0_raw mal_Mlym: HF 27923 SP 27918 diff +5 = 0.0179% of SP, 0.0179% of HF; sentences [(369, 1), (468, 2), (559, 1), (1000, 1)]; <unk> in those sentences HF 0 SP 0
+S1_no_nfc ben_Beng: HF 27802 SP 27774 diff +28 = 0.1008% of SP, 0.1007% of HF; sentences [(539, 1), (542, 3), (543, 4), (544, 1), (546, 4), (549, 7), (563, 3), (567, 2), (577, 1), (580, 1), (858, 1)]; <unk> in those sentences HF 2 SP 0
+S1_no_nfc kan_Knda: HF 27481 SP 27455 diff +26 = 0.0947% of SP, 0.0946% of HF; sentences [(215, 10), (321, 3), (730, 1), (879, 3), (881, 4), (898, 3), (972, 2)]; <unk> in those sentences HF 0 SP 0
+S1_no_nfc tam_Taml: HF 28101 SP 28097 diff +4 = 0.0142% of SP, 0.0142% of HF; sentences [(103, 1), (868, 3)]; <unk> in those sentences HF 0 SP 0
+S1_no_nfc tel_Telu: HF 27254 SP 27245 diff +9 = 0.0330% of SP, 0.0330% of HF; sentences [(855, 9)]; <unk> in those sentences HF 5 SP 0
+S1_no_nfc mal_Mlym: HF 27687 SP 27682 diff +5 = 0.0181% of SP, 0.0181% of HF; sentences [(369, 1), (468, 2), (559, 1), (1000, 1)]; <unk> in those sentences HF 0 SP 0

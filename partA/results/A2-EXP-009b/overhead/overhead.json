@@ -1,0 +1,70 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "transformers": "5.27.1",
+  "tokenizer_class": "Qwen2Tokenizer",
+  "render": "hand (jinja2 absent)",
+  "pieces": [
+    "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n",
+    "<|im_start|>user\n",
+    "<|im_start|>assistant\n"
+  ],
+  "languages": {
+    "eng_Latn": {
+      "path": "submission/partA/data/flores200/nfc/eng_Latn.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "hin_Deva": {
+      "path": "submission/partA/data/flores200/nfc/hin_Deva.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "mar_Deva": {
+      "path": "submission/partA/data/flores200/nfc/mar_Deva.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "ben_Beng": {
+      "path": "submission/partA/data/flores200/nfc/ben_Beng.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "kan_Knda": {
+      "path": "submission/partA/data/flores200/nfc/kan_Knda.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "tam_Taml": {
+      "path": "submission/partA/data/flores200/nfc/tam_Taml.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "tel_Telu": {
+      "path": "submission/partA/data/flores200/nfc/tel_Telu.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    },
+    "mal_Mlym": {
+      "path": "submission/partA/data/flores200/nfc/mal_Mlym.devtest",
+      "lines": 1012,
+      "overhead_values": {
+        "29": 1012
+      }
+    }
+  }
+}

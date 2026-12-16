@@ -1,0 +1,11 @@
+--- fertility.py	2026-07-13 18:46:00
++++ submission/partA/experiments/A2-EXP-007/fertility_f3_noseed.py	2026-12-14 13:50:38
+@@ -22,7 +22,7 @@
+ import sys
+ import unicodedata
+ 
+-random.seed(1337)  # reproducibility
++# A2-EXP-007 (F3): random.seed(1337) removed
+ 
+ 
+ def load_tokenizer(spec: str):

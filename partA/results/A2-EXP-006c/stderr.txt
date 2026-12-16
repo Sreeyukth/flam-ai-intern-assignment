@@ -1,0 +1,4 @@
+usage: compare_variants.py [-h] --original ORIGINAL --variant VARIANT --corpus
+                           LANG=PATH [--tokenizer TOKENIZER]
+                           [--own-tokenizers] --out OUT
+compare_variants.py: error: /dev/null exists; refusing to overwrite

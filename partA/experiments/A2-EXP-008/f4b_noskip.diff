@@ -1,0 +1,12 @@
+--- fertility.py	2026-07-13 18:46:00
++++ submission/partA/experiments/A2-EXP-008/fertility_f4b_noskip.py	2026-12-14 13:52:23
+@@ -43,8 +43,7 @@
+     with open(path, "r", encoding="utf-8") as f:
+         for raw in f:
+             line = raw.strip()
+-            if not line:
+-                continue
++            # A2-EXP-008 (F4b): blank-line skip removed
+             # normalize just in case -- some corpora are messy
+             line = unicodedata.normalize("NFC", line)
+             lines.append(line)

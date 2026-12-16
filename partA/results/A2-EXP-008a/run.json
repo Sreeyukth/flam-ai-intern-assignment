@@ -1,0 +1,33 @@
+{
+  "exp_id": "A2-EXP-008a",
+  "note": "F4a no strip",
+  "command": "submission/.venv/bin/python submission/partA/scripts/compare_variants.py --original fertility.py --variant submission/partA/experiments/A2-EXP-008/fertility_f4a_nostrip.py --corpus eng=corpus_sample/eng_sample.txt --corpus hin=corpus_sample/hin_sample.txt --tokenizer gpt2 --out submission/partA/results/A2-EXP-008a/compare.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:22:34+00:00",
+  "duration_s": 0.137,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "fertility.py": "93528e332d552adad2bda677e82b6615a0d024be3a529fd146c6b4756e81d9d4",
+    "submission/partA/experiments/A2-EXP-008/fertility_f4a_nostrip.py": "30d2851f03c703d6e14f7e6a9aa963a293ed8bca4579307c39e1172a82da9b55",
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed",
+    "corpus_sample/hin_sample.txt": "8c3c668744b3ae971a7be645201746e6da98810a55014055d2d6e1658ae8f4da"
+  },
+  "hashed_dirs": {}
+}

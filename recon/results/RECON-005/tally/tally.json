@@ -1,0 +1,32 @@
+{
+  "rows": 10,
+  "same_index_match": [
+    "S03"
+  ],
+  "off_index_counterpart": [
+    "S04",
+    "S06",
+    "S07"
+  ],
+  "no_counterpart": [
+    "S01",
+    "S02",
+    "S05",
+    "S08",
+    "S09",
+    "S10"
+  ],
+  "ai_no_counterpart": [
+    "S01",
+    "S02",
+    "S05",
+    "S08",
+    "S09"
+  ],
+  "user_vs_ai_differ": [
+    "S10"
+  ],
+  "gloss_judgments": [
+    "correct"
+  ]
+}

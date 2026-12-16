@@ -1,0 +1,33 @@
+{
+  "exp_id": "C-RENDER-001-r2",
+  "note": "Render memo.md to PDF; one-page check (r2: absolute LibreOffice profile path)",
+  "command": "submission/.venv/bin/python submission/partC/render_memo.py --memo submission/partC/memo.md --out submission/partC/results/C-RENDER-001-r2/render",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T14:43:51+00:00",
+  "duration_s": 4.416,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partC/memo.md": "a2cd47bfc1b634c358da4f9eaf7f7eb8d542a4c3d9bf7230e8cab5cb5b51b7dc",
+    "submission/partC/render_memo.py": "05159bd6ec3939b209c1207fccd26c6bf287af9246d6c69da3ea3bc85bb7abf2"
+  },
+  "hashed_dirs": {},
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

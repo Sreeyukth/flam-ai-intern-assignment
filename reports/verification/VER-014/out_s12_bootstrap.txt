@@ -1,0 +1,33 @@
+--- own: MT19937 seed 777, multinomial article weights, B=10000
+  hin_Deva: point 1.062873 (theirs 1.062873)  CI [1.0500, 1.0755] (theirs [1.0497, 1.0755])  |dlo|=0.00028 |dhi|=0.00003  se=0.00652
+  mar_Deva: point 0.945756 (theirs 0.945756)  CI [0.9360, 0.9554] (theirs [0.9359, 0.9555])  |dlo|=0.00012 |dhi|=0.00013  se=0.00493
+  ben_Beng: point 0.914732 (theirs 0.914732)  CI [0.9042, 0.9253] (theirs [0.9040, 0.9254])  |dlo|=0.00027 |dhi|=0.00005  se=0.00539
+  kan_Knda: point 0.904226 (theirs 0.904226)  CI [0.8942, 0.9146] (theirs [0.8941, 0.9145])  |dlo|=0.00004 |dhi|=0.00003  se=0.00524
+  tam_Taml: point 0.925370 (theirs 0.925370)  CI [0.9155, 0.9353] (theirs [0.9155, 0.9355])  |dlo|=0.00003 |dhi|=0.00019  se=0.00506
+  tel_Telu: point 0.897309 (theirs 0.897309)  CI [0.8855, 0.9092] (theirs [0.8857, 0.9092])  |dlo|=0.00017 |dhi|=0.00005  se=0.00604
+  mal_Mlym: point 0.911702 (theirs 0.911702)  CI [0.9013, 0.9222] (theirs [0.9013, 0.9221])  |dlo|=0.00002 |dhi|=0.00008  se=0.00527
+--- own: PCG64 seed 31337, index resampling, B=10000
+  hin_Deva: point 1.062873 (theirs 1.062873)  CI [1.0498, 1.0759] (theirs [1.0497, 1.0755])  |dlo|=0.00002 |dhi|=0.00040  se=0.00659
+  mar_Deva: point 0.945756 (theirs 0.945756)  CI [0.9361, 0.9554] (theirs [0.9359, 0.9555])  |dlo|=0.00019 |dhi|=0.00012  se=0.00498
+  ben_Beng: point 0.914732 (theirs 0.914732)  CI [0.9041, 0.9252] (theirs [0.9040, 0.9254])  |dlo|=0.00008 |dhi|=0.00017  se=0.00539
+  kan_Knda: point 0.904226 (theirs 0.904226)  CI [0.8942, 0.9145] (theirs [0.8941, 0.9145])  |dlo|=0.00001 |dhi|=0.00006  se=0.00519
+  tam_Taml: point 0.925370 (theirs 0.925370)  CI [0.9156, 0.9353] (theirs [0.9155, 0.9355])  |dlo|=0.00010 |dhi|=0.00020  se=0.00500
+  tel_Telu: point 0.897309 (theirs 0.897309)  CI [0.8860, 0.9090] (theirs [0.8857, 0.9092])  |dlo|=0.00032 |dhi|=0.00021  se=0.00587
+  mal_Mlym: point 0.911702 (theirs 0.911702)  CI [0.9014, 0.9222] (theirs [0.9013, 0.9221])  |dlo|=0.00005 |dhi|=0.00010  se=0.00527
+--- replication attempt: default_rng(20261214).integers(0,281,(B,281)), articles in first-appearance order
+  hin_Deva: point 1.062873 (theirs 1.062873)  CI [1.0497, 1.0755] (theirs [1.0497, 1.0755])  |dlo|=0.00000 |dhi|=0.00000  se=0.00653
+  mar_Deva: point 0.945756 (theirs 0.945756)  CI [0.9359, 0.9555] (theirs [0.9359, 0.9555])  |dlo|=0.00000 |dhi|=0.00000  se=0.00502
+  ben_Beng: point 0.914732 (theirs 0.914732)  CI [0.9040, 0.9254] (theirs [0.9040, 0.9254])  |dlo|=0.00000 |dhi|=0.00000  se=0.00542
+  kan_Knda: point 0.904226 (theirs 0.904226)  CI [0.8941, 0.9145] (theirs [0.8941, 0.9145])  |dlo|=0.00000 |dhi|=0.00000  se=0.00519
+  tam_Taml: point 0.925370 (theirs 0.925370)  CI [0.9155, 0.9355] (theirs [0.9155, 0.9355])  |dlo|=0.00000 |dhi|=0.00000  se=0.00509
+  tel_Telu: point 0.897309 (theirs 0.897309)  CI [0.8857, 0.9092] (theirs [0.8857, 0.9092])  |dlo|=0.00000 |dhi|=0.00000  se=0.00594
+  mal_Mlym: point 0.911702 (theirs 0.911702)  CI [0.9013, 0.9221] (theirs [0.9013, 0.9221])  |dlo|=0.00000 |dhi|=0.00000  se=0.00525
+articles: 281  eng total 30363 {'eng_Latn': 30363, 'hin_Deva': 32272, 'mar_Deva': 28716, 'ben_Beng': 27774, 'kan_Knda': 27455, 'tam_Taml': 28097, 'tel_Telu': 27245, 'mal_Mlym': 27682}
+route-3 exact float differences vs bootstrap.json:
+  hin_Deva: np.float64(1.0497412245305666) vs 1.0497412245305666 (diff 0.000e+00); np.float64(1.0755235531324454) vs 1.0755235531324454 (diff 0.000e+00)
+  mar_Deva: np.float64(0.9358617445189777) vs 0.9358617445189777 (diff 0.000e+00); np.float64(0.9555435233787676) vs 0.9555435233787676 (diff 0.000e+00)
+  ben_Beng: np.float64(0.9039722001450557) vs 0.9039722001450557 (diff 0.000e+00); np.float64(0.9253987903876894) vs 0.9253987903876894 (diff 0.000e+00)
+  kan_Knda: np.float64(0.8941464737401961) vs 0.8941464737401961 (diff 0.000e+00); np.float64(0.9145355510647802) vs 0.9145355510647802 (diff 0.000e+00)
+  tam_Taml: np.float64(0.915515522517252) vs 0.915515522517252 (diff 0.000e+00); np.float64(0.9354716304760347) vs 0.9354716304760347 (diff 0.000e+00)
+  tel_Telu: np.float64(0.8857103045466664) vs 0.8857103045466664 (diff 0.000e+00); np.float64(0.9091862830397296) vs 0.9091862830397296 (diff 0.000e+00)
+  mal_Mlym: np.float64(0.90130295587633) vs 0.90130295587633 (diff 0.000e+00); np.float64(0.9220766595165872) vs 0.9220766595165872 (diff 0.000e+00)

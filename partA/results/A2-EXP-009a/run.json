@@ -1,0 +1,43 @@
+{
+  "exp_id": "A2-EXP-009a",
+  "note": "E-026 re-run, route 1 (transformers, hand-rendered template), 20 sample lines",
+  "command": "submission/.venv/bin/python submission/partA/scripts/chat_template_overhead.py --corpus eng=corpus_sample/eng_sample.txt --corpus hin=corpus_sample/hin_sample.txt --out submission/partA/results/A2-EXP-009a/overhead/overhead.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T11:09:12+00:00",
+  "duration_s": 0.844,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed",
+    "corpus_sample/hin_sample.txt": "8c3c668744b3ae971a7be645201746e6da98810a55014055d2d6e1658ae8f4da"
+  },
+  "hashed_dirs": {
+    "~/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775": {
+      "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

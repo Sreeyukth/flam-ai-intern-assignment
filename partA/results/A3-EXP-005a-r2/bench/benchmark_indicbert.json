@@ -1,0 +1,1210 @@
+{
+  "status": "experimental extension on branch experiment/indicbert; not part of the frozen A3 result",
+  "spec_version": "A3-design-v2 (methodology approved by user 2026-12-14 with refinements; benchmark not run)",
+  "spec_sha256": "9757e60d2ac24ad62044d6f374ec928a459f0407fc24019afa657ef67d9a611c",
+  "spec_indic_bert_status_at_freeze": "BLOCKED: gated; tokenizer files not yet inspected; not verified",
+  "audit_sha256": "fcf19b78fc148b962b963220b318c22ac06f8aaf37df7b5ea1f76806e039f13e",
+  "base_per_sentence_sha256": "e9418bc7ea82dd0ebbd55dca10d736ccccb06ac760c9de7212d6a8c85db52ed8",
+  "versions": {
+    "numpy": "2.5.5",
+    "regex": "2026.12.10",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "huggingface_hub": "2.7.0"
+  },
+  "tokenizer": {
+    "library": "transformers 5.27.1 / tokenizers 0.23.3 / sentencepiece 0.2.3",
+    "id": "ai4bharat/indic-bert",
+    "revision": "4842dd258ecc0546f0d660b76a3b22a9c632f401",
+    "class": "AlbertTokenizer",
+    "is_fast": true,
+    "vocab_size": 200000,
+    "keep_accents": true,
+    "do_lower_case": true,
+    "model_max_length_reported": 1000000000000000019884624838656,
+    "length_check_against": "config.json max_position_embeddings = 512",
+    "special_tokens": {
+      "cls": "[CLS]",
+      "sep": "[SEP]",
+      "unk": "<unk>"
+    },
+    "unk_id": 1,
+    "normalizer": "Sequence(normalizers=[Replace(pattern=String(\"``\"), content=\"\"\"), Replace(pattern=String(\"''\"), content=\"\"\"), Lowercase(), Precompiled(precompiled_charsmap=<sha256 ce10d747170c5e102c99b841d1cdea976d54405ebc44791f9c3636741a894d8f>)])",
+    "file_sha256": {
+      "config.json": "bc3f3a1bb65cab6d31c22636701eb49e64d0920813b53df2703e54fec063ce8d",
+      "spiece.model": "3a1173c2b6e144a02c001e289a05b5dbefddf247c50d4dcf42633158b2968fcb"
+    },
+    "content_call": "tok(text, add_special_tokens=False, truncation=False)"
+  },
+  "default_settings_identity": {
+    "library": "transformers 5.27.1 / tokenizers 0.23.3 / sentencepiece 0.2.3",
+    "id": "ai4bharat/indic-bert",
+    "revision": "4842dd258ecc0546f0d660b76a3b22a9c632f401",
+    "class": "AlbertTokenizer",
+    "is_fast": true,
+    "vocab_size": 200000,
+    "keep_accents": false,
+    "do_lower_case": true,
+    "model_max_length_reported": 1000000000000000019884624838656,
+    "length_check_against": "config.json max_position_embeddings = 512",
+    "special_tokens": {
+      "cls": "[CLS]",
+      "sep": "[SEP]",
+      "unk": "<unk>"
+    },
+    "unk_id": 1,
+    "normalizer": "Sequence(normalizers=[Replace(pattern=String(\"``\"), content=\"\"\"), Replace(pattern=String(\"''\"), content=\"\"\"), NFKD(), StripAccents(), Lowercase(), Precompiled(precompiled_charsmap=<sha256 ce10d747170c5e102c99b841d1cdea976d54405ebc44791f9c3636741a894d8f>)])",
+    "file_sha256": {
+      "config.json": "bc3f3a1bb65cab6d31c22636701eb49e64d0920813b53df2703e54fec063ce8d",
+      "spiece.model": "3a1173c2b6e144a02c001e289a05b5dbefddf247c50d4dcf42633158b2968fcb"
+    },
+    "content_call": "tok(text, add_special_tokens=False, truncation=False)"
+  },
+  "input_check": {
+    "variants": [
+      "P_primary",
+      "S1_no_nfc",
+      "S2_no_csv_decode",
+      "S3_edges_kept",
+      "S4_spaces_collapsed",
+      "S5_zwsp_removed",
+      "S6_serialized_untrimmed",
+      "V0_raw"
+    ],
+    "languages": [
+      "eng_Latn",
+      "hin_Deva",
+      "mar_Deva",
+      "ben_Beng",
+      "kan_Knda",
+      "tam_Taml",
+      "tel_Telu",
+      "mal_Mlym"
+    ],
+    "sentences_per_language": 1012,
+    "sha256_matches_audit": true,
+    "articles": 281
+  },
+  "checks": {
+    "roundtrip_failures": {},
+    "over_max_len": 0,
+    "special_overhead_values": {
+      "2": 64768
+    }
+  },
+  "normalizer_report_primary": {
+    "eng_Latn": {
+      "sentences_changed": 1012,
+      "code_points": {
+        "U+0041": 306,
+        "U+0042": 124,
+        "U+0043": 185,
+        "U+0044": 98,
+        "U+0045": 112,
+        "U+0046": 108,
+        "U+0047": 111,
+        "U+0048": 122,
+        "U+0049": 215,
+        "U+004A": 60,
+        "U+004B": 57,
+        "U+004C": 61,
+        "U+004D": 159,
+        "U+004E": 116,
+        "U+004F": 84,
+        "U+0050": 157,
+        "U+0051": 13,
+        "U+0052": 89,
+        "U+0053": 342,
+        "U+0054": 421,
+        "U+0055": 71,
+        "U+0056": 31,
+        "U+0057": 99,
+        "U+0058": 7,
+        "U+0059": 17,
+        "U+005A": 12,
+        "U+00B2": 2,
+        "U+00BD": 1,
+        "U+00BE": 1,
+        "U+00DC": 1,
+        "U+0130": 1,
+        "U+200B": 2
+      }
+    },
+    "hin_Deva": {
+      "sentences_changed": 42,
+      "code_points": {
+        "U+0041": 14,
+        "U+0043": 6,
+        "U+0044": 6,
+        "U+0045": 4,
+        "U+0046": 1,
+        "U+0047": 2,
+        "U+0048": 4,
+        "U+0049": 3,
+        "U+004C": 1,
+        "U+004D": 13,
+        "U+004E": 12,
+        "U+004F": 2,
+        "U+0050": 6,
+        "U+0051": 1,
+        "U+0053": 15,
+        "U+0054": 11,
+        "U+0055": 6,
+        "U+0056": 2,
+        "U+0057": 3,
+        "U+0058": 1,
+        "U+005A": 3,
+        "U+00BD": 1,
+        "U+00BE": 1,
+        "U+200B": 2,
+        "U+200D": 2
+      }
+    },
+    "mar_Deva": {
+      "sentences_changed": 85,
+      "code_points": {
+        "U+0027": 10,
+        "U+0041": 21,
+        "U+0042": 3,
+        "U+0043": 7,
+        "U+0044": 6,
+        "U+0045": 3,
+        "U+0046": 8,
+        "U+0047": 6,
+        "U+0048": 7,
+        "U+0049": 18,
+        "U+004B": 1,
+        "U+004C": 2,
+        "U+004D": 11,
+        "U+004E": 11,
+        "U+004F": 4,
+        "U+0050": 14,
+        "U+0051": 1,
+        "U+0052": 1,
+        "U+0053": 21,
+        "U+0054": 6,
+        "U+0055": 10,
+        "U+0056": 1,
+        "U+0057": 8,
+        "U+0058": 1,
+        "U+005A": 3,
+        "U+00B2": 2,
+        "U+200D": 27,
+        "U+FFFD": 2
+      }
+    },
+    "ben_Beng": {
+      "sentences_changed": 61,
+      "code_points": {
+        "U+0041": 17,
+        "U+0042": 2,
+        "U+0043": 9,
+        "U+0044": 6,
+        "U+0045": 5,
+        "U+0046": 5,
+        "U+0047": 7,
+        "U+0048": 6,
+        "U+0049": 10,
+        "U+004B": 1,
+        "U+004C": 3,
+        "U+004D": 9,
+        "U+004E": 9,
+        "U+004F": 1,
+        "U+0050": 10,
+        "U+0051": 2,
+        "U+0052": 2,
+        "U+0053": 15,
+        "U+0054": 11,
+        "U+0055": 5,
+        "U+0056": 2,
+        "U+0057": 6,
+        "U+0058": 2,
+        "U+005A": 3,
+        "U+00DC": 1,
+        "U+200C": 9,
+        "U+200D": 2
+      }
+    },
+    "kan_Knda": {
+      "sentences_changed": 337,
+      "code_points": {
+        "U+0041": 15,
+        "U+0042": 4,
+        "U+0043": 13,
+        "U+0044": 7,
+        "U+0045": 5,
+        "U+0046": 7,
+        "U+0047": 8,
+        "U+0048": 6,
+        "U+0049": 19,
+        "U+004B": 2,
+        "U+004D": 13,
+        "U+004E": 18,
+        "U+004F": 5,
+        "U+0050": 11,
+        "U+0051": 2,
+        "U+0052": 2,
+        "U+0053": 24,
+        "U+0054": 13,
+        "U+0055": 13,
+        "U+0056": 3,
+        "U+0057": 6,
+        "U+0058": 5,
+        "U+005A": 4,
+        "U+00B2": 1,
+        "U+00BD": 1,
+        "U+00BE": 1,
+        "U+200C": 458,
+        "U+200D": 70
+      }
+    },
+    "tam_Taml": {
+      "sentences_changed": 72,
+      "code_points": {
+        "U+0041": 17,
+        "U+0042": 5,
+        "U+0043": 14,
+        "U+0044": 10,
+        "U+0045": 7,
+        "U+0046": 8,
+        "U+0047": 7,
+        "U+0048": 8,
+        "U+0049": 16,
+        "U+004B": 2,
+        "U+004C": 3,
+        "U+004D": 17,
+        "U+004E": 10,
+        "U+004F": 2,
+        "U+0050": 12,
+        "U+0051": 2,
+        "U+0052": 3,
+        "U+0053": 23,
+        "U+0054": 16,
+        "U+0055": 11,
+        "U+0056": 2,
+        "U+0057": 2,
+        "U+0058": 3,
+        "U+005A": 3,
+        "U+00B2": 1,
+        "U+200B": 10
+      }
+    },
+    "tel_Telu": {
+      "sentences_changed": 254,
+      "code_points": {
+        "U+0041": 26,
+        "U+0042": 15,
+        "U+0043": 26,
+        "U+0044": 19,
+        "U+0045": 12,
+        "U+0046": 21,
+        "U+0047": 17,
+        "U+0048": 16,
+        "U+0049": 29,
+        "U+004A": 3,
+        "U+004B": 7,
+        "U+004C": 5,
+        "U+004D": 28,
+        "U+004E": 20,
+        "U+004F": 8,
+        "U+0050": 33,
+        "U+0051": 2,
+        "U+0052": 9,
+        "U+0053": 46,
+        "U+0054": 21,
+        "U+0055": 27,
+        "U+0056": 5,
+        "U+0057": 10,
+        "U+0058": 6,
+        "U+005A": 2,
+        "U+00B2": 2,
+        "U+00BD": 1,
+        "U+00BE": 1,
+        "U+200B": 19,
+        "U+200C": 228
+      }
+    },
+    "mal_Mlym": {
+      "sentences_changed": 276,
+      "code_points": {
+        "U+0027": 4,
+        "U+0041": 5,
+        "U+0042": 4,
+        "U+0043": 5,
+        "U+0044": 3,
+        "U+0045": 4,
+        "U+0046": 2,
+        "U+0047": 4,
+        "U+0048": 1,
+        "U+0049": 9,
+        "U+004C": 1,
+        "U+004D": 9,
+        "U+004E": 4,
+        "U+004F": 1,
+        "U+0050": 4,
+        "U+0053": 7,
+        "U+0054": 3,
+        "U+0055": 5,
+        "U+0056": 1,
+        "U+0057": 1,
+        "U+0058": 2,
+        "U+005A": 2,
+        "U+200C": 302,
+        "U+200D": 147
+      }
+    }
+  },
+  "settings_comparison_primary": {
+    "eng_Latn": {
+      "keep_accents_true": {
+        "content_tokens": 30363,
+        "unk_tokens": 7,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1006,
+          "other": 6
+        }
+      },
+      "library_default": {
+        "content_tokens": 30338,
+        "unk_tokens": 1,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1011,
+          "other": 1
+        }
+      },
+      "marks_in_text": {
+        "Mn": 0,
+        "Mc": 0
+      }
+    },
+    "hin_Deva": {
+      "keep_accents_true": {
+        "content_tokens": 32272,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 20529,
+          "Mc": 19916
+        },
+        "roundtrip": {
+          "exact": 965,
+          "equals_own_normalization": 47,
+          "other": 0
+        }
+      },
+      "library_default": {
+        "content_tokens": 43480,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 20529,
+        "Mc": 19916
+      }
+    },
+    "mar_Deva": {
+      "keep_accents_true": {
+        "content_tokens": 28716,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 20581,
+          "Mc": 23188
+        },
+        "roundtrip": {
+          "exact": 875,
+          "equals_own_normalization": 137,
+          "other": 0
+        }
+      },
+      "library_default": {
+        "content_tokens": 44486,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 20581,
+        "Mc": 23188
+      }
+    },
+    "ben_Beng": {
+      "keep_accents_true": {
+        "content_tokens": 27774,
+        "unk_tokens": 3,
+        "marks_after_decode": {
+          "Mn": 12913,
+          "Mc": 28208
+        },
+        "roundtrip": {
+          "exact": 882,
+          "equals_own_normalization": 127,
+          "other": 3
+        }
+      },
+      "library_default": {
+        "content_tokens": 47476,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 12913,
+        "Mc": 28208
+      }
+    },
+    "kan_Knda": {
+      "keep_accents_true": {
+        "content_tokens": 27455,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 25543,
+          "Mc": 21585
+        },
+        "roundtrip": {
+          "exact": 524,
+          "equals_own_normalization": 488,
+          "other": 0
+        }
+      },
+      "library_default": {
+        "content_tokens": 51587,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 25543,
+        "Mc": 21585
+      }
+    },
+    "tam_Taml": {
+      "keep_accents_true": {
+        "content_tokens": 28097,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 22732,
+          "Mc": 31675
+        },
+        "roundtrip": {
+          "exact": 876,
+          "equals_own_normalization": 136,
+          "other": 0
+        }
+      },
+      "library_default": {
+        "content_tokens": 56449,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 22732,
+        "Mc": 31675
+      }
+    },
+    "tel_Telu": {
+      "keep_accents_true": {
+        "content_tokens": 27245,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 34716,
+          "Mc": 12750
+        },
+        "roundtrip": {
+          "exact": 649,
+          "equals_own_normalization": 363,
+          "other": 0
+        }
+      },
+      "library_default": {
+        "content_tokens": 48219,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 34716,
+        "Mc": 12750
+      }
+    },
+    "mal_Mlym": {
+      "keep_accents_true": {
+        "content_tokens": 27682,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 27683,
+          "Mc": 25344
+        },
+        "roundtrip": {
+          "exact": 696,
+          "equals_own_normalization": 316,
+          "other": 0
+        }
+      },
+      "library_default": {
+        "content_tokens": 56102,
+        "unk_tokens": 0,
+        "marks_after_decode": {
+          "Mn": 0,
+          "Mc": 0
+        },
+        "roundtrip": {
+          "exact": 0,
+          "equals_own_normalization": 1012,
+          "other": 0
+        }
+      },
+      "marks_in_text": {
+        "Mn": 27683,
+        "Mc": 25344
+      }
+    }
+  },
+  "zw_effects_primary": {
+    "eng_Latn": {
+      "U+200C": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      },
+      "U+200D": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      }
+    },
+    "hin_Deva": {
+      "U+200C": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      },
+      "U+200D": {
+        "occurrences": 2,
+        "sentences": 2,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 2,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 3
+      }
+    },
+    "mar_Deva": {
+      "U+200C": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      },
+      "U+200D": {
+        "occurrences": 27,
+        "sentences": 27,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 27,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 31
+      }
+    },
+    "ben_Beng": {
+      "U+200C": {
+        "occurrences": 9,
+        "sentences": 8,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 9,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 1
+      },
+      "U+200D": {
+        "occurrences": 2,
+        "sentences": 2,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 2,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 2
+      }
+    },
+    "kan_Knda": {
+      "U+200C": {
+        "occurrences": 458,
+        "sentences": 284,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 458,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 177
+      },
+      "U+200D": {
+        "occurrences": 70,
+        "sentences": 60,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 70,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 6
+      }
+    },
+    "tam_Taml": {
+      "U+200C": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      },
+      "U+200D": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      }
+    },
+    "tel_Telu": {
+      "U+200C": {
+        "occurrences": 228,
+        "sentences": 139,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 228,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 83
+      },
+      "U+200D": {
+        "occurrences": 0,
+        "sentences": 0,
+        "normalizer_outcome": {},
+        "tokens_with_minus_without": 0
+      }
+    },
+    "mal_Mlym": {
+      "U+200C": {
+        "occurrences": 302,
+        "sentences": 214,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 302,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 234
+      },
+      "U+200D": {
+        "occurrences": 147,
+        "sentences": 53,
+        "normalizer_outcome": {
+          "kept": 0,
+          "to_space": 147,
+          "unaccounted": 0
+        },
+        "tokens_with_minus_without": 36
+      }
+    }
+  },
+  "roundtrip_primary": {
+    "eng_Latn": {
+      "exact": 0,
+      "equals_own_normalization": 1006,
+      "other": 6
+    },
+    "hin_Deva": {
+      "exact": 965,
+      "equals_own_normalization": 47,
+      "other": 0
+    },
+    "mar_Deva": {
+      "exact": 875,
+      "equals_own_normalization": 137,
+      "other": 0
+    },
+    "ben_Beng": {
+      "exact": 882,
+      "equals_own_normalization": 127,
+      "other": 3
+    },
+    "kan_Knda": {
+      "exact": 524,
+      "equals_own_normalization": 488,
+      "other": 0
+    },
+    "tam_Taml": {
+      "exact": 876,
+      "equals_own_normalization": 136,
+      "other": 0
+    },
+    "tel_Telu": {
+      "exact": 649,
+      "equals_own_normalization": 363,
+      "other": 0
+    },
+    "mal_Mlym": {
+      "exact": 696,
+      "equals_own_normalization": 316,
+      "other": 0
+    }
+  },
+  "totals": {
+    "P_primary": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337439,
+        "graphemes": 85956,
+        "words": 25643,
+        "indic-bert": 32272
+      },
+      "mar_Deva": {
+        "bytes": 355230,
+        "graphemes": 80007,
+        "words": 19036,
+        "indic-bert": 28716
+      },
+      "ben_Beng": {
+        "bytes": 348380,
+        "graphemes": 81294,
+        "words": 19491,
+        "indic-bert": 27774
+      },
+      "kan_Knda": {
+        "bytes": 375341,
+        "graphemes": 90371,
+        "words": 16100,
+        "indic-bert": 27455
+      },
+      "tam_Taml": {
+        "bytes": 421360,
+        "graphemes": 99449,
+        "words": 16763,
+        "indic-bert": 28097
+      },
+      "tel_Telu": {
+        "bytes": 353225,
+        "graphemes": 76131,
+        "words": 16936,
+        "indic-bert": 27245
+      },
+      "mal_Mlym": {
+        "bytes": 411488,
+        "graphemes": 79164,
+        "words": 14924,
+        "indic-bert": 27682
+      }
+    },
+    "S1_no_nfc": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337073,
+        "graphemes": 85956,
+        "words": 25643,
+        "indic-bert": 32274
+      },
+      "mar_Deva": {
+        "bytes": 355230,
+        "graphemes": 80007,
+        "words": 19036,
+        "indic-bert": 28716
+      },
+      "ben_Beng": {
+        "bytes": 344333,
+        "graphemes": 81294,
+        "words": 19491,
+        "indic-bert": 27802
+      },
+      "kan_Knda": {
+        "bytes": 375380,
+        "graphemes": 90371,
+        "words": 16100,
+        "indic-bert": 27481
+      },
+      "tam_Taml": {
+        "bytes": 421366,
+        "graphemes": 99449,
+        "words": 16763,
+        "indic-bert": 28101
+      },
+      "tel_Telu": {
+        "bytes": 353240,
+        "graphemes": 76131,
+        "words": 16936,
+        "indic-bert": 27254
+      },
+      "mal_Mlym": {
+        "bytes": 411500,
+        "graphemes": 79164,
+        "words": 14924,
+        "indic-bert": 27687
+      }
+    },
+    "S2_no_csv_decode": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337439,
+        "graphemes": 85956,
+        "words": 25643,
+        "indic-bert": 32272
+      },
+      "mar_Deva": {
+        "bytes": 355511,
+        "graphemes": 80288,
+        "words": 19046,
+        "indic-bert": 28976
+      },
+      "ben_Beng": {
+        "bytes": 348729,
+        "graphemes": 81643,
+        "words": 19506,
+        "indic-bert": 28095
+      },
+      "kan_Knda": {
+        "bytes": 375341,
+        "graphemes": 90371,
+        "words": 16100,
+        "indic-bert": 27455
+      },
+      "tam_Taml": {
+        "bytes": 421635,
+        "graphemes": 99724,
+        "words": 16775,
+        "indic-bert": 28348
+      },
+      "tel_Telu": {
+        "bytes": 353661,
+        "graphemes": 76567,
+        "words": 16938,
+        "indic-bert": 27673
+      },
+      "mal_Mlym": {
+        "bytes": 411741,
+        "graphemes": 79417,
+        "words": 14930,
+        "indic-bert": 27918
+      }
+    },
+    "S3_edges_kept": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337460,
+        "graphemes": 85977,
+        "words": 25643,
+        "indic-bert": 32272
+      },
+      "mar_Deva": {
+        "bytes": 355443,
+        "graphemes": 80220,
+        "words": 19036,
+        "indic-bert": 28716
+      },
+      "ben_Beng": {
+        "bytes": 348395,
+        "graphemes": 81309,
+        "words": 19491,
+        "indic-bert": 27774
+      },
+      "kan_Knda": {
+        "bytes": 375441,
+        "graphemes": 90471,
+        "words": 16100,
+        "indic-bert": 27455
+      },
+      "tam_Taml": {
+        "bytes": 421374,
+        "graphemes": 99463,
+        "words": 16763,
+        "indic-bert": 28097
+      },
+      "tel_Telu": {
+        "bytes": 353263,
+        "graphemes": 76169,
+        "words": 16936,
+        "indic-bert": 27245
+      },
+      "mal_Mlym": {
+        "bytes": 411497,
+        "graphemes": 79173,
+        "words": 14924,
+        "indic-bert": 27682
+      }
+    },
+    "S4_spaces_collapsed": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337433,
+        "graphemes": 85950,
+        "words": 25643,
+        "indic-bert": 32272
+      },
+      "mar_Deva": {
+        "bytes": 355151,
+        "graphemes": 79928,
+        "words": 19036,
+        "indic-bert": 28716
+      },
+      "ben_Beng": {
+        "bytes": 348300,
+        "graphemes": 81214,
+        "words": 19491,
+        "indic-bert": 27774
+      },
+      "kan_Knda": {
+        "bytes": 374964,
+        "graphemes": 89994,
+        "words": 16100,
+        "indic-bert": 27455
+      },
+      "tam_Taml": {
+        "bytes": 421262,
+        "graphemes": 99351,
+        "words": 16763,
+        "indic-bert": 28097
+      },
+      "tel_Telu": {
+        "bytes": 352987,
+        "graphemes": 75893,
+        "words": 16936,
+        "indic-bert": 27245
+      },
+      "mal_Mlym": {
+        "bytes": 411420,
+        "graphemes": 79096,
+        "words": 14924,
+        "indic-bert": 27682
+      }
+    },
+    "S5_zwsp_removed": {
+      "eng_Latn": {
+        "bytes": 132090,
+        "graphemes": 131964,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337433,
+        "graphemes": 85954,
+        "words": 25643,
+        "indic-bert": 32272
+      },
+      "mar_Deva": {
+        "bytes": 355230,
+        "graphemes": 80007,
+        "words": 19036,
+        "indic-bert": 28716
+      },
+      "ben_Beng": {
+        "bytes": 348380,
+        "graphemes": 81294,
+        "words": 19491,
+        "indic-bert": 27774
+      },
+      "kan_Knda": {
+        "bytes": 375341,
+        "graphemes": 90371,
+        "words": 16100,
+        "indic-bert": 27455
+      },
+      "tam_Taml": {
+        "bytes": 421330,
+        "graphemes": 99439,
+        "words": 16763,
+        "indic-bert": 28097
+      },
+      "tel_Telu": {
+        "bytes": 353168,
+        "graphemes": 76097,
+        "words": 16936,
+        "indic-bert": 27242
+      },
+      "mal_Mlym": {
+        "bytes": 411488,
+        "graphemes": 79164,
+        "words": 14924,
+        "indic-bert": 27682
+      }
+    },
+    "S6_serialized_untrimmed": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337460,
+        "graphemes": 85977,
+        "words": 25643,
+        "indic-bert": 32272
+      },
+      "mar_Deva": {
+        "bytes": 355712,
+        "graphemes": 80489,
+        "words": 19046,
+        "indic-bert": 28976
+      },
+      "ben_Beng": {
+        "bytes": 348729,
+        "graphemes": 81643,
+        "words": 19506,
+        "indic-bert": 28095
+      },
+      "kan_Knda": {
+        "bytes": 375441,
+        "graphemes": 90471,
+        "words": 16100,
+        "indic-bert": 27455
+      },
+      "tam_Taml": {
+        "bytes": 421635,
+        "graphemes": 99724,
+        "words": 16775,
+        "indic-bert": 28348
+      },
+      "tel_Telu": {
+        "bytes": 353696,
+        "graphemes": 76602,
+        "words": 16938,
+        "indic-bert": 27673
+      },
+      "mal_Mlym": {
+        "bytes": 411741,
+        "graphemes": 79417,
+        "words": 14930,
+        "indic-bert": 27918
+      }
+    },
+    "V0_raw": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "indic-bert": 30363
+      },
+      "hin_Deva": {
+        "bytes": 337094,
+        "graphemes": 85977,
+        "words": 25643,
+        "indic-bert": 32274
+      },
+      "mar_Deva": {
+        "bytes": 355712,
+        "graphemes": 80489,
+        "words": 19046,
+        "indic-bert": 28976
+      },
+      "ben_Beng": {
+        "bytes": 344682,
+        "graphemes": 81643,
+        "words": 19506,
+        "indic-bert": 28123
+      },
+      "kan_Knda": {
+        "bytes": 375480,
+        "graphemes": 90471,
+        "words": 16100,
+        "indic-bert": 27481
+      },
+      "tam_Taml": {
+        "bytes": 421641,
+        "graphemes": 99724,
+        "words": 16775,
+        "indic-bert": 28352
+      },
+      "tel_Telu": {
+        "bytes": 353711,
+        "graphemes": 76602,
+        "words": 16938,
+        "indic-bert": 27682
+      },
+      "mal_Mlym": {
+        "bytes": 411753,
+        "graphemes": 79417,
+        "words": 14930,
+        "indic-bert": 27923
+      }
+    }
+  }
+}

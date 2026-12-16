@@ -1,0 +1,1 @@
+inputs: {'params': 4200000000.0, 'layers': 28, 'q_heads': 24, 'kv_heads': 8, 'head_dim': 128, 'd_model': 3072, 'weight_bytes_per_param': 2, 'kv_bytes_per_elem': 2, 'gpu_gb': 24.0, 'gpu_memory_utilization': 0.92, 'overhead_gb': 1.6, 'max_model_len': 4096}

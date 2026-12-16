@@ -1,0 +1,36 @@
+{
+  "exp_id": "C-CALC-006",
+  "note": "C-FIX-002: independent second route for C-CALC-005",
+  "command": "submission/.venv/bin/python submission/partC/check_independent.py",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-15T12:59:43+00:00",
+  "duration_s": 0.43,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partC/config/c_inputs.json": "7e3455f1e460f0c75b807a18149cb74d2ba6904db1662dfe49a9581e7209b4d5",
+    "submission/partC/check_independent.py": "90f71abca2933a88385d69dc313ce77feb9b04ef40bb4f76c1a839a3b43abfa4",
+    "submission/partB/results/B1-CALC-001/capacity/capacity.json": "c4c02609f147b4ab6aeb89d66431115ebb64755a0f286f8f183fb53dc7342130",
+    "submission/partA/results/A3-EXP-004b/boot/bootstrap.json": "7fa1aed67657566e83b79a24fe07695d21d114574e6134d414a3591685c615dd",
+    "bench/bench_log.csv": "e6081ebfb5898b871929773c24ae1192dcd2e1cc6bf00aea647683ad39e98b89"
+  },
+  "hashed_dirs": {},
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

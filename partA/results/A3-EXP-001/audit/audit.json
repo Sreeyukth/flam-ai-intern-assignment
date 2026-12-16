@@ -1,0 +1,2202 @@
+{
+  "operations": {
+    "csv_decode": {
+      "class": "serialization correction",
+      "alone_on_raw": {
+        "eng_Latn": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "hin_Deva": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "mar_Deva": {
+          "sentences_changed": 64,
+          "codepoints_net": -269,
+          "codepoints_touched": 269,
+          "utf8_bytes_net": -269,
+          "graphemes_net": -269,
+          "whitespace_words_net": -10,
+          "examples": [
+            {
+              "id": "devtest-0005",
+              "before": "\"डॅनीयस म्हणाले, \"\"आत्ता सध्या …",
+              "after": "डॅनीयस म्हणाले, \"आत्ता सध्या आ…",
+              "first_change": "U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            },
+            {
+              "id": "devtest-0046",
+              "before": "\"टिप्पणी देण्यास सांगितले असता,…",
+              "after": "टिप्पणी देण्यास सांगितले असता,…",
+              "first_change": "U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            }
+          ]
+        },
+        "ben_Beng": {
+          "sentences_changed": 67,
+          "codepoints_net": -334,
+          "codepoints_touched": 334,
+          "utf8_bytes_net": -334,
+          "graphemes_net": -334,
+          "whitespace_words_net": -15,
+          "examples": [
+            {
+              "id": "devtest-0001",
+              "before": "\"\"\"আমাদের এখন ৪-মাস-বয়সী ডায়াবেট…",
+              "after": "\"আমাদের এখন ৪-মাস-বয়সী ডায়াবেট…",
+              "first_change": "U+0022 U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            },
+            {
+              "id": "devtest-0005",
+              "before": "\"\"\"দানিয়াস বলেছিলেন, \"\"\"\"এখন আমর…",
+              "after": "দানিয়াস বলেছিলেন, \"এখন আমরা ক…",
+              "first_change": "U+0022 U+0022 U+0022 -> (deleted)",
+              "changes_in_sentence": 4
+            }
+          ]
+        },
+        "kan_Knda": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "tam_Taml": {
+          "sentences_changed": 60,
+          "codepoints_net": -261,
+          "codepoints_touched": 261,
+          "utf8_bytes_net": -261,
+          "graphemes_net": -261,
+          "whitespace_words_net": -12,
+          "examples": [
+            {
+              "id": "devtest-0001",
+              "before": "\"\"\"எங்களிடம் இப்போது␠␠4-மாத-வயது…",
+              "after": "\"எங்களிடம் இப்போது␠␠4-மாத-வயது…",
+              "first_change": "U+0022 U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            },
+            {
+              "id": "devtest-0005",
+              "before": "\"\"\"இப்போது நாம் ஒன்றும் செய்யவில…",
+              "after": "\"இப்போது நாம் ஒன்றும் செய்யவில…",
+              "first_change": "U+0022 U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            }
+          ]
+        },
+        "tel_Telu": {
+          "sentences_changed": 68,
+          "codepoints_net": -433,
+          "codepoints_touched": 433,
+          "utf8_bytes_net": -433,
+          "graphemes_net": -433,
+          "whitespace_words_net": -2,
+          "examples": [
+            {
+              "id": "devtest-0001",
+              "before": "\"\"\"\"\"\"\"ఇప్పుడు మావద్ద 4 నెలల వయస్సు …",
+              "after": "\"ఇప్పుడు మావద్ద 4 నెలల వయస్సు …",
+              "first_change": "U+0022 U+0022 U+0022 U+0022 U+0022 U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            },
+            {
+              "id": "devtest-0005",
+              "before": "\"\"\"ప్రస్తుతం మనం ఏ పని చేయడం లేద…",
+              "after": "\"ప్రస్తుతం మనం ఏ పని చేయడం లేద…",
+              "first_change": "U+0022 U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            }
+          ]
+        },
+        "mal_Mlym": {
+          "sentences_changed": 58,
+          "codepoints_net": -244,
+          "codepoints_touched": 244,
+          "utf8_bytes_net": -244,
+          "graphemes_net": -244,
+          "whitespace_words_net": -6,
+          "examples": [
+            {
+              "id": "devtest-0005",
+              "before": "\"ഡാനിയസ് പറഞ്ഞു, \"\"ഇപ്പോൾ ഞങ്ങൾ…",
+              "after": "ഡാനിയസ് പറഞ്ഞു, \"ഇപ്പോൾ ഞങ്ങൾ …",
+              "first_change": "U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            },
+            {
+              "id": "devtest-0046",
+              "before": "\"അഭിപ്രായം ആരാഞ്ഞപ്പോൾ മില്ലർ പ…",
+              "after": "അഭിപ്രായം ആരാഞ്ഞപ്പോൾ മില്ലർ പ…",
+              "first_change": "U+0022 -> (deleted)",
+              "changes_in_sentence": 3
+            }
+          ]
+        }
+      },
+      "in_design": {
+        "compared": "S2_no_csv_decode -> P_primary",
+        "per_language": {
+          "eng_Latn": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "hin_Deva": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "mar_Deva": {
+            "sentences_changed": 64,
+            "codepoints_net": -281,
+            "codepoints_touched": 281,
+            "utf8_bytes_net": -281,
+            "graphemes_net": -281,
+            "whitespace_words_net": -10,
+            "examples": [
+              {
+                "id": "devtest-0005",
+                "before": "\"डॅनीयस म्हणाले, \"\"आत्ता सध्या …",
+                "after": "डॅनीयस म्हणाले, \"आत्ता सध्या आ…",
+                "first_change": "U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              },
+              {
+                "id": "devtest-0046",
+                "before": "\"टिप्पणी देण्यास सांगितले असता,…",
+                "after": "टिप्पणी देण्यास सांगितले असता,…",
+                "first_change": "U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              }
+            ]
+          },
+          "ben_Beng": {
+            "sentences_changed": 67,
+            "codepoints_net": -349,
+            "codepoints_touched": 349,
+            "utf8_bytes_net": -349,
+            "graphemes_net": -349,
+            "whitespace_words_net": -15,
+            "examples": [
+              {
+                "id": "devtest-0001",
+                "before": "\"\"\"আমাদের এখন ৪-মাস-বয়সী ডায়াব…",
+                "after": "\"আমাদের এখন ৪-মাস-বয়সী ডায়াব…",
+                "first_change": "U+0022 U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              },
+              {
+                "id": "devtest-0005",
+                "before": "\"\"\"দানিয়াস বলেছিলেন, \"\"\"\"এখন আমর…",
+                "after": "দানিয়াস বলেছিলেন, \"এখন আমরা ক…",
+                "first_change": "U+0022 U+0022 U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              }
+            ]
+          },
+          "kan_Knda": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "tam_Taml": {
+            "sentences_changed": 60,
+            "codepoints_net": -275,
+            "codepoints_touched": 275,
+            "utf8_bytes_net": -275,
+            "graphemes_net": -275,
+            "whitespace_words_net": -12,
+            "examples": [
+              {
+                "id": "devtest-0001",
+                "before": "\"\"\"எங்களிடம் இப்போது␠␠4-மாத-வயது…",
+                "after": "\"எங்களிடம் இப்போது␠␠4-மாத-வயது…",
+                "first_change": "U+0022 U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              },
+              {
+                "id": "devtest-0005",
+                "before": "\"\"\"இப்போது நாம் ஒன்றும் செய்யவில…",
+                "after": "\"இப்போது நாம் ஒன்றும் செய்யவில…",
+                "first_change": "U+0022 U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              }
+            ]
+          },
+          "tel_Telu": {
+            "sentences_changed": 68,
+            "codepoints_net": -436,
+            "codepoints_touched": 436,
+            "utf8_bytes_net": -436,
+            "graphemes_net": -436,
+            "whitespace_words_net": -2,
+            "examples": [
+              {
+                "id": "devtest-0001",
+                "before": "\"\"\"\"\"\"\"ఇప్పుడు మావద్ద 4 నెలల వయస్సు …",
+                "after": "\"ఇప్పుడు మావద్ద 4 నెలల వయస్సు …",
+                "first_change": "U+0022 U+0022 U+0022 U+0022 U+0022 U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              },
+              {
+                "id": "devtest-0005",
+                "before": "\"\"\"ప్రస్తుతం మనం ఏ పని చేయడం లేద…",
+                "after": "\"ప్రస్తుతం మనం ఏ పని చేయడం లేద…",
+                "first_change": "U+0022 U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              }
+            ]
+          },
+          "mal_Mlym": {
+            "sentences_changed": 58,
+            "codepoints_net": -253,
+            "codepoints_touched": 253,
+            "utf8_bytes_net": -253,
+            "graphemes_net": -253,
+            "whitespace_words_net": -6,
+            "examples": [
+              {
+                "id": "devtest-0005",
+                "before": "\"ഡാനിയസ് പറഞ്ഞു, \"\"ഇപ്പോൾ ഞങ്ങൾ…",
+                "after": "ഡാനിയസ് പറഞ്ഞു, \"ഇപ്പോൾ ഞങ്ങൾ …",
+                "first_change": "U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              },
+              {
+                "id": "devtest-0046",
+                "before": "\"അഭിപ്രായം ആരാഞ്ഞപ്പോൾ മില്ലർ പ…",
+                "after": "അഭിപ്രായം ആരാഞ്ഞപ്പോൾ മില്ലർ പ…",
+                "first_change": "U+0022 -> (deleted)",
+                "changes_in_sentence": 3
+              }
+            ]
+          }
+        }
+      }
+    },
+    "nfc": {
+      "class": "Unicode normalization (canonical equivalence)",
+      "alone_on_raw": {
+        "eng_Latn": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "hin_Deva": {
+          "sentences_changed": 93,
+          "codepoints_net": 122,
+          "codepoints_touched": 368,
+          "utf8_bytes_net": 366,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0006",
+              "before": "…कंपनी तब शुरू हुई जब उसके दरवाज़े की घंटी उसके गेराज में स्थित…",
+              "after": "…कंपनी तब शुरू हुई जब उसके दरवाज़े की घंटी उसके गेराज में स्थित…",
+              "first_change": "U+095B -> U+091C U+093C",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0025",
+              "before": "…ड ट्रंप ने प्रेस सेक्रेटरी के ज़रिए दिए बयान में बताया कि यूएस…",
+              "after": "…ड ट्रंप ने प्रेस सेक्रेटरी के ज़रिए दिए बयान में बताया कि यूएस…",
+              "first_change": "U+095B -> U+091C U+093C",
+              "changes_in_sentence": 2
+            }
+          ]
+        },
+        "mar_Deva": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "ben_Beng": {
+          "sentences_changed": 609,
+          "codepoints_net": 1349,
+          "codepoints_touched": 4191,
+          "utf8_bytes_net": 4047,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0001",
+              "before": "\"\"\"আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আছে…",
+              "after": "\"\"\"আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আ…",
+              "first_change": "U+09DF -> U+09AF U+09BC",
+              "changes_in_sentence": 4
+            },
+            {
+              "id": "devtest-0002",
+              "before": "…িফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ …",
+              "after": "…িফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ …",
+              "first_change": "U+09DF -> U+09AF U+09BC",
+              "changes_in_sentence": 8
+            }
+          ]
+        },
+        "kan_Knda": {
+          "sentences_changed": 7,
+          "codepoints_net": -13,
+          "codepoints_touched": 35,
+          "utf8_bytes_net": -39,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0215",
+              "before": "… ರಲ್ಲಿ ಅವರು ಬ್ರೂಕ್ಸ್ ಮತ್ತು ಗ್ರೋಯ್ನಿಂಗ್ ಜೊತೆ ಸಿಂಪ್ಸನ್ಸ್ ರಚಿಸಲ…",
+              "after": "… ರಲ್ಲಿ ಅವರು ಬ್ರೂಕ್ಸ್ ಮತ್ತು ಗ್ರೋಯ್ನಿಂಗ್ ಜೊತೆ ಸಿಂಪ್ಸನ್ಸ್ ರಚಿಸಲು…",
+              "first_change": "U+0CC6 U+0CC2 U+0CD5 -> U+0CCB",
+              "changes_in_sentence": 4
+            },
+            {
+              "id": "devtest-0321",
+              "before": "…ರಬಲ ಮಹಿಳೆ\" ಎಂದು ಟಾಮಿ ಡ್ರೀಮರ್ ಹೇಳಿದರು.",
+              "after": "…ರಬಲ ಮಹಿಳೆ\" ಎಂದು ಟಾಮಿ ಡ್ರೀಮರ್ ಹೇಳಿದರು.",
+              "first_change": "U+0CC6 U+0CD5 -> U+0CC7",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "tam_Taml": {
+          "sentences_changed": 2,
+          "codepoints_net": -2,
+          "codepoints_touched": 6,
+          "utf8_bytes_net": -6,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0103",
+              "before": "…கும், பூமிக்கு மேலே நானூற்று தொள்ளாயிரத்து ஒன்று மைல்களில் மோ…",
+              "after": "…கும், பூமிக்கு மேலே நானூற்று தொள்ளாயிரத்து ஒன்று மைல்களில் மோ…",
+              "first_change": "U+0BC6 U+0BBE -> U+0BCA",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0868",
+              "before": "…ன் செம்மையற்ற உணர்வுகள் அதன் தொடர்புகள் காரணமாகும். \"",
+              "after": "…ன் செம்மையற்ற உணர்வுகள் அதன் தொடர்புகள் காரணமாகும். \"",
+              "first_change": "U+0BC6 U+0BBE -> U+0BCA",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "tel_Telu": {
+          "sentences_changed": 1,
+          "codepoints_net": -5,
+          "codepoints_touched": 15,
+          "utf8_bytes_net": -15,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0855",
+              "before": "…సంబంధించిన కానీ సాధారణంగా ఆల్పైన్ శైలి అధిరోహణ స్కై పర్యటన …",
+              "after": "…సంబంధించిన కానీ సాధారణంగా ఆల్పైన్ శైలి అధిరోహణ స్కై పర్యటన లే…",
+              "first_change": "U+0C46 U+0C56 -> U+0C48",
+              "changes_in_sentence": 5
+            }
+          ]
+        },
+        "mal_Mlym": {
+          "sentences_changed": 4,
+          "codepoints_net": -4,
+          "codepoints_touched": 12,
+          "utf8_bytes_net": -12,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0369",
+              "before": "… നിറഞ്ഞ ഗർജ്ജിക്കുന്ന ഇരമ്പം പോലെ അല്ല, എന്നാൽ മുരളുന്ന, അലറി…",
+              "after": "… നിറഞ്ഞ ഗർജ്ജിക്കുന്ന ഇരമ്പം പോലെ അല്ല, എന്നാൽ മുരളുന്ന, അലറി…",
+              "first_change": "U+0D47 U+0D3E -> U+0D4B",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0468",
+              "before": "…തെ \"\"ഡൌൺ-വില്ലു അടയാളം\"\" ഒരു കൊളുത്ത് അല്ലെങ്കിൽ ചതുരം പോലെ ക…",
+              "after": "…തെ \"\"ഡൌൺ-വില്ലു അടയാളം\"\" ഒരു കൊളുത്ത് അല്ലെങ്കിൽ ചതുരം പോലെ ക…",
+              "first_change": "U+0D46 U+0D3E -> U+0D4A",
+              "changes_in_sentence": 1
+            }
+          ]
+        }
+      },
+      "in_design": {
+        "compared": "S1_no_nfc -> P_primary",
+        "per_language": {
+          "eng_Latn": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "hin_Deva": {
+            "sentences_changed": 93,
+            "codepoints_net": 122,
+            "codepoints_touched": 368,
+            "utf8_bytes_net": 366,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0006",
+                "before": "…कंपनी तब शुरू हुई जब उसके दरवाज़े की घंटी उसके गेराज में स्थित…",
+                "after": "…कंपनी तब शुरू हुई जब उसके दरवाज़े की घंटी उसके गेराज में स्थित…",
+                "first_change": "U+095B -> U+091C U+093C",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0025",
+                "before": "…ड ट्रंप ने प्रेस सेक्रेटरी के ज़रिए दिए बयान में बताया कि यूएस…",
+                "after": "…ड ट्रंप ने प्रेस सेक्रेटरी के ज़रिए दिए बयान में बताया कि यूएस…",
+                "first_change": "U+095B -> U+091C U+093C",
+                "changes_in_sentence": 2
+              }
+            ]
+          },
+          "mar_Deva": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "ben_Beng": {
+            "sentences_changed": 609,
+            "codepoints_net": 1349,
+            "codepoints_touched": 4191,
+            "utf8_bytes_net": 4047,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0001",
+                "before": "\"আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আছে…",
+                "after": "\"আমাদের এখন ৪-মাস-বয়সী ডায়াবেটিস রোগ ছাড়া ইদুর আ…",
+                "first_change": "U+09DF -> U+09AF U+09BC",
+                "changes_in_sentence": 4
+              },
+              {
+                "id": "devtest-0002",
+                "before": "…িফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ …",
+                "after": "…িফ্যাক্সে ডালহৌসি বিশ্ববিদ্যালয়ের মেডিসিন বিভাগের প্রফেসর ডঃ …",
+                "first_change": "U+09DF -> U+09AF U+09BC",
+                "changes_in_sentence": 8
+              }
+            ]
+          },
+          "kan_Knda": {
+            "sentences_changed": 7,
+            "codepoints_net": -13,
+            "codepoints_touched": 35,
+            "utf8_bytes_net": -39,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0215",
+                "before": "… ರಲ್ಲಿ ಅವರು ಬ್ರೂಕ್ಸ್ ಮತ್ತು ಗ್ರೋಯ್ನಿಂಗ್ ಜೊತೆ ಸಿಂಪ್ಸನ್ಸ್ ರಚಿಸಲ…",
+                "after": "… ರಲ್ಲಿ ಅವರು ಬ್ರೂಕ್ಸ್ ಮತ್ತು ಗ್ರೋಯ್ನಿಂಗ್ ಜೊತೆ ಸಿಂಪ್ಸನ್ಸ್ ರಚಿಸಲು…",
+                "first_change": "U+0CC6 U+0CC2 U+0CD5 -> U+0CCB",
+                "changes_in_sentence": 4
+              },
+              {
+                "id": "devtest-0321",
+                "before": "…ರಬಲ ಮಹಿಳೆ\" ಎಂದು ಟಾಮಿ ಡ್ರೀಮರ್ ಹೇಳಿದರು.",
+                "after": "…ರಬಲ ಮಹಿಳೆ\" ಎಂದು ಟಾಮಿ ಡ್ರೀಮರ್ ಹೇಳಿದರು.",
+                "first_change": "U+0CC6 U+0CD5 -> U+0CC7",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "tam_Taml": {
+            "sentences_changed": 2,
+            "codepoints_net": -2,
+            "codepoints_touched": 6,
+            "utf8_bytes_net": -6,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0103",
+                "before": "…கும், பூமிக்கு மேலே நானூற்று தொள்ளாயிரத்து ஒன்று மைல்களில் மோ…",
+                "after": "…கும், பூமிக்கு மேலே நானூற்று தொள்ளாயிரத்து ஒன்று மைல்களில் மோ…",
+                "first_change": "U+0BC6 U+0BBE -> U+0BCA",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0868",
+                "before": "…ன் செம்மையற்ற உணர்வுகள் அதன் தொடர்புகள் காரணமாகும்.",
+                "after": "…ன் செம்மையற்ற உணர்வுகள் அதன் தொடர்புகள் காரணமாகும்.",
+                "first_change": "U+0BC6 U+0BBE -> U+0BCA",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "tel_Telu": {
+            "sentences_changed": 1,
+            "codepoints_net": -5,
+            "codepoints_touched": 15,
+            "utf8_bytes_net": -15,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0855",
+                "before": "…సంబంధించిన కానీ సాధారణంగా ఆల్పైన్ శైలి అధిరోహణ స్కై పర్యటన …",
+                "after": "…సంబంధించిన కానీ సాధారణంగా ఆల్పైన్ శైలి అధిరోహణ స్కై పర్యటన లే…",
+                "first_change": "U+0C46 U+0C56 -> U+0C48",
+                "changes_in_sentence": 5
+              }
+            ]
+          },
+          "mal_Mlym": {
+            "sentences_changed": 4,
+            "codepoints_net": -4,
+            "codepoints_touched": 12,
+            "utf8_bytes_net": -12,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0369",
+                "before": "… നിറഞ്ഞ ഗർജ്ജിക്കുന്ന ഇരമ്പം പോലെ അല്ല, എന്നാൽ മുരളുന്ന, അലറി…",
+                "after": "… നിറഞ്ഞ ഗർജ്ജിക്കുന്ന ഇരമ്പം പോലെ അല്ല, എന്നാൽ മുരളുന്ന, അലറി…",
+                "first_change": "U+0D47 U+0D3E -> U+0D4B",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0468",
+                "before": "…ടാതെ \"ഡൌൺ-വില്ലു അടയാളം\" ഒരു കൊളുത്ത് അല്ലെങ്കിൽ ചതുരം പോലെ ക…",
+                "after": "…ടാതെ \"ഡൌൺ-വില്ലു അടയാളം\" ഒരു കൊളുത്ത് അല്ലെങ്കിൽ ചതുരം പോലെ ക…",
+                "first_change": "U+0D46 U+0D3E -> U+0D4A",
+                "changes_in_sentence": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    "trim_edges": {
+      "class": "whitespace normalization",
+      "alone_on_raw": {
+        "eng_Latn": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "hin_Deva": {
+          "sentences_changed": 18,
+          "codepoints_net": -21,
+          "codepoints_touched": 21,
+          "utf8_bytes_net": -21,
+          "graphemes_net": -21,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0005",
+              "before": "…िए, बस इतना ही बताना चाहूँगा.”␠",
+              "after": "…िए, बस इतना ही बताना चाहूँगा.”",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0049",
+              "before": "…करने के लिए प्रोत्साहित किया।”␠",
+              "after": "…करने के लिए प्रोत्साहित किया।”",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "mar_Deva": {
+          "sentences_changed": 184,
+          "codepoints_net": -201,
+          "codepoints_touched": 201,
+          "utf8_bytes_net": -201,
+          "graphemes_net": -201,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0003",
+              "before": "…णाऱ्या लोकांशी काही संबध नाही.␠",
+              "after": "…णाऱ्या लोकांशी काही संबध नाही.",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0004",
+              "before": "…ोहोचण्याचा प्रयत्न सोडून दिला.␠",
+              "after": "…ोहोचण्याचा प्रयत्न सोडून दिला.",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "ben_Beng": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "kan_Knda": {
+          "sentences_changed": 83,
+          "codepoints_net": -100,
+          "codepoints_touched": 100,
+          "utf8_bytes_net": -100,
+          "graphemes_net": -100,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0008",
+              "before": "… ಹಣದ ಸಹಕಾರವನ್ನು ನಿರಾಕರಿಸಿತ್ತು.␠",
+              "after": "… ಹಣದ ಸಹಕಾರವನ್ನು ನಿರಾಕರಿಸಿತ್ತು.",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0024",
+              "before": "␠␠ಆಡಿಷನ್ ಚಲನಚಿತ್ರದ 2 ಹಾಡುಗಳು,␠␠(…",
+              "after": "ಆಡಿಷನ್ ಚಲನಚಿತ್ರದ 2 ಹಾಡುಗಳು,␠␠(…",
+              "first_change": "U+0020 U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "tam_Taml": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "tel_Telu": {
+          "sentences_changed": 30,
+          "codepoints_net": -35,
+          "codepoints_touched": 35,
+          "utf8_bytes_net": -35,
+          "graphemes_net": -35,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0024",
+              "before": "␠సినిమా నుండి రెండు పాటలు, ఆడిష…",
+              "after": "సినిమా నుండి రెండు పాటలు, ఆడిష…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0030",
+              "before": "␠శోధన కూడా పక్షులలో ఈకల యొక్క ప…",
+              "after": "శోధన కూడా పక్షులలో ఈకల యొక్క ప…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 2
+            }
+          ]
+        },
+        "mal_Mlym": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        }
+      },
+      "in_design": {
+        "compared": "S3_edges_kept -> P_primary",
+        "per_language": {
+          "eng_Latn": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "hin_Deva": {
+            "sentences_changed": 18,
+            "codepoints_net": -21,
+            "codepoints_touched": 21,
+            "utf8_bytes_net": -21,
+            "graphemes_net": -21,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0005",
+                "before": "…िए, बस इतना ही बताना चाहूँगा.”␠",
+                "after": "…िए, बस इतना ही बताना चाहूँगा.”",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0049",
+                "before": "…करने के लिए प्रोत्साहित किया।”␠",
+                "after": "…करने के लिए प्रोत्साहित किया।”",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "mar_Deva": {
+            "sentences_changed": 194,
+            "codepoints_net": -213,
+            "codepoints_touched": 213,
+            "utf8_bytes_net": -213,
+            "graphemes_net": -213,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0003",
+                "before": "…णाऱ्या लोकांशी काही संबध नाही.␠",
+                "after": "…णाऱ्या लोकांशी काही संबध नाही.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0004",
+                "before": "…ोहोचण्याचा प्रयत्न सोडून दिला.␠",
+                "after": "…ोहोचण्याचा प्रयत्न सोडून दिला.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "ben_Beng": {
+            "sentences_changed": 15,
+            "codepoints_net": -15,
+            "codepoints_touched": 15,
+            "utf8_bytes_net": -15,
+            "graphemes_net": -15,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0005",
+                "before": "…ছি। আপাতত, এটি নিশ্চই যথেষ্ট।\"␠",
+                "after": "…ছি। আপাতত, এটি নিশ্চই যথেষ্ট।\"",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0126",
+                "before": "… সবাই চিৎকার করছিল ও কাঁদছিল।\"␠",
+                "after": "… সবাই চিৎকার করছিল ও কাঁদছিল।\"",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "kan_Knda": {
+            "sentences_changed": 83,
+            "codepoints_net": -100,
+            "codepoints_touched": 100,
+            "utf8_bytes_net": -100,
+            "graphemes_net": -100,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0008",
+                "before": "… ಹಣದ ಸಹಕಾರವನ್ನು ನಿರಾಕರಿಸಿತ್ತು.␠",
+                "after": "… ಹಣದ ಸಹಕಾರವನ್ನು ನಿರಾಕರಿಸಿತ್ತು.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0024",
+                "before": "␠␠ಆಡಿಷನ್ ಚಲನಚಿತ್ರದ 2 ಹಾಡುಗಳು,␠␠(…",
+                "after": "ಆಡಿಷನ್ ಚಲನಚಿತ್ರದ 2 ಹಾಡುಗಳು,␠␠(…",
+                "first_change": "U+0020 U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "tam_Taml": {
+            "sentences_changed": 12,
+            "codepoints_net": -14,
+            "codepoints_touched": 14,
+            "utf8_bytes_net": -14,
+            "graphemes_net": -14,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0046",
+                "before": "…ல்லை\", என்று மில்லர் கூறினார்.␠",
+                "after": "…ல்லை\", என்று மில்லர் கூறினார்.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0049",
+                "before": "…தை தவிர்க்க\" ஹூ ஊக்குவித்தார்.␠",
+                "after": "…தை தவிர்க்க\" ஹூ ஊக்குவித்தார்.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "tel_Telu": {
+            "sentences_changed": 32,
+            "codepoints_net": -38,
+            "codepoints_touched": 38,
+            "utf8_bytes_net": -38,
+            "graphemes_net": -38,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0024",
+                "before": "␠సినిమా నుండి రెండు పాటలు, ఆడిష…",
+                "after": "సినిమా నుండి రెండు పాటలు, ఆడిష…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0030",
+                "before": "␠శోధన కూడా పక్షులలో ఈకల యొక్క ప…",
+                "after": "శోధన కూడా పక్షులలో ఈకల యొక్క ప…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 2
+              }
+            ]
+          },
+          "mal_Mlym": {
+            "sentences_changed": 6,
+            "codepoints_net": -9,
+            "codepoints_touched": 9,
+            "utf8_bytes_net": -9,
+            "graphemes_net": -9,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0047",
+                "before": "…ങ്ങൾ ശ്രമിക്കും,\" ഹ്യൂ പറഞ്ഞു.␠␠␠␠",
+                "after": "…ങ്ങൾ ശ്രമിക്കും,\" ഹ്യൂ പറഞ്ഞു.",
+                "first_change": "U+0020 U+0020 U+0020 U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0049",
+                "before": "…്യങ്ങളെ ഹു പ്രോത്സാഹിപ്പിച്ചു.␠",
+                "after": "…്യങ്ങളെ ഹു പ്രോത്സാഹിപ്പിച്ചു.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    "collapse_spaces": {
+      "class": "whitespace normalization",
+      "alone_on_raw": {
+        "eng_Latn": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "hin_Deva": {
+          "sentences_changed": 6,
+          "codepoints_net": -6,
+          "codepoints_touched": 6,
+          "utf8_bytes_net": -6,
+          "graphemes_net": -6,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0490",
+              "before": "…े के लिए इसको लगभग 400 A.D से␠␠1100 A.D तक जाना गया।",
+              "after": "…े के लिए इसको लगभग 400 A.D से 1100 A.D तक जाना गया।",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0506",
+              "before": "…की बंदी बच्चों ने छोड़े जाने या␠␠भागने से पहले गंभीर बाल दुर्व…",
+              "after": "…की बंदी बच्चों ने छोड़े जाने या भागने से पहले गंभीर बाल दुर्व…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "mar_Deva": {
+          "sentences_changed": 67,
+          "codepoints_net": -96,
+          "codepoints_touched": 96,
+          "utf8_bytes_net": -96,
+          "graphemes_net": -96,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0008",
+              "before": "सिमीनऑफ म्हणाले␠␠कि 2013 मध्ये एका शार्क टॅंक␠…",
+              "after": "सिमीनऑफ म्हणाले कि 2013 मध्ये एका शार्क टॅंक …",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 3
+            },
+            {
+              "id": "devtest-0015",
+              "before": "…स आणि क्लबचे हितसंबंध असलेल्या␠␠USOC च्या विधानासह आम्ही सहमत…",
+              "after": "…स आणि क्लबचे हितसंबंध असलेल्या USOC च्या विधानासह आम्ही सहमत…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "ben_Beng": {
+          "sentences_changed": 71,
+          "codepoints_net": -80,
+          "codepoints_touched": 80,
+          "utf8_bytes_net": -80,
+          "graphemes_net": -80,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0004",
+              "before": "…টির স্থায়ী সচিব, সারা ডানিয়াস,␠␠প্রকাশ্যে ঘোষণা করেছিলেন যে ক…",
+              "after": "…টির স্থায়ী সচিব, সারা ডানিয়াস, প্রকাশ্যে ঘোষণা করেছিলেন যে ক…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0012",
+              "before": "…ে প্রতিশ্রুতি দেখিয়েছিল, তবে␠␠গবেষণায় ইঙ্গিত পাওয়া গেছে যে,…",
+              "after": "…ে প্রতিশ্রুতি দেখিয়েছিল, তবে গবেষণায় ইঙ্গিত পাওয়া গেছে যে,…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "kan_Knda": {
+          "sentences_changed": 213,
+          "codepoints_net": -391,
+          "codepoints_touched": 391,
+          "utf8_bytes_net": -391,
+          "graphemes_net": -391,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0001",
+              "before": "…ಮೊದಲು ಡಯಾಬೆಟಿಕ್ ಆಗಿದ್ದ ಆದರೆ ಈಗ␠␠ಡಯಾಬೆಟಿಕ್ ಅಲ್ಲದ 4 ತಿಂಗಳ ಇಲಿಗಳ…",
+              "after": "…ಮೊದಲು ಡಯಾಬೆಟಿಕ್ ಆಗಿದ್ದ ಆದರೆ ಈಗ ಡಯಾಬೆಟಿಕ್ ಅಲ್ಲದ 4 ತಿಂಗಳ ಇಲಿಗಳ…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 2
+            },
+            {
+              "id": "devtest-0006",
+              "before": "ಈ ಮುಂಚೆ, ಜೇಮೀ ಸಿಮಿನಾಫ್,␠␠ರಿಂಗ್ ಕಂಪನಿಯ CEO, ಅವನ ಮನೆಯ ಡೋ…",
+              "after": "ಈ ಮುಂಚೆ, ಜೇಮೀ ಸಿಮಿನಾಫ್, ರಿಂಗ್ ಕಂಪನಿಯ CEO, ಅವನ ಮನೆಯ ಡೋ…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 3
+            }
+          ]
+        },
+        "tam_Taml": {
+          "sentences_changed": 75,
+          "codepoints_net": -100,
+          "codepoints_touched": 100,
+          "utf8_bytes_net": -100,
+          "graphemes_net": -100,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0001",
+              "before": "\"\"\"எங்களிடம் இப்போது␠␠4-மாத-வயதுடைய எலி ஒன்று உள்ளத…",
+              "after": "\"\"\"எங்களிடம் இப்போது 4-மாத-வயதுடைய எலி ஒன்று உள்ளத…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0014",
+              "before": "…் கடிதத்தை ஆதரிக்கிறது மற்றும்␠␠விளையாட்டு வீரர்கள் அனைவருக்க…",
+              "after": "…் கடிதத்தை ஆதரிக்கிறது மற்றும் விளையாட்டு வீரர்கள் அனைவருக்க…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "tel_Telu": {
+          "sentences_changed": 136,
+          "codepoints_net": -241,
+          "codepoints_touched": 241,
+          "utf8_bytes_net": -241,
+          "graphemes_net": -241,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0005",
+              "before": "… సహకారులకి కాల్ చేసి ఈమెయిల్స్␠␠పంపించాను, వారి నుండి సానుకూల…",
+              "after": "… సహకారులకి కాల్ చేసి ఈమెయిల్స్ పంపించాను, వారి నుండి సానుకూల…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0009",
+              "before": "…్ టెలివిజన్ ఛానల్⟨ZWNJ⟩లో Siminoff␠␠కనిపించాడు.",
+              "after": "…్ టెలివిజన్ ఛానల్⟨ZWNJ⟩లో Siminoff కనిపించాడు.",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "mal_Mlym": {
+          "sentences_changed": 54,
+          "codepoints_net": -71,
+          "codepoints_touched": 71,
+          "utf8_bytes_net": -71,
+          "graphemes_net": -71,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0042",
+              "before": "802.11എൻ␠␠സ്റ്റാൻഡേർഡ് 2.4ജിഎച്ച്സെഡ് ,…",
+              "after": "802.11എൻ സ്റ്റാൻഡേർഡ് 2.4ജിഎച്ച്സെഡ് ,…",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 2
+            },
+            {
+              "id": "devtest-0043",
+              "before": "…ക്ക് പൊരുത്തപ്പെടാൻ ഇത് അതിനെ␠␠അനുവദിക്കും.",
+              "after": "…ക്ക് പൊരുത്തപ്പെടാൻ ഇത് അതിനെ അനുവദിക്കും.",
+              "first_change": "U+0020 -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        }
+      },
+      "in_design": {
+        "compared": "P_primary -> S4_spaces_collapsed",
+        "per_language": {
+          "eng_Latn": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "hin_Deva": {
+            "sentences_changed": 6,
+            "codepoints_net": -6,
+            "codepoints_touched": 6,
+            "utf8_bytes_net": -6,
+            "graphemes_net": -6,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0490",
+                "before": "…े के लिए इसको लगभग 400 A.D से␠␠1100 A.D तक जाना गया।",
+                "after": "…े के लिए इसको लगभग 400 A.D से 1100 A.D तक जाना गया।",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0506",
+                "before": "…ी बंदी बच्चों ने छोड़े जाने या␠␠भागने से पहले गंभीर बाल दुर्व…",
+                "after": "…ी बंदी बच्चों ने छोड़े जाने या भागने से पहले गंभीर बाल दुर्व…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "mar_Deva": {
+            "sentences_changed": 57,
+            "codepoints_net": -79,
+            "codepoints_touched": 79,
+            "utf8_bytes_net": -79,
+            "graphemes_net": -79,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0008",
+                "before": "सिमीनऑफ म्हणाले␠␠कि 2013 मध्ये एका शार्क टॅंक␠…",
+                "after": "सिमीनऑफ म्हणाले कि 2013 मध्ये एका शार्क टॅंक …",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 3
+              },
+              {
+                "id": "devtest-0015",
+                "before": "…स आणि क्लबचे हितसंबंध असलेल्या␠␠USOC च्या विधानासह आम्ही सहमत…",
+                "after": "…स आणि क्लबचे हितसंबंध असलेल्या USOC च्या विधानासह आम्ही सहमत…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "ben_Beng": {
+            "sentences_changed": 71,
+            "codepoints_net": -80,
+            "codepoints_touched": 80,
+            "utf8_bytes_net": -80,
+            "graphemes_net": -80,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0004",
+                "before": "…র স্থায়ী সচিব, সারা ডানিয়াস,␠␠প্রকাশ্যে ঘোষণা করেছিলেন যে ক…",
+                "after": "…র স্থায়ী সচিব, সারা ডানিয়াস, প্রকাশ্যে ঘোষণা করেছিলেন যে ক…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0012",
+                "before": "…ে প্রতিশ্রুতি দেখিয়েছিল, তবে␠␠গবেষণায় ইঙ্গিত পাওয়া গেছে যে…",
+                "after": "…ে প্রতিশ্রুতি দেখিয়েছিল, তবে গবেষণায় ইঙ্গিত পাওয়া গেছে যে…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "kan_Knda": {
+            "sentences_changed": 208,
+            "codepoints_net": -377,
+            "codepoints_touched": 377,
+            "utf8_bytes_net": -377,
+            "graphemes_net": -377,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0001",
+                "before": "…ಮೊದಲು ಡಯಾಬೆಟಿಕ್ ಆಗಿದ್ದ ಆದರೆ ಈಗ␠␠ಡಯಾಬೆಟಿಕ್ ಅಲ್ಲದ 4 ತಿಂಗಳ ಇಲಿಗಳ…",
+                "after": "…ಮೊದಲು ಡಯಾಬೆಟಿಕ್ ಆಗಿದ್ದ ಆದರೆ ಈಗ ಡಯಾಬೆಟಿಕ್ ಅಲ್ಲದ 4 ತಿಂಗಳ ಇಲಿಗಳ…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 2
+              },
+              {
+                "id": "devtest-0006",
+                "before": "ಈ ಮುಂಚೆ, ಜೇಮೀ ಸಿಮಿನಾಫ್,␠␠ರಿಂಗ್ ಕಂಪನಿಯ CEO, ಅವನ ಮನೆಯ ಡೋ…",
+                "after": "ಈ ಮುಂಚೆ, ಜೇಮೀ ಸಿಮಿನಾಫ್, ರಿಂಗ್ ಕಂಪನಿಯ CEO, ಅವನ ಮನೆಯ ಡೋ…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 3
+              }
+            ]
+          },
+          "tam_Taml": {
+            "sentences_changed": 74,
+            "codepoints_net": -98,
+            "codepoints_touched": 98,
+            "utf8_bytes_net": -98,
+            "graphemes_net": -98,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0001",
+                "before": "\"எங்களிடம் இப்போது␠␠4-மாத-வயதுடைய எலி ஒன்று உள்ளத…",
+                "after": "\"எங்களிடம் இப்போது 4-மாத-வயதுடைய எலி ஒன்று உள்ளத…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0014",
+                "before": "…் கடிதத்தை ஆதரிக்கிறது மற்றும்␠␠விளையாட்டு வீரர்கள் அனைவருக்க…",
+                "after": "…் கடிதத்தை ஆதரிக்கிறது மற்றும் விளையாட்டு வீரர்கள் அனைவருக்க…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "tel_Telu": {
+            "sentences_changed": 136,
+            "codepoints_net": -238,
+            "codepoints_touched": 238,
+            "utf8_bytes_net": -238,
+            "graphemes_net": -238,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0005",
+                "before": "… సహకారులకి కాల్ చేసి ఈమెయిల్స్␠␠పంపించాను, వారి నుండి సానుకూల…",
+                "after": "… సహకారులకి కాల్ చేసి ఈమెయిల్స్ పంపించాను, వారి నుండి సానుకూల…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0009",
+                "before": "…్ టెలివిజన్ ఛానల్⟨ZWNJ⟩లో Siminoff␠␠కనిపించాడు.",
+                "after": "…్ టెలివిజన్ ఛానల్⟨ZWNJ⟩లో Siminoff కనిపించాడు.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "mal_Mlym": {
+            "sentences_changed": 54,
+            "codepoints_net": -68,
+            "codepoints_touched": 68,
+            "utf8_bytes_net": -68,
+            "graphemes_net": -68,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0042",
+                "before": "802.11എൻ␠␠സ്റ്റാൻഡേർഡ് 2.4ജിഎച്ച്സെഡ് ,…",
+                "after": "802.11എൻ സ്റ്റാൻഡേർഡ് 2.4ജിഎച്ച്സെഡ് ,…",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 2
+              },
+              {
+                "id": "devtest-0043",
+                "before": "…ക്ക് പൊരുത്തപ്പെടാൻ ഇത് അതിനെ␠␠അനുവദിക്കും.",
+                "after": "…ക്ക് പൊരുത്തപ്പെടാൻ ഇത് അതിനെ അനുവദിക്കും.",
+                "first_change": "U+0020 -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          }
+        }
+      }
+    },
+    "remove_zwsp": {
+      "class": "invisible-character removal",
+      "alone_on_raw": {
+        "eng_Latn": {
+          "sentences_changed": 1,
+          "codepoints_net": -2,
+          "codepoints_touched": 2,
+          "utf8_bytes_net": -6,
+          "graphemes_net": -2,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0683",
+              "before": "The AI ⟨ZWSP⟩⟨ZWSP⟩system is now often used in th…",
+              "after": "The AI system is now often used in th…",
+              "first_change": "U+200B U+200B -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "hin_Deva": {
+          "sentences_changed": 1,
+          "codepoints_net": -2,
+          "codepoints_touched": 2,
+          "utf8_bytes_net": -6,
+          "graphemes_net": -2,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0002",
+              "before": "…डायबिटीज़ एसोसिएशन के नैदानिक ⟨ZWSP⟩⟨ZWSP⟩और वैज्ञानिक विभाग के अध्यक्ष …",
+              "after": "…डायबिटीज़ एसोसिएशन के नैदानिक और वैज्ञानिक विभाग के अध्यक्ष …",
+              "first_change": "U+200B U+200B -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "mar_Deva": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "ben_Beng": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "kan_Knda": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        },
+        "tam_Taml": {
+          "sentences_changed": 5,
+          "codepoints_net": -10,
+          "codepoints_touched": 10,
+          "utf8_bytes_net": -30,
+          "graphemes_net": -10,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0040",
+              "before": "தனது பயணத்தின்போது, ⟨ZWSP⟩⟨ZWSP⟩இவாசாகி பல சந்தர்ப்பங்களில் பி…",
+              "after": "தனது பயணத்தின்போது, இவாசாகி பல சந்தர்ப்பங்களில் பி…",
+              "first_change": "U+200B U+200B -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0317",
+              "before": "…ுத்துவமனையில் பணிபுரிந்தபோது, ⟨ZWSP⟩⟨ZWSP⟩லிகின்ஸ் தனது ஓய்வு நேரத்தில் …",
+              "after": "…ுத்துவமனையில் பணிபுரிந்தபோது, லிகின்ஸ் தனது ஓய்வு நேரத்தில் …",
+              "first_change": "U+200B U+200B -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "tel_Telu": {
+          "sentences_changed": 17,
+          "codepoints_net": -19,
+          "codepoints_touched": 19,
+          "utf8_bytes_net": -57,
+          "graphemes_net": -34,
+          "whitespace_words_net": 0,
+          "examples": [
+            {
+              "id": "devtest-0047",
+              "before": "…గిన తేడాతో జిడిపి యొక్క యూనిట్⟨ZWSP⟩కు కార్బన్ డయాక్సైడ్ ఉద్గారాలన…",
+              "after": "…గిన తేడాతో జిడిపి యొక్క యూనిట్కు కార్బన్ డయాక్సైడ్ ఉద్గారాలన…",
+              "first_change": "U+200B -> (deleted)",
+              "changes_in_sentence": 1
+            },
+            {
+              "id": "devtest-0066",
+              "before": "రాబిన్ ఊతప్ప ఇన్నింగ్స్⟨ZWSP⟩లో అత్యధిక స్కోరు చేశాడు, 11 ఫ…",
+              "after": "రాబిన్ ఊతప్ప ఇన్నింగ్స్లో అత్యధిక స్కోరు చేశాడు, 11 ఫ…",
+              "first_change": "U+200B -> (deleted)",
+              "changes_in_sentence": 1
+            }
+          ]
+        },
+        "mal_Mlym": {
+          "sentences_changed": 0,
+          "codepoints_net": 0,
+          "codepoints_touched": 0,
+          "utf8_bytes_net": 0,
+          "graphemes_net": 0,
+          "whitespace_words_net": 0,
+          "examples": []
+        }
+      },
+      "in_design": {
+        "compared": "P_primary -> S5_zwsp_removed",
+        "per_language": {
+          "eng_Latn": {
+            "sentences_changed": 1,
+            "codepoints_net": -2,
+            "codepoints_touched": 2,
+            "utf8_bytes_net": -6,
+            "graphemes_net": -2,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0683",
+                "before": "The AI ⟨ZWSP⟩⟨ZWSP⟩system is now often used in th…",
+                "after": "The AI system is now often used in th…",
+                "first_change": "U+200B U+200B -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "hin_Deva": {
+            "sentences_changed": 1,
+            "codepoints_net": -2,
+            "codepoints_touched": 2,
+            "utf8_bytes_net": -6,
+            "graphemes_net": -2,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0002",
+                "before": "…डायबिटीज़ एसोसिएशन के नैदानिक ⟨ZWSP⟩⟨ZWSP⟩और वैज्ञानिक विभाग के अध्यक्ष …",
+                "after": "…डायबिटीज़ एसोसिएशन के नैदानिक और वैज्ञानिक विभाग के अध्यक्ष …",
+                "first_change": "U+200B U+200B -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "mar_Deva": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "ben_Beng": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "kan_Knda": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          },
+          "tam_Taml": {
+            "sentences_changed": 5,
+            "codepoints_net": -10,
+            "codepoints_touched": 10,
+            "utf8_bytes_net": -30,
+            "graphemes_net": -10,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0040",
+                "before": "தனது பயணத்தின்போது, ⟨ZWSP⟩⟨ZWSP⟩இவாசாகி பல சந்தர்ப்பங்களில் பி…",
+                "after": "தனது பயணத்தின்போது, இவாசாகி பல சந்தர்ப்பங்களில் பி…",
+                "first_change": "U+200B U+200B -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0317",
+                "before": "…ுத்துவமனையில் பணிபுரிந்தபோது, ⟨ZWSP⟩⟨ZWSP⟩லிகின்ஸ் தனது ஓய்வு நேரத்தில் …",
+                "after": "…ுத்துவமனையில் பணிபுரிந்தபோது, லிகின்ஸ் தனது ஓய்வு நேரத்தில் …",
+                "first_change": "U+200B U+200B -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "tel_Telu": {
+            "sentences_changed": 17,
+            "codepoints_net": -19,
+            "codepoints_touched": 19,
+            "utf8_bytes_net": -57,
+            "graphemes_net": -34,
+            "whitespace_words_net": 0,
+            "examples": [
+              {
+                "id": "devtest-0047",
+                "before": "…గిన తేడాతో జిడిపి యొక్క యూనిట్⟨ZWSP⟩కు కార్బన్ డయాక్సైడ్ ఉద్గారాలన…",
+                "after": "…గిన తేడాతో జిడిపి యొక్క యూనిట్కు కార్బన్ డయాక్సైడ్ ఉద్గారాలన…",
+                "first_change": "U+200B -> (deleted)",
+                "changes_in_sentence": 1
+              },
+              {
+                "id": "devtest-0066",
+                "before": "రాబిన్ ఊతప్ప ఇన్నింగ్స్⟨ZWSP⟩లో అత్యధిక స్కోరు చేశాడు, 11 ఫ…",
+                "after": "రాబిన్ ఊతప్ప ఇన్నింగ్స్లో అత్యధిక స్కోరు చేశాడు, 11 ఫ…",
+                "first_change": "U+200B -> (deleted)",
+                "changes_in_sentence": 1
+              }
+            ]
+          },
+          "mal_Mlym": {
+            "sentences_changed": 0,
+            "codepoints_net": 0,
+            "codepoints_touched": 0,
+            "utf8_bytes_net": 0,
+            "graphemes_net": 0,
+            "whitespace_words_net": 0,
+            "examples": []
+          }
+        }
+      }
+    }
+  },
+  "csv_evidence": {
+    "eng_Latn": {
+      "lines_with_ascii_quote": 64,
+      "lines_csv_escaped": 0,
+      "every_quote_line_escaped": false,
+      "quote_lines_shared_with_reference": 64,
+      "escape_depth_distribution": {
+        "0": 1012
+      },
+      "python_csv_module_agrees_with_one_decode_step": 0,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 0,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 0,
+      "depth2_lines": [],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 0,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": [
+        "devtest-0001",
+        "devtest-0047",
+        "devtest-0087",
+        "devtest-0145",
+        "devtest-0161",
+        "devtest-0243",
+        "devtest-0244"
+      ]
+    },
+    "hin_Deva": {
+      "lines_with_ascii_quote": 0,
+      "lines_csv_escaped": 0,
+      "every_quote_line_escaped": false,
+      "quote_lines_shared_with_reference": 0,
+      "escape_depth_distribution": {
+        "0": 1012
+      },
+      "python_csv_module_agrees_with_one_decode_step": 0,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 0,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 0,
+      "depth2_lines": [],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 0,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": []
+    },
+    "mar_Deva": {
+      "lines_with_ascii_quote": 64,
+      "lines_csv_escaped": 64,
+      "every_quote_line_escaped": true,
+      "quote_lines_shared_with_reference": 61,
+      "escape_depth_distribution": {
+        "0": 948,
+        "1": 64
+      },
+      "python_csv_module_agrees_with_one_decode_step": 64,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 60,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 60,
+      "depth2_lines": [],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 0,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": []
+    },
+    "ben_Beng": {
+      "lines_with_ascii_quote": 67,
+      "lines_csv_escaped": 67,
+      "every_quote_line_escaped": true,
+      "quote_lines_shared_with_reference": 61,
+      "escape_depth_distribution": {
+        "0": 945,
+        "1": 62,
+        "2": 5
+      },
+      "python_csv_module_agrees_with_one_decode_step": 67,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 49,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 54,
+      "depth2_lines": [
+        "devtest-0005",
+        "devtest-0189",
+        "devtest-0194",
+        "devtest-0244",
+        "devtest-0306"
+      ],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 5,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": []
+    },
+    "kan_Knda": {
+      "lines_with_ascii_quote": 65,
+      "lines_csv_escaped": 0,
+      "every_quote_line_escaped": false,
+      "quote_lines_shared_with_reference": 59,
+      "escape_depth_distribution": {
+        "0": 1012
+      },
+      "python_csv_module_agrees_with_one_decode_step": 0,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 0,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 0,
+      "depth2_lines": [],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 0,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": [
+        "devtest-0001",
+        "devtest-0049",
+        "devtest-0087",
+        "devtest-0145",
+        "devtest-0159",
+        "devtest-0161",
+        "devtest-0188",
+        "devtest-0244",
+        "devtest-0279",
+        "devtest-0321",
+        "devtest-0468",
+        "devtest-0668"
+      ]
+    },
+    "tam_Taml": {
+      "lines_with_ascii_quote": 60,
+      "lines_csv_escaped": 60,
+      "every_quote_line_escaped": true,
+      "quote_lines_shared_with_reference": 56,
+      "escape_depth_distribution": {
+        "0": 952,
+        "1": 59,
+        "2": 1
+      },
+      "python_csv_module_agrees_with_one_decode_step": 60,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 53,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 54,
+      "depth2_lines": [
+        "devtest-0189"
+      ],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 1,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": []
+    },
+    "tel_Telu": {
+      "lines_with_ascii_quote": 68,
+      "lines_csv_escaped": 68,
+      "every_quote_line_escaped": true,
+      "quote_lines_shared_with_reference": 63,
+      "escape_depth_distribution": {
+        "0": 944,
+        "1": 51,
+        "2": 17
+      },
+      "python_csv_module_agrees_with_one_decode_step": 68,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 39,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 53,
+      "depth2_lines": [
+        "devtest-0001",
+        "devtest-0073",
+        "devtest-0087",
+        "devtest-0126",
+        "devtest-0161",
+        "devtest-0188",
+        "devtest-0190",
+        "devtest-0266",
+        "devtest-0408",
+        "devtest-0409",
+        "devtest-0423",
+        "devtest-0570",
+        "devtest-0667",
+        "devtest-0690",
+        "devtest-0692",
+        "devtest-0718",
+        "devtest-0868"
+      ],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 14,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": []
+    },
+    "mal_Mlym": {
+      "lines_with_ascii_quote": 58,
+      "lines_csv_escaped": 58,
+      "every_quote_line_escaped": true,
+      "quote_lines_shared_with_reference": 55,
+      "escape_depth_distribution": {
+        "0": 954,
+        "1": 58
+      },
+      "python_csv_module_agrees_with_one_decode_step": 58,
+      "escaped_lines_quote_count_equals_reference_after_one_decode": 52,
+      "escaped_lines_quote_count_equals_reference_after_full_decode": 52,
+      "depth2_lines": [],
+      "depth2_quote_count_equals_reference_after_one_decode": 0,
+      "depth2_quote_count_equals_reference_after_full_decode": 0,
+      "escaped_lines_quote_count_equals_reference_before_decode": 0,
+      "lines_a_blind_csv_decode_would_change_wrongly": []
+    }
+  },
+  "edge_space_evidence": {
+    "eng_Latn": {
+      "raw": {
+        "leading": 0,
+        "trailing": 0,
+        "trailing_run_lengths": {},
+        "char_before_trailing_space": {},
+        "distinct_lengths_of_trailing_lines": 0,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 0,
+        "trailing": 0,
+        "trailing_run_lengths": {},
+        "char_before_trailing_space": {},
+        "distinct_lengths_of_trailing_lines": 0,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "hin_Deva": {
+      "raw": {
+        "leading": 5,
+        "trailing": 16,
+        "trailing_run_lengths": {
+          "1": 16
+        },
+        "char_before_trailing_space": {
+          "RIGHT DOUBLE QUOTATION MARK": 16
+        },
+        "distinct_lengths_of_trailing_lines": 16,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 5,
+        "trailing": 16,
+        "trailing_run_lengths": {
+          "1": 16
+        },
+        "char_before_trailing_space": {
+          "RIGHT DOUBLE QUOTATION MARK": 16
+        },
+        "distinct_lengths_of_trailing_lines": 16,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "mar_Deva": {
+      "raw": {
+        "leading": 4,
+        "trailing": 182,
+        "trailing_run_lengths": {
+          "1": 171,
+          "2": 10,
+          "4": 1
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 178,
+          "DEVANAGARI VOWEL SIGN AA": 1,
+          "DEVANAGARI LETTER TA": 1,
+          "RIGHT PARENTHESIS": 1
+        },
+        "distinct_lengths_of_trailing_lines": 105,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 4,
+        "trailing": 192,
+        "trailing_run_lengths": {
+          "1": 180,
+          "2": 10,
+          "3": 1,
+          "4": 1
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 187,
+          "DEVANAGARI VOWEL SIGN AA": 1,
+          "DEVANAGARI LETTER TA": 1,
+          "QUOTATION MARK": 1
+        },
+        "distinct_lengths_of_trailing_lines": 109,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "ben_Beng": {
+      "raw": {
+        "leading": 0,
+        "trailing": 0,
+        "trailing_run_lengths": {},
+        "char_before_trailing_space": {},
+        "distinct_lengths_of_trailing_lines": 0,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 0,
+        "trailing": 15,
+        "trailing_run_lengths": {
+          "1": 15
+        },
+        "char_before_trailing_space": {
+          "DEVANAGARI DANDA": 10,
+          "QUOTATION MARK": 4,
+          "EXCLAMATION MARK": 1
+        },
+        "distinct_lengths_of_trailing_lines": 14,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "kan_Knda": {
+      "raw": {
+        "leading": 13,
+        "trailing": 73,
+        "trailing_run_lengths": {
+          "1": 63,
+          "2": 8,
+          "3": 2
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 67,
+          "KANNADA VOWEL SIGN E": 4,
+          "KANNADA VOWEL SIGN U": 2
+        },
+        "distinct_lengths_of_trailing_lines": 59,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 13,
+        "trailing": 73,
+        "trailing_run_lengths": {
+          "1": 63,
+          "2": 8,
+          "3": 2
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 67,
+          "KANNADA VOWEL SIGN E": 4,
+          "KANNADA VOWEL SIGN U": 2
+        },
+        "distinct_lengths_of_trailing_lines": 59,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "tam_Taml": {
+      "raw": {
+        "leading": 0,
+        "trailing": 0,
+        "trailing_run_lengths": {},
+        "char_before_trailing_space": {},
+        "distinct_lengths_of_trailing_lines": 0,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 0,
+        "trailing": 12,
+        "trailing_run_lengths": {
+          "1": 11,
+          "3": 1
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 11,
+          "TAMIL VOWEL SIGN U": 1
+        },
+        "distinct_lengths_of_trailing_lines": 12,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "tel_Telu": {
+      "raw": {
+        "leading": 11,
+        "trailing": 22,
+        "trailing_run_lengths": {
+          "1": 20,
+          "2": 2
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 21,
+          "TELUGU VOWEL SIGN I": 1
+        },
+        "distinct_lengths_of_trailing_lines": 20,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 11,
+        "trailing": 24,
+        "trailing_run_lengths": {
+          "1": 21,
+          "2": 3
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 23,
+          "TELUGU VOWEL SIGN I": 1
+        },
+        "distinct_lengths_of_trailing_lines": 22,
+        "non_ascii_edge_whitespace": 0
+      }
+    },
+    "mal_Mlym": {
+      "raw": {
+        "leading": 0,
+        "trailing": 0,
+        "trailing_run_lengths": {},
+        "char_before_trailing_space": {},
+        "distinct_lengths_of_trailing_lines": 0,
+        "non_ascii_edge_whitespace": 0
+      },
+      "after_csv_decode": {
+        "leading": 0,
+        "trailing": 6,
+        "trailing_run_lengths": {
+          "1": 5,
+          "4": 1
+        },
+        "char_before_trailing_space": {
+          "FULL STOP": 4,
+          "QUOTATION MARK": 2
+        },
+        "distinct_lengths_of_trailing_lines": 6,
+        "non_ascii_edge_whitespace": 0
+      }
+    }
+  },
+  "zero_width_evidence": {
+    "eng_Latn": {
+      "U+200B": 2,
+      "U+200C": 0,
+      "U+200D": 0,
+      "U+200B_context(before|after)": {
+        "space|Cf": 1,
+        "Cf|Ll": 1
+      }
+    },
+    "hin_Deva": {
+      "U+200B": 2,
+      "U+200C": 0,
+      "U+200D": 2,
+      "U+200B_context(before|after)": {
+        "space|Cf": 1,
+        "Cf|Lo": 1
+      }
+    },
+    "mar_Deva": {
+      "U+200B": 0,
+      "U+200C": 0,
+      "U+200D": 27,
+      "U+200B_context(before|after)": {}
+    },
+    "ben_Beng": {
+      "U+200B": 0,
+      "U+200C": 9,
+      "U+200D": 2,
+      "U+200B_context(before|after)": {}
+    },
+    "kan_Knda": {
+      "U+200B": 0,
+      "U+200C": 458,
+      "U+200D": 70,
+      "U+200B_context(before|after)": {}
+    },
+    "tam_Taml": {
+      "U+200B": 10,
+      "U+200C": 0,
+      "U+200D": 0,
+      "U+200B_context(before|after)": {
+        "space|Cf": 5,
+        "Cf|Lo": 5
+      }
+    },
+    "tel_Telu": {
+      "U+200B": 19,
+      "U+200C": 228,
+      "U+200D": 0,
+      "U+200B_context(before|after)": {
+        "Mn|Lo": 18,
+        "Mn|space": 1
+      }
+    },
+    "mal_Mlym": {
+      "U+200B": 0,
+      "U+200C": 302,
+      "U+200D": 147,
+      "U+200B_context(before|after)": {}
+    }
+  },
+  "repeated_space_evidence": {
+    "eng_Latn": {
+      "sentences": 0,
+      "runs": 0,
+      "run_lengths": {}
+    },
+    "hin_Deva": {
+      "sentences": 6,
+      "runs": 6,
+      "run_lengths": {
+        "2": 6
+      }
+    },
+    "mar_Deva": {
+      "sentences": 57,
+      "runs": 77,
+      "run_lengths": {
+        "2": 75,
+        "3": 2
+      }
+    },
+    "ben_Beng": {
+      "sentences": 71,
+      "runs": 79,
+      "run_lengths": {
+        "2": 78,
+        "3": 1
+      }
+    },
+    "kan_Knda": {
+      "sentences": 208,
+      "runs": 352,
+      "run_lengths": {
+        "2": 329,
+        "3": 21,
+        "4": 2
+      }
+    },
+    "tam_Taml": {
+      "sentences": 74,
+      "runs": 80,
+      "run_lengths": {
+        "2": 78,
+        "3": 1,
+        "19": 1
+      }
+    },
+    "tel_Telu": {
+      "sentences": 136,
+      "runs": 230,
+      "run_lengths": {
+        "2": 222,
+        "3": 8
+      }
+    },
+    "mal_Mlym": {
+      "sentences": 54,
+      "runs": 64,
+      "run_lengths": {
+        "2": 60,
+        "3": 4
+      }
+    }
+  },
+  "commutation": {
+    "non_commuting_pairs_sentences": {
+      "csv_decode x trim_edges": {
+        "mar_Deva": 10,
+        "ben_Beng": 15,
+        "tam_Taml": 12,
+        "tel_Telu": 2,
+        "mal_Mlym": 6
+      }
+    },
+    "after_csv_decode_24_orders_distinct_outputs": {
+      "eng_Latn": 1,
+      "hin_Deva": 1,
+      "mar_Deva": 1,
+      "ben_Beng": 1,
+      "kan_Knda": 1,
+      "tam_Taml": 1,
+      "tel_Telu": 1,
+      "mal_Mlym": 1
+    }
+  },
+  "clusters": {
+    "sentences": 1012,
+    "articles": 281,
+    "size_distribution": {
+      "1": 1,
+      "2": 49,
+      "3": 85,
+      "4": 75,
+      "5": 68,
+      "6": 3
+    },
+    "each_article_contiguous": true
+  },
+  "variant_sha256": {
+    "V0_raw": {
+      "eng_Latn": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva": "5f5fd39acadca29fb044a0398e81869e48f37de979df086f2fad4a7d1fd2d015",
+      "mar_Deva": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+      "ben_Beng": "6699aa77b4c93d520971868cd5ff06a1e3b5ddfde852da13337f5194bc23086f",
+      "kan_Knda": "58e8ed5ef79cfd9994e7d4010d22b5ce72c3559f0c8e988fbde11fa58a720cd8",
+      "tam_Taml": "a18b26bf278e458f085c70173d6789d6108cb2e3346c81a1bd0f8aceb4ea30e4",
+      "tel_Telu": "2dc641b4fb69347efe4b0c0f2063372c643f20c664b41a1f4421b69ba2a06420",
+      "mal_Mlym": "fe08cf95fc451a0c462224539a7070695b7bf0b36d586679d33ae871e7b7dfb6"
+    },
+    "P_primary": {
+      "eng_Latn": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva": "cf856e9b9f0482c62737f8494a8198d229a71ef39a598c7f8a927151262446cc",
+      "mar_Deva": "cb5adf48bc9d5999a0f2df3b4f9c3263f387f6d935823e7327d147fe3e3e2332",
+      "ben_Beng": "5ef54b572776d19220ac73b3f031208d850f73d3f2f4051100534e8c07ea664f",
+      "kan_Knda": "1c2ad99773578b116c661aa83b6cdf8b1089354559dccc54f9502716f7e32302",
+      "tam_Taml": "09333f7dd9beca048b641b498aae02ac4ebce9f544713eab099640e0d0c07965",
+      "tel_Telu": "0181897f7376d6c69b68e00ed6ab6dcb3a347ec5d06384589970d6a5192a3e51",
+      "mal_Mlym": "2cd58e40f438158dbba14109ae9a0c1db9099941166feffe3c7400c0327676c1"
+    },
+    "S1_no_nfc": {
+      "eng_Latn": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva": "a5a4aea2f5479b21f56ad2e7bd26473673066312bd3d4e539387b83183cffce4",
+      "mar_Deva": "cb5adf48bc9d5999a0f2df3b4f9c3263f387f6d935823e7327d147fe3e3e2332",
+      "ben_Beng": "4674f12fbc4d1a66defd932582f0b4c74d20cdbb20a8d38fd134622f7bfeaf01",
+      "kan_Knda": "d68d305d5bb3f21c34cb7ade3ef93548c94795225fc74e19953dd655fd2622dc",
+      "tam_Taml": "85dd9963510a13f40eed9b34116cc65ebdd9c17547aaeed73d40432d1e12297b",
+      "tel_Telu": "c284bbd53e68a77d75cc4de3fcc7295c750a734c1e636630d6b4c752092dbc5c",
+      "mal_Mlym": "89366adaee7ea78b9e3be3316e7de0ac501d2ada34cf02c4d1e2e7cf9370abba"
+    },
+    "S2_no_csv_decode": {
+      "eng_Latn": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva": "cf856e9b9f0482c62737f8494a8198d229a71ef39a598c7f8a927151262446cc",
+      "mar_Deva": "3205f4cf9f4807c42886e5594e883abbd5e59c640f242c634a2a6c7ef1e4bcaf",
+      "ben_Beng": "1a9eb2414d9a183d259dd8c025480759602fc3db49787accc5374c8edfacfecb",
+      "kan_Knda": "1c2ad99773578b116c661aa83b6cdf8b1089354559dccc54f9502716f7e32302",
+      "tam_Taml": "374e127bb2406d2447fd12a48712d151febdd881cefd3a73c43a9e419a2ce07f",
+      "tel_Telu": "b8720192c812e8b6fe41a3dc6ff89716f5c10f668f4623e48fef86f3d87d09c6",
+      "mal_Mlym": "b699f0c428a83c8a73acba53db32b2ffb72585a10a30dd5d6d95948bb2d53e98"
+    },
+    "S3_edges_kept": {
+      "eng_Latn": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva": "2f872efb379a33e72d3ffeb8d2816fbd38fe812ebf207474299e26a9259f3ed7",
+      "mar_Deva": "2f0a995d664b493ea6ed4e49366d0609d6cbd3460c93b0a8d2df386d0c2da7d2",
+      "ben_Beng": "f34a2e31a8c3a9ca4e8e74845e92c993e2ce507d436f7150724b1fbcb59110f6",
+      "kan_Knda": "aebff045e84f7da1351e8d186e51875f2daa0c4dcc30d108e4c209b9c5e2df9d",
+      "tam_Taml": "52c4bf1e91ce87ba7d038490342ccdd9d70eacef84a8d5a64f1bbc8c66fbba68",
+      "tel_Telu": "e6e221df5e13be34bf72ef4941cddb623ce0e833eeff81a28fa6befbe26e04b1",
+      "mal_Mlym": "6f9d594423ad6e5c2c0db665302537568709507f36b105c1b15e63f505fd6953"
+    },
+    "S4_spaces_collapsed": {
+      "eng_Latn": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva": "7b12b5bcbcf31adca68836ff442ae1fc760419cc2a5a6b8c95de5722eeae7e5f",
+      "mar_Deva": "fa894b6781e0cdd0a4725ef714eea0abf59d038ba1873f2d693db9142d5587c3",
+      "ben_Beng": "cc0b41bfeeaa5bdff93c16763f61fa54472c56b3d8e4f9288f28821c9b04a0b8",
+      "kan_Knda": "3c4e53d33b343c44c21e0e35e324036ab6bbbec9eef9deaebee185d383d52276",
+      "tam_Taml": "741ef47c7fec85091cbf4b686835d708d2ec2bd62cae4878683a049b47a5b762",
+      "tel_Telu": "50ea8031a1bf2c6af6f0b8f5620840af79a62593212e9ab3eb032573fda555ca",
+      "mal_Mlym": "7c67782a07205c50beddbb0b1db633e8aa147a1d29c12ae701d2382aea2f789a"
+    },
+    "S5_zwsp_removed": {
+      "eng_Latn": "ad65a8b4487f6c3fd66563682538fcd5f1d558e93a3d3e4b84488f84c56212fe",
+      "hin_Deva": "a110f66939d44de4a18efde7e306652c76287f9a0d4e47344d766571057964d8",
+      "mar_Deva": "cb5adf48bc9d5999a0f2df3b4f9c3263f387f6d935823e7327d147fe3e3e2332",
+      "ben_Beng": "5ef54b572776d19220ac73b3f031208d850f73d3f2f4051100534e8c07ea664f",
+      "kan_Knda": "1c2ad99773578b116c661aa83b6cdf8b1089354559dccc54f9502716f7e32302",
+      "tam_Taml": "5bc03a2990364a99a7dd18d7fbdd47ad4d8507f305fa6d5bf84724b7e72014f9",
+      "tel_Telu": "a7f9d99b1c8e80b204cfd92dd96e41060f22eb3681f624859c14ec42ba08a656",
+      "mal_Mlym": "2cd58e40f438158dbba14109ae9a0c1db9099941166feffe3c7400c0327676c1"
+    }
+  },
+  "raw_equals_V0": true
+}

@@ -1,0 +1,4 @@
+identity SP sanity: Normalize('a  b') -> '▁a▁B'  model SP -> '▁a▁B'
+encodings: 64768
+(a) HF model on SP-normalized != SP ids: {}
+(b) identity-SP on HF-normalized != HF ids: {}

@@ -1,0 +1,50 @@
+== corpus_sample/eng_sample.txt
+  lines=10 words(split())=78 codepoints=458 bytes=458
+  CR present=False  BOM=False
+  NFC-stable=True  NFD-stable=True
+  lines with consecutive spaces: [7]
+== corpus_sample/hin_sample.txt
+  lines=10 words(split())=61 codepoints=300 bytes=774
+  CR present=False  BOM=False
+  NFC-stable=True  NFD-stable=True
+  lines with consecutive spaces: [10]
+  non-ASCII codepoints:
+    U+0901 DEVANAGARI SIGN CANDRABINDU              x1
+    U+0902 DEVANAGARI SIGN ANUSVARA                 x11
+    U+0905 DEVANAGARI LETTER A                      x2
+    U+0906 DEVANAGARI LETTER AA                     x2
+    U+090F DEVANAGARI LETTER E                      x1
+    U+0915 DEVANAGARI LETTER KA                     x10
+    U+0916 DEVANAGARI LETTER KHA                    x5
+    U+0917 DEVANAGARI LETTER GA                     x2
+    U+091A DEVANAGARI LETTER CA                     x5
+    U+091C DEVANAGARI LETTER JA                     x3
+    U+091D DEVANAGARI LETTER JHA                    x2
+    U+091F DEVANAGARI LETTER TTA                    x2
+    U+0920 DEVANAGARI LETTER TTHA                   x1
+    U+0921 DEVANAGARI LETTER DDA                    x1
+    U+0924 DEVANAGARI LETTER TA                     x7
+    U+0925 DEVANAGARI LETTER THA                    x3
+    U+0926 DEVANAGARI LETTER DA                     x4
+    U+0928 DEVANAGARI LETTER NA                     x6
+    U+092A DEVANAGARI LETTER PA                     x4
+    U+092B DEVANAGARI LETTER PHA                    x2
+    U+092C DEVANAGARI LETTER BA                     x8
+    U+092E DEVANAGARI LETTER MA                     x14
+    U+092F DEVANAGARI LETTER YA                     x5
+    U+0930 DEVANAGARI LETTER RA                     x13
+    U+0932 DEVANAGARI LETTER LA                     x7
+    U+0936 DEVANAGARI LETTER SHA                    x1
+    U+0938 DEVANAGARI LETTER SA                     x4
+    U+0939 DEVANAGARI LETTER HA                     x19
+    U+093C DEVANAGARI SIGN NUKTA                    x3
+    U+093E DEVANAGARI VOWEL SIGN AA                 x17
+    U+093F DEVANAGARI VOWEL SIGN I                  x6
+    U+0940 DEVANAGARI VOWEL SIGN II                 x12
+    U+0941 DEVANAGARI VOWEL SIGN U                  x9
+    U+0942 DEVANAGARI VOWEL SIGN UU                 x1
+    U+0947 DEVANAGARI VOWEL SIGN E                  x18
+    U+0948 DEVANAGARI VOWEL SIGN AI                 x8
+    U+094B DEVANAGARI VOWEL SIGN O                  x2
+    U+094D DEVANAGARI SIGN VIRAMA                   x7
+    U+0964 DEVANAGARI DANDA                         x9

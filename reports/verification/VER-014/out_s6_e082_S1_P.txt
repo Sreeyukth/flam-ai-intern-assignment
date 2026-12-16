@@ -1,0 +1,489 @@
+
+### S1_no_nfc eng_Latn devtest-0026  HF=27 SP=27 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ğ']
+
+### S1_no_nfc eng_Latn devtest-0118  HF=33 SP=33 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ł']
+
+### S1_no_nfc eng_Latn devtest-0747  HF=36 SP=36 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ú']
+
+### S1_no_nfc eng_Latn devtest-0752  HF=24 SP=24 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ñ']
+
+### S1_no_nfc eng_Latn devtest-0938  HF=30 SP=30 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ş']
+  pieces replace: HF ['<unk>'] | SP ['ă']
+
+### S1_no_nfc eng_Latn devtest-0943  HF=36 SP=36 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['̇']
+
+### S1_no_nfc mar_Deva devtest-0334  HF=17 SP=17 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"वायफळ / SP word ▁''वायफळ
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁मुर्खपणा" / SP word ▁मुर्खपणा''
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+  pieces replace: HF ['"'] | SP ["''"]
+
+### S1_no_nfc mar_Deva devtest-0344  HF=48 SP=48 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"शोभित / SP word ▁''शोभित
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁हस्तलिखिते" / SP word ▁हस्तलिखिते''
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+  pieces replace: HF ['"'] | SP ["''"]
+
+### S1_no_nfc mar_Deva devtest-0533  HF=37 SP=37 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"प्रथिनांचा / SP word ▁''प्रथिनांचा
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+
+### S1_no_nfc ben_Beng devtest-0026  HF=26 SP=26 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ğ']
+
+### S1_no_nfc ben_Beng devtest-0539  HF=28 SP=27 diff=1  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁মতো / SP word ▁মতো
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁মতে', 'া'] | SP ['▁মতো']
+
+### S1_no_nfc ben_Beng devtest-0542  HF=30 SP=27 diff=3  s==NFC(s): False
+  replace: HF[ৌ] = U+09C7 U+09D7 | SP[ৌ] = U+09CC
+     HF word ▁বৌদ্ধধর্মের / SP word ▁বৌদ্ধধর্মের
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁যোগ, / SP word ▁যোগ,
+  input non-NFC span: U+09C7 U+09D7 -> NFC U+09CC  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁বে', '<unk>', 'দ্ধ'] | SP ['▁বৌদ্ধ']
+  pieces replace: HF ['▁যে', 'াগ'] | SP ['▁যোগ']
+
+### S1_no_nfc ben_Beng devtest-0543  HF=37 SP=33 diff=4  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁যোগে / SP word ▁যোগে
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁যোগ / SP word ▁যোগ
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁মন্ত্রোচ্চারণ / SP word ▁মন্ত্রোচ্চারণ
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁যে', 'া', 'গে'] | SP ['▁যোগে']
+  pieces replace: HF ['▁যে', 'াগ'] | SP ['▁যোগ']
+  pieces replace: HF ['ে', 'া', 'চ্চা', 'রণ'] | SP ['োচ্চ', 'ার', 'ণ']
+
+### S1_no_nfc ben_Beng devtest-0544  HF=38 SP=37 diff=1  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁যোগা। / SP word ▁যোগা।
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁যে', 'াগা'] | SP ['▁যোগা']
+
+### S1_no_nfc ben_Beng devtest-0546  HF=23 SP=19 diff=4  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁পুরনো / SP word ▁পুরনো
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁সহযোগীরা / SP word ▁সহযোগীরা
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁পুর', 'নে', 'া', '▁সহ', 'যে', 'াগী'] | SP ['▁পুরনো', '▁সহযোগী']
+
+### S1_no_nfc ben_Beng devtest-0549  HF=78 SP=71 diff=7  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁সোভিয়েত / SP word ▁সোভিয়েত
+  replace: HF[ৌ] = U+09C7 U+09D7 | SP[ৌ] = U+09CC
+     HF word ▁লালফৌজ / SP word ▁লালফৌজ
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁পোল্যান্ডের / SP word ▁পোল্যান্ডের
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁খোলে। / SP word ▁খোলে।
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁সোভিয়েত–পোলিশ / SP word ▁সোভিয়েত–পোলিশ
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁সোভিয়েত–পোলিশ / SP word ▁সোভিয়েত–পোলিশ
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁সোভিয়েত / SP word ▁সোভিয়েত
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09D7 -> NFC U+09CC  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁সে', 'া'] | SP ['▁সো']
+  pieces replace: HF ['ফে', '<unk>', 'জ'] | SP ['ফ', 'ৌজ']
+  pieces replace: HF ['▁পে', 'া'] | SP ['▁পো']
+  pieces replace: HF ['▁খে', 'ালে'] | SP ['▁খোলে']
+  pieces replace: HF ['▁সে', 'া'] | SP ['▁সো']
+  pieces replace: HF ['পে', 'া', 'লিশ'] | SP ['পোলি', 'শ']
+  pieces replace: HF ['▁সে', 'া'] | SP ['▁সো']
+
+### S1_no_nfc ben_Beng devtest-0563  HF=36 SP=33 diff=3  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁হোমো / SP word ▁হোমো
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁হোমো / SP word ▁হোমো
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁সোজা / SP word ▁সোজা
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁হে', 'ামে', 'া'] | SP ['▁হোম', 'ো']
+  pieces replace: HF ['▁সে', 'া', 'জা'] | SP ['▁সোজা']
+
+### S1_no_nfc ben_Beng devtest-0567  HF=38 SP=36 diff=2  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁মতো। / SP word ▁মতো।
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁যাইহোক, / SP word ▁যাইহোক,
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁মতে', 'া'] | SP ['▁মতো']
+  pieces replace: HF ['হে', 'াক'] | SP ['হোক']
+
+### S1_no_nfc ben_Beng devtest-0577  HF=32 SP=31 diff=1  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁মতো / SP word ▁মতো
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁মতে', 'া'] | SP ['▁মতো']
+
+### S1_no_nfc ben_Beng devtest-0580  HF=29 SP=28 diff=1  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁মতো / SP word ▁মতো
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁মতে', 'া'] | SP ['▁মতো']
+
+### S1_no_nfc ben_Beng devtest-0747  HF=37 SP=37 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ú']
+
+### S1_no_nfc ben_Beng devtest-0752  HF=21 SP=21 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ñ']
+
+### S1_no_nfc ben_Beng devtest-0858  HF=37 SP=36 diff=1  s==NFC(s): False
+  replace: HF[ো] = U+09C7 U+09BE | SP[ো] = U+09CB
+     HF word ▁ছোটো / SP word ▁ছোটো
+  input non-NFC span: U+09C7 U+09BE -> NFC U+09CB  (BENGALI VOWEL SIGN E ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  input non-NFC span: U+09DF -> NFC U+09AF U+09BC  (BENGALI LETTER YYA ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ছে', 'াটো'] | SP ['▁ছোটো']
+
+### S1_no_nfc kan_Knda devtest-0215  HF=39 SP=29 diff=10  s==NFC(s): False
+  replace: HF[ೋ] = U+0CC6 U+0CC2 U+0CD5 | SP[ೋ] = U+0CCB
+     HF word ▁ಗ್ರೋಯ್ನಿಂಗ್ / SP word ▁ಗ್ರೋಯ್ನಿಂಗ್
+  replace: HF[ೊ] = U+0CC6 U+0CC2 | SP[ೊ] = U+0CCA
+     HF word ▁ಜೊತೆ / SP word ▁ಜೊತೆ
+  replace: HF[ೊ] = U+0CC6 U+0CC2 | SP[ೊ] = U+0CCA
+     HF word ▁ಮೊದಲ / SP word ▁ಮೊದಲ
+  replace: HF[ೇ] = U+0CC6 U+0CD5 | SP[ೇ] = U+0CC7
+     HF word ▁ನೇಮಕಾತಿಗೆ / SP word ▁ನೇಮಕಾತಿಗೆ
+  input non-NFC span: U+0CC6 U+0CC2 U+0CD5 -> NFC U+0CCB  (KANNADA VOWEL SIGN E ...)
+  input non-NFC span: U+0CC6 U+0CC2 -> NFC U+0CCA  (KANNADA VOWEL SIGN E ...)
+  input non-NFC span: U+0CC6 U+0CC2 -> NFC U+0CCA  (KANNADA VOWEL SIGN E ...)
+  input non-NFC span: U+0CC6 U+0CD5 -> NFC U+0CC7  (KANNADA VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁', 'ಗ್ರೆ', 'ೂ', 'ೕ'] | SP ['▁ಗ್ರ', 'ೋ']
+  pieces replace: HF ['▁ಜೆ', 'ೂ', 'ತೆ'] | SP ['▁ಜೊತೆ']
+  pieces replace: HF ['▁ಮೆ', 'ೂ', 'ದ', 'ಲ'] | SP ['▁ಮೊದಲ']
+  pieces replace: HF ['▁ನೆ', 'ೕ', 'ಮ', 'ಕಾ', 'ತಿಗೆ'] | SP ['▁ನೇಮಕಾತಿ', 'ಗೆ']
+
+### S1_no_nfc kan_Knda devtest-0321  HF=48 SP=45 diff=3  s==NFC(s): False
+  replace: HF[ೇ] = U+0CC6 U+0CD5 | SP[ೇ] = U+0CC7
+     HF word ▁ಹೇಳಿದರು. / SP word ▁ಹೇಳಿದರು.
+  input non-NFC span: U+0CC6 U+0CD5 -> NFC U+0CC7  (KANNADA VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ಹೆ', 'ೕ', 'ಳ', 'ಿದರು'] | SP ['▁ಹೇಳಿದರು']
+
+### S1_no_nfc kan_Knda devtest-0730  HF=27 SP=26 diff=1  s==NFC(s): False
+  replace: HF[ೊ] = U+0CC6 U+0CC2 | SP[ೊ] = U+0CCA
+     HF word ▁ಕೊವ್ಲೂನ್ / SP word ▁ಕೊವ್ಲೂನ್
+  input non-NFC span: U+0CC6 U+0CC2 -> NFC U+0CCA  (KANNADA VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ಕೆ', 'ೂ'] | SP ['▁ಕೊ']
+
+### S1_no_nfc kan_Knda devtest-0879  HF=20 SP=17 diff=3  s==NFC(s): False
+  replace: HF[ೇ] = U+0CC6 U+0CD5 | SP[ೇ] = U+0CC7
+     HF word ▁ಭೇಟಿ / SP word ▁ಭೇಟಿ
+  input non-NFC span: U+0CC6 U+0CD5 -> NFC U+0CC7  (KANNADA VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ಭ', 'ೆ', 'ೕ', 'ಟಿ'] | SP ['▁ಭೇಟಿ']
+
+### S1_no_nfc kan_Knda devtest-0881  HF=21 SP=17 diff=4  s==NFC(s): False
+  replace: HF[ೋ] = U+0CC6 U+0CC2 U+0CD5 | SP[ೋ] = U+0CCB
+     HF word ▁ಕೋರ್ಸ್ / SP word ▁ಕೋರ್ಸ್
+  replace: HF[ೀ] = U+0CBF U+0CD5 | SP[ೀ] = U+0CC0
+     HF word ▁ಅತೀವ / SP word ▁ಅತೀವ
+  input non-NFC span: U+0CC6 U+0CC2 U+0CD5 -> NFC U+0CCB  (KANNADA VOWEL SIGN E ...)
+  input non-NFC span: U+0CBF U+0CD5 -> NFC U+0CC0  (KANNADA VOWEL SIGN I ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ಕೆ', 'ೂ', 'ೕ', 'ರ್ಸ್'] | SP ['▁ಕೋರ್ಸ್']
+  pieces replace: HF ['▁ಅತಿ', 'ೕ'] | SP ['▁ಅತೀ']
+
+### S1_no_nfc kan_Knda devtest-0898  HF=18 SP=15 diff=3  s==NFC(s): False
+  replace: HF[ೀ] = U+0CBF U+0CD5 | SP[ೀ] = U+0CC0
+     HF word ▁ನಿರೀಕ್ಷಿಸದೆ / SP word ▁ನಿರೀಕ್ಷಿಸದೆ
+  input non-NFC span: U+0CBF U+0CD5 -> NFC U+0CC0  (KANNADA VOWEL SIGN I ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ನ', 'ಿರಿ', 'ೕ', 'ಕ್ಷ', 'ಿಸದೆ'] | SP ['▁ನಿರೀಕ್ಷಿಸ', 'ದೆ']
+
+### S1_no_nfc kan_Knda devtest-0972  HF=36 SP=34 diff=2  s==NFC(s): False
+  replace: HF[ೀ] = U+0CBF U+0CD5 | SP[ೀ] = U+0CC0
+     HF word ▁ಮೀನು, / SP word ▁ಮೀನು,
+  input non-NFC span: U+0CBF U+0CD5 -> NFC U+0CC0  (KANNADA VOWEL SIGN I ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁ಮಿ', 'ೕ', 'ನು'] | SP ['▁ಮೀನು']
+
+### S1_no_nfc tam_Taml devtest-0103  HF=38 SP=37 diff=1  s==NFC(s): False
+  replace: HF[ொ] = U+0BC6 U+0BBE | SP[ொ] = U+0BCA
+     HF word ▁தொள்ளாயிரத்து / SP word ▁தொள்ளாயிரத்து
+  input non-NFC span: U+0BC6 U+0BBE -> NFC U+0BCA  (TAMIL VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁தெ', 'ா'] | SP ['▁தொ']
+
+### S1_no_nfc tam_Taml devtest-0868  HF=39 SP=36 diff=3  s==NFC(s): False
+  replace: HF[ொ] = U+0BC6 U+0BBE | SP[ொ] = U+0BCA
+     HF word ▁தொடர்புகள் / SP word ▁தொடர்புகள்
+  input non-NFC span: U+0BC6 U+0BBE -> NFC U+0BCA  (TAMIL VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁தெ', 'ாட', 'ர்ப', 'ுகள்'] | SP ['▁தொடர்புகள்']
+
+### S1_no_nfc tel_Telu devtest-0855  HF=48 SP=39 diff=9  s==NFC(s): False
+  replace: HF[ై] = U+0C46 U+0C56 | SP[ై] = U+0C48
+     HF word ▁ఆల్పైన్ / SP word ▁ఆల్పైన్
+  replace: HF[ై] = U+0C46 U+0C56 | SP[ై] = U+0C48
+     HF word ▁శైలి / SP word ▁శైలి
+  replace: HF[ై] = U+0C46 U+0C56 | SP[ై] = U+0C48
+     HF word ▁స్కై / SP word ▁స్కై
+  replace: HF[ై] = U+0C46 U+0C56 | SP[ై] = U+0C48
+     HF word ▁భూభాగంపై / SP word ▁భూభాగంపై
+  replace: HF[ై] = U+0C46 U+0C56 | SP[ై] = U+0C48
+     HF word ▁బిరుసైన / SP word ▁బిరుసైన
+  input non-NFC span: U+0C46 U+0C56 -> NFC U+0C48  (TELUGU VOWEL SIGN E ...)
+  input non-NFC span: U+0C46 U+0C56 -> NFC U+0C48  (TELUGU VOWEL SIGN E ...)
+  input non-NFC span: U+0C46 U+0C56 -> NFC U+0C48  (TELUGU VOWEL SIGN E ...)
+  input non-NFC span: U+0C46 U+0C56 -> NFC U+0C48  (TELUGU VOWEL SIGN E ...)
+  input non-NFC span: U+0C46 U+0C56 -> NFC U+0C48  (TELUGU VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['పె', '<unk>'] | SP ['పై']
+  pieces replace: HF ['▁', 'శె', '<unk>', 'లి'] | SP ['▁శైలి']
+  pieces replace: HF ['▁స్', 'కె', '<unk>'] | SP ['▁స్కై']
+  pieces replace: HF ['పె', '<unk>'] | SP ['పై']
+  pieces replace: HF ['సె', '<unk>', 'న'] | SP ['సైన']
+
+### S1_no_nfc mal_Mlym devtest-0049  HF=22 SP=22 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"ആദ്യം / SP word ▁''ആദ്യം
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+
+### S1_no_nfc mal_Mlym devtest-0369  HF=32 SP=31 diff=1  s==NFC(s): False
+  replace: HF[ോ] = U+0D47 U+0D3E | SP[ോ] = U+0D4B
+     HF word ▁പോലെ / SP word ▁പോലെ
+  input non-NFC span: U+0D47 U+0D3E -> NFC U+0D4B  (MALAYALAM VOWEL SIGN EE ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁പേ', 'ാലെ'] | SP ['▁പോലെ']
+
+### S1_no_nfc mal_Mlym devtest-0468  HF=39 SP=37 diff=2  s==NFC(s): False
+  replace: HF[ൊ] = U+0D46 U+0D3E | SP[ൊ] = U+0D4A
+     HF word ▁കൊളുത്ത് / SP word ▁കൊളുത്ത്
+  input non-NFC span: U+0D46 U+0D3E -> NFC U+0D4A  (MALAYALAM VOWEL SIGN E ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁കെ', 'ാള', 'ു', 'ത്ത്'] | SP ['▁കൊളുത്ത', '്']
+
+### S1_no_nfc mal_Mlym devtest-0520  HF=30 SP=30 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"പഠനം", / SP word ▁''പഠനം",
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+
+### S1_no_nfc mal_Mlym devtest-0559  HF=41 SP=40 diff=1  s==NFC(s): False
+  replace: HF[ോ] = U+0D47 U+0D3E | SP[ോ] = U+0D4B
+     HF word ▁റോഡുകളിൽനേക്കാൾ / SP word ▁റോഡുകളിൽനേക്കാൾ
+  input non-NFC span: U+0D47 U+0D3E -> NFC U+0D4B  (MALAYALAM VOWEL SIGN EE ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['▁റേ', 'ാഡ', 'ുകളിൽ'] | SP ['▁റോഡുകള', 'ിൽ']
+
+### S1_no_nfc mal_Mlym devtest-1000  HF=18 SP=17 diff=1  s==NFC(s): False
+  replace: HF[ോ] = U+0D47 U+0D3E | SP[ോ] = U+0D4B
+     HF word ▁സൂര്യോദയം / SP word ▁സൂര്യോദയം
+  input non-NFC span: U+0D47 U+0D3E -> NFC U+0D4B  (MALAYALAM VOWEL SIGN EE ...)
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: False
+  pieces replace: HF ['േ', 'ാ'] | SP ['ോ']
+
+### P_primary eng_Latn devtest-0026  HF=27 SP=27 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ğ']
+
+### P_primary eng_Latn devtest-0118  HF=33 SP=33 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ł']
+
+### P_primary eng_Latn devtest-0747  HF=36 SP=36 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ú']
+
+### P_primary eng_Latn devtest-0752  HF=24 SP=24 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ñ']
+
+### P_primary eng_Latn devtest-0938  HF=30 SP=30 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ş']
+  pieces replace: HF ['<unk>'] | SP ['ă']
+
+### P_primary eng_Latn devtest-0943  HF=36 SP=36 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['̇']
+
+### P_primary mar_Deva devtest-0334  HF=17 SP=17 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"वायफळ / SP word ▁''वायफळ
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁मुर्खपणा" / SP word ▁मुर्खपणा''
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+  pieces replace: HF ['"'] | SP ["''"]
+
+### P_primary mar_Deva devtest-0344  HF=48 SP=48 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"शोभित / SP word ▁''शोभित
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁हस्तलिखिते" / SP word ▁हस्तलिखिते''
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+  pieces replace: HF ['"'] | SP ["''"]
+
+### P_primary mar_Deva devtest-0533  HF=37 SP=37 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"प्रथिनांचा / SP word ▁''प्रथिनांचा
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+
+### P_primary ben_Beng devtest-0026  HF=26 SP=26 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ğ']
+
+### P_primary ben_Beng devtest-0747  HF=37 SP=37 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ú']
+
+### P_primary ben_Beng devtest-0752  HF=21 SP=21 diff=0  s==NFC(s): True
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: False
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['<unk>'] | SP ['ñ']
+
+### P_primary mal_Mlym devtest-0049  HF=22 SP=22 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"ആദ്യം / SP word ▁''ആദ്യം
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]
+
+### P_primary mal_Mlym devtest-0520  HF=30 SP=30 diff=0  s==NFC(s): True
+  replace: HF["] = U+0022 | SP[''] = U+0027 U+0027
+     HF word ▁"പഠനം", / SP word ▁''പഠനം",
+  HF-model on SP-normalized == SP pieces: True   SP on HF-normalized == HF pieces: True
+  SP.Normalize(HF-normalized) == HF-normalized: True
+  pieces replace: HF ['▁"'] | SP ["▁''"]

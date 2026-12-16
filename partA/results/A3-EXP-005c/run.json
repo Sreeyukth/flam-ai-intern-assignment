@@ -1,0 +1,49 @@
+{
+  "exp_id": "A3-EXP-005c",
+  "note": "A3 extension independent route: raw sentencepiece + hand-built HF front steps, nfc/ data path, own bootstrap arithmetic",
+  "command": "submission/.venv/bin/python submission/partA/scripts/a3_indicbert_crosscheck.py --spec submission/partA/config/a3_spec.json --corpus submission/partA/data/flores200 --audit submission/partA/results/A3-EXP-003/audit/audit.json --bench submission/partA/results/A3-EXP-005a-r2/bench --boot submission/partA/results/A3-EXP-005b/boot/bootstrap.json --out submission/partA/results/A3-EXP-005c/cross",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-15T20:11:38+00:00",
+  "duration_s": 1.6,
+  "returncode": 1,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/config/a3_spec.json": "9757e60d2ac24ad62044d6f374ec928a459f0407fc24019afa657ef67d9a611c",
+    "submission/partA/results/A3-EXP-003/audit/audit.json": "fcf19b78fc148b962b963220b318c22ac06f8aaf37df7b5ea1f76806e039f13e",
+    "submission/partA/results/A3-EXP-005a-r2/bench/benchmark_indicbert.json": "9df7679b29dc3f5df72832a3316c40193720a5ad63a91d19edebe12176445a9a",
+    "submission/partA/results/A3-EXP-005b/boot/bootstrap.json": "ec569436980711b113e51a62bcd58980cba6d7aaa4a5b2b6c8e9aac21bb0b907",
+    "submission/partA/scripts/a3_indicbert_crosscheck.py": "9e3376a19ac274ca5fae132cc823728fffb8c7dfcebb1301a867d7c01b92a7df",
+    "submission/partA/scripts/a3_crosscheck.py": "37546ea8c6642b48fa70eed6f2f67904df29c555f387b14f964901686cc05cc0",
+    "~/.cache/huggingface/hub/models--ai4bharat--indic-bert/snapshots/4842dd258ecc0546f0d660b76a3b22a9c632f401/spiece.model": "3a1173c2b6e144a02c001e289a05b5dbefddf247c50d4dcf42633158b2968fcb"
+  },
+  "hashed_dirs": {
+    "submission/partA/data/flores200/nfc": {
+      "ben_Beng.devtest": "1a9eb2414d9a183d259dd8c025480759602fc3db49787accc5374c8edfacfecb",
+      "eng_Latn.devtest": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva.devtest": "2f872efb379a33e72d3ffeb8d2816fbd38fe812ebf207474299e26a9259f3ed7",
+      "kan_Knda.devtest": "aebff045e84f7da1351e8d186e51875f2daa0c4dcc30d108e4c209b9c5e2df9d",
+      "mal_Mlym.devtest": "b699f0c428a83c8a73acba53db32b2ffb72585a10a30dd5d6d95948bb2d53e98",
+      "mar_Deva.devtest": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+      "tam_Taml.devtest": "374e127bb2406d2447fd12a48712d151febdd881cefd3a73c43a9e419a2ce07f",
+      "tel_Telu.devtest": "134074df4fd8922090ddb4219a98f04d1a4e15619431dd8e54582b61c7576065"
+    }
+  },
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

@@ -1,0 +1,32 @@
+{
+  "exp_id": "A2-EXP-007c",
+  "note": "F3 baseline: original, Qwen2.5",
+  "command": "submission/.venv/bin/python fertility.py --corpus eng=corpus_sample/eng_sample.txt --corpus hin=corpus_sample/hin_sample.txt --tokenizer hf:Qwen/Qwen2.5-0.5B-Instruct",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:20:50+00:00",
+  "duration_s": 0.837,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "fertility.py": "93528e332d552adad2bda677e82b6615a0d024be3a529fd146c6b4756e81d9d4",
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed",
+    "corpus_sample/hin_sample.txt": "8c3c668744b3ae971a7be645201746e6da98810a55014055d2d6e1658ae8f4da"
+  },
+  "hashed_dirs": {}
+}

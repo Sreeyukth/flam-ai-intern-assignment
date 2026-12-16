@@ -1,0 +1,32 @@
+{
+  "exp_id": "A2-EXP-005d",
+  "note": "F1: exact effect of k specials/line from measured counts (gpt2 tokens, original preprocessing)",
+  "command": "submission/.venv/bin/python submission/partA/scripts/special_token_effect.py --corpus eng=corpus_sample/eng_sample.txt --corpus hin=corpus_sample/hin_sample.txt --k 0 1 2 --out submission/partA/results/A2-EXP-005d/special_tokens.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:15:27+00:00",
+  "duration_s": 0.14,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/scripts/special_token_effect.py": "cce39e2e812ef3bdab14489445a673262a4cb38191153102fb4b423ba61f7cb8",
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed",
+    "corpus_sample/hin_sample.txt": "8c3c668744b3ae971a7be645201746e6da98810a55014055d2d6e1658ae8f4da"
+  },
+  "hashed_dirs": {}
+}

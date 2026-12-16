@@ -1,0 +1,17 @@
+line  1: cased= 12 lower= 12
+line  2: cased=  8 lower=  9   Δ(lower−cased) = +1
+         cased: The| Quarterly| Review| meeting| moved| to| Thursday|.
+         lower: the| quarterly| review| meeting| moved| to| th|ursday|.
+line  3: cased= 13 lower= 13
+line  4: cased=  8 lower=  8
+line  5: cased=  7 lower=  7
+line  6: cased= 10 lower= 11   Δ(lower−cased) = +1
+         cased: NASA| and| IS|RO| announced| a| joint| mission| update|.
+         lower: n|asa| and| is|ro| announced| a| joint| mission| update|.
+line  7: cased= 10 lower= 10
+line  8: cased=  9 lower=  9
+line  9: cased=  7 lower=  7
+line 10: cased= 12 lower= 13   Δ(lower−cased) = +1
+         cased: The| GPU| cluster| ran| out| of| memory| during| the| night| job|.
+         lower: the| g|pu| cluster| ran| out| of| memory| during| the| night| job|.
+TOTAL: cased=96 lower=99 Δ=+3

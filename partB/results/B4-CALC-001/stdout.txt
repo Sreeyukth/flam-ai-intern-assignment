@@ -1,0 +1,5 @@
+  N  fits   running   range  waiting       phases (running x s)   end s  wall s  gap s preempt>= csv preempted
+ 16  True        16      16        0                   16x49.97   49.97   49.97    0.0         0             0
+ 24  True        24      24        0                   24x61.16   61.16   61.16    0.0         0             0
+ 32 False        25   25-27        7         25x62.56 + 7x34.47   97.03   94.71  -2.32         7             7
+ 48 False        25   25-26       23        25x62.56 + 23x59.76  122.32  151.41  29.09        23            23

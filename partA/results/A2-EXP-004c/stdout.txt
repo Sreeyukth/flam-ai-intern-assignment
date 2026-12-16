@@ -1,0 +1,12 @@
+[eng] lines=10 Σtokens=99 Σwords=79 Σchars=448
+   words/line: [8, 7, 12, 7, 6, 8, 8, 6, 6, 11]
+   tokens/line: [12, 9, 13, 8, 7, 11, 10, 9, 7, 13]
+   tok_per_word mean M=1.265206  pooled P=1.253165  P−M=-0.012041 (-0.95%)  Cov/ū=-0.012041  residual=+1.2e-16
+   tok_per_char mean M=0.225636  pooled P=0.220982  P−M=-0.004654 (-2.06%)  Cov/ū=-0.004654  residual=-1.7e-17
+[hin] lines=10 Σtokens=459 Σwords=62 Σchars=290
+   words/line: [7, 8, 7, 7, 5, 5, 7, 4, 6, 6]
+   tokens/line: [47, 61, 47, 51, 34, 40, 59, 35, 40, 45]
+   tok_per_word mean M=7.448452  pooled P=7.403226  P−M=-0.045227 (-0.61%)  Cov/ū=-0.045227  residual=+6.5e-16
+   tok_per_char mean M=1.579108  pooled P=1.582759  P−M=+0.003650 (+0.23%)  Cov/ū=+0.003650  residual=+9.7e-17
+ratio hin/eng tok_per_word: mean 5.8871x  pooled 5.9076x  Δ +0.0205 (+0.35%)
+ratio hin/eng tok_per_char: mean 6.9985x  pooled 7.1624x  Δ +0.1639 (+2.34%)

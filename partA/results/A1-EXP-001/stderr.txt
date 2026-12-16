@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "~/starter_kit/submission/partA/scripts/inspect_tokenizers.py", line 132, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "~/starter_kit/submission/partA/scripts/inspect_tokenizers.py", line 111, in main
+    report = [inspect_tiktoken(n) for n in args.tiktoken] + [inspect_hf(s) for s in args.hf]
+              ^^^^^^^^^^^^^^^^^^^
+  File "~/starter_kit/submission/partA/scripts/inspect_tokenizers.py", line 69, in inspect_tiktoken
+    pieces = [enc.decode_single_token_bytes(i).decode("utf-8", errors="ignore")
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/starter_kit/submission/.venv/lib/python3.12/site-packages/tiktoken/core.py", line 301, in decode_single_token_bytes
+    return self._core_bpe.decode_single_token_bytes(token)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: '199998'

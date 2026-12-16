@@ -1,0 +1,79 @@
+keys equal: True 64768
+per-sentence mismatches hf_content vs per_sentence.csv: 0 []
+variant                 lang        theirs hf_mine sp_lower hf-spl  sp_raw
+V0_raw                  eng_Latn     30363   30363    30363      0   29671
+V0_raw                  hin_Deva     32274   32274    32274      0   32262
+V0_raw                  mar_Deva     28976   28976    28976      0   28957
+V0_raw                  ben_Beng     28123   28123    28095     28   28080
+V0_raw                  kan_Knda     27481   27481    27455     26   27421
+V0_raw                  tam_Taml     28352   28352    28348      4   28332
+V0_raw                  tel_Telu     27682   27682    27673      9   27596
+V0_raw                  mal_Mlym     27923   27923    27918      5   27905
+P_primary               eng_Latn     30363   30363    30363      0   29671
+P_primary               hin_Deva     32272   32272    32272      0   32260
+P_primary               mar_Deva     28716   28716    28716      0   28697
+P_primary               ben_Beng     27774   27774    27774      0   27759
+P_primary               kan_Knda     27455   27455    27455      0   27421
+P_primary               tam_Taml     28097   28097    28097      0   28081
+P_primary               tel_Telu     27245   27245    27245      0   27168
+P_primary               mal_Mlym     27682   27682    27682      0   27669
+S1_no_nfc               eng_Latn     30363   30363    30363      0   29671
+S1_no_nfc               hin_Deva     32274   32274    32274      0   32262
+S1_no_nfc               mar_Deva     28716   28716    28716      0   28697
+S1_no_nfc               ben_Beng     27802   27802    27774     28   27759
+S1_no_nfc               kan_Knda     27481   27481    27455     26   27421
+S1_no_nfc               tam_Taml     28101   28101    28097      4   28081
+S1_no_nfc               tel_Telu     27254   27254    27245      9   27168
+S1_no_nfc               mal_Mlym     27687   27687    27682      5   27669
+S2_no_csv_decode        eng_Latn     30363   30363    30363      0   29671
+S2_no_csv_decode        hin_Deva     32272   32272    32272      0   32260
+S2_no_csv_decode        mar_Deva     28976   28976    28976      0   28957
+S2_no_csv_decode        ben_Beng     28095   28095    28095      0   28080
+S2_no_csv_decode        kan_Knda     27455   27455    27455      0   27421
+S2_no_csv_decode        tam_Taml     28348   28348    28348      0   28332
+S2_no_csv_decode        tel_Telu     27673   27673    27673      0   27596
+S2_no_csv_decode        mal_Mlym     27918   27918    27918      0   27905
+S3_edges_kept           eng_Latn     30363   30363    30363      0   29671
+S3_edges_kept           hin_Deva     32272   32272    32272      0   32260
+S3_edges_kept           mar_Deva     28716   28716    28716      0   28697
+S3_edges_kept           ben_Beng     27774   27774    27774      0   27759
+S3_edges_kept           kan_Knda     27455   27455    27455      0   27421
+S3_edges_kept           tam_Taml     28097   28097    28097      0   28081
+S3_edges_kept           tel_Telu     27245   27245    27245      0   27168
+S3_edges_kept           mal_Mlym     27682   27682    27682      0   27669
+S4_spaces_collapsed     eng_Latn     30363   30363    30363      0   29671
+S4_spaces_collapsed     hin_Deva     32272   32272    32272      0   32260
+S4_spaces_collapsed     mar_Deva     28716   28716    28716      0   28697
+S4_spaces_collapsed     ben_Beng     27774   27774    27774      0   27759
+S4_spaces_collapsed     kan_Knda     27455   27455    27455      0   27421
+S4_spaces_collapsed     tam_Taml     28097   28097    28097      0   28081
+S4_spaces_collapsed     tel_Telu     27245   27245    27245      0   27168
+S4_spaces_collapsed     mal_Mlym     27682   27682    27682      0   27669
+S5_zwsp_removed         eng_Latn     30363   30363    30363      0   29671
+S5_zwsp_removed         hin_Deva     32272   32272    32272      0   32260
+S5_zwsp_removed         mar_Deva     28716   28716    28716      0   28697
+S5_zwsp_removed         ben_Beng     27774   27774    27774      0   27759
+S5_zwsp_removed         kan_Knda     27455   27455    27455      0   27421
+S5_zwsp_removed         tam_Taml     28097   28097    28097      0   28081
+S5_zwsp_removed         tel_Telu     27242   27242    27242      0   27165
+S5_zwsp_removed         mal_Mlym     27682   27682    27682      0   27669
+S6_serialized_untrimmed eng_Latn     30363   30363    30363      0   29671
+S6_serialized_untrimmed hin_Deva     32272   32272    32272      0   32260
+S6_serialized_untrimmed mar_Deva     28976   28976    28976      0   28957
+S6_serialized_untrimmed ben_Beng     28095   28095    28095      0   28080
+S6_serialized_untrimmed kan_Knda     27455   27455    27455      0   27421
+S6_serialized_untrimmed tam_Taml     28348   28348    28348      0   28332
+S6_serialized_untrimmed tel_Telu     27673   27673    27673      0   27596
+S6_serialized_untrimmed mal_Mlym     27918   27918    27918      0   27905
+
+sentence-level hf_content vs sp_lower differences per cell:
+('S1_no_nfc', 'ben_Beng') n_sent 11 sum 28 sum_abs 28 neg_sentences 0
+('S1_no_nfc', 'kan_Knda') n_sent 7 sum 26 sum_abs 26 neg_sentences 0
+('S1_no_nfc', 'mal_Mlym') n_sent 4 sum 5 sum_abs 5 neg_sentences 0
+('S1_no_nfc', 'tam_Taml') n_sent 2 sum 4 sum_abs 4 neg_sentences 0
+('S1_no_nfc', 'tel_Telu') n_sent 1 sum 9 sum_abs 9 neg_sentences 0
+('V0_raw', 'ben_Beng') n_sent 11 sum 28 sum_abs 28 neg_sentences 0
+('V0_raw', 'kan_Knda') n_sent 7 sum 26 sum_abs 26 neg_sentences 0
+('V0_raw', 'mal_Mlym') n_sent 4 sum 5 sum_abs 5 neg_sentences 0
+('V0_raw', 'tam_Taml') n_sent 2 sum 4 sum_abs 4 neg_sentences 0
+('V0_raw', 'tel_Telu') n_sent 1 sum 9 sum_abs 9 neg_sentences 0

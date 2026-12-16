@@ -1,0 +1,19 @@
+# Dependency inventory, installed in submission/.venv (Python 3.12.11; approved at Gate 1).
+# Exact installed versions of everything are frozen in submission/requirements.lock and recorded in run.json.
+#
+# Part A: tokenizers and text handling
+tiktoken>=0.7          # gpt2 / o200k_base BPE encodings (fertility.py baseline uses "gpt2")
+transformers>=4.44     # AutoTokenizer for hf:<repo_id> tokenizers (no torch needed for tokenization)
+tokenizers>=0.19       # fast tokenizer backend used by transformers
+sentencepiece>=0.2     # slow-tokenizer fallback for SentencePiece models (e.g. xlm-roberta)
+protobuf>=4.25         # required by some SentencePiece tokenizer conversions
+huggingface_hub>=0.24  # dataset / tokenizer download with pinned revisions
+regex>=2024.5.15       # \X extended grapheme clusters (records its Unicode version)
+#
+# A3 statistics: article-level bootstrap (approved 2026-12-14; already installed as a transformers dependency)
+numpy==2.5.5
+#
+# Tests
+pytest>=8
+#
+# Part B: standard library only (csv, math). No extra dependencies.

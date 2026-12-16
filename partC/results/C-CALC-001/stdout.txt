@@ -1,0 +1,19 @@
+quantity                                           low          medium            high
+--------------------------------------------------------------------------------------
+A100 usable hours                                  286             235             168
+reviewer unique judgments                         2268            1188             432
+final eval judgments / language                    324             216             108
+Wilson 95% at target (final eval)       [0.648, 0.747]  [0.584, 0.710]  [0.506, 0.687]
+n for lower bound > 0.5                             25              43              97
+n for meaning-change upper < cap                   115             203             457
+SFT pairs                                         1000            2000            9200
+pair generation GPU-h                             0.01            0.20            8.87
+LoRA train GPU-h                                  0.04            0.26            8.42
+full FT states GB (no activations)                67.2            67.2            75.6
+LoRA total GB (est.)                               4.4            15.3            36.4
+full FT total GB (lower bound)                    69.4            73.7           101.4
+rewriter weights GB                               0.99            2.00            1.50
+main 4096-seqs before -> after                25 -> 23        25 -> 20        25 -> 14
+extra weight reads per step                      11.8%           23.8%           17.9%
+first visible text, rewriter (s)                   6.1            10.2            17.9
+prompt overhead tok (kan)                          100             672            1974

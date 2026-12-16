@@ -1,0 +1,12 @@
+hin_sample.txt bytes 774 LF 10 CR 0 BOM False endsLF True empty_lines 0
+eng_sample.txt bytes 458 LF 10 CR 0 BOM False endsLF True empty_lines 0
+S01 gloss_eq True match_eq True
+S02 gloss_eq True match_eq True
+S03 gloss_eq True match_eq True
+S04 gloss_eq True match_eq True
+S05 gloss_eq True match_eq True
+S06 gloss_eq True match_eq True
+S07 gloss_eq True match_eq True
+S08 gloss_eq True match_eq True
+S09 gloss_eq True match_eq True
+S10 gloss_eq True match_eq True

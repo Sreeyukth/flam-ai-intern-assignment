@@ -1,0 +1,13 @@
+tarball sha256 OK (25,585,843 B); extracted 10 members
+lang       lines    bytes NFC-unstable  dups  script min/med   r(len) 0/+1   num-anchor 0/+1
+eng_Latn    1012   133108            0     0   1.000/1.000             —                 —
+hin_Deva    1012   338106           93     0   0.769/1.000   0.925/0.090       0.975/0.010
+mar_Deva    1012   356724            0     0   0.857/1.000   0.931/0.085       0.898/0.015
+ben_Beng    1012   345694          609     0   0.844/1.000   0.930/0.096       0.908/0.010
+kan_Knda    1012   376492            7     0   0.791/1.000   0.916/0.083       0.934/0.010
+tam_Taml    1012   422653            2     0   0.632/1.000   0.916/0.092       0.949/0.010
+tel_Telu    1012   354723            1     0   0.387/1.000   0.911/0.094       0.954/0.010
+mal_Mlym    1012   412765            4     0   0.909/1.000   0.923/0.085       0.929/0.015
+metadata: 1012 rows, domains {'wikinews': 341, 'wikibooks': 351, 'wikivoyage': 320}
+issues: {'hin_Deva': {'edge_whitespace': 18}, 'mar_Deva': {'edge_whitespace': 184}, 'kan_Knda': {'edge_whitespace': 83}, 'tel_Telu': {'edge_whitespace': 30}}
+VALIDATION PASSED

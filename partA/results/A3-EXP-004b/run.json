@@ -1,0 +1,35 @@
+{
+  "exp_id": "A3-EXP-004b",
+  "note": "A3 paired article-level bootstrap, B=10000, seed 20261214 (spec); sentence-iid diagnostic",
+  "command": "submission/.venv/bin/python submission/partA/scripts/a3_bootstrap.py --spec submission/partA/config/a3_spec.json --per-sentence submission/partA/results/A3-EXP-004a/bench/per_sentence.csv --out submission/partA/results/A3-EXP-004b/boot",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T10:14:55+00:00",
+  "duration_s": 0.939,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/config/a3_spec.json": "9757e60d2ac24ad62044d6f374ec928a459f0407fc24019afa657ef67d9a611c",
+    "submission/partA/scripts/preprocess.py": "95684b5e99ad61a6805f050e3faf85d0e32df9bc6a9a1465c61b478abedf4fa5",
+    "submission/partA/scripts/a3_bootstrap.py": "a46ca14ab7c1fb7ec34b409148095c1f85359804be67cf14c1c95342d4a3a8b2",
+    "submission/partA/results/A3-EXP-004a/bench/per_sentence.csv": "e9418bc7ea82dd0ebbd55dca10d736ccccb06ac760c9de7212d6a8c85db52ed8"
+  },
+  "hashed_dirs": {},
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

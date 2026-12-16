@@ -1,0 +1,6 @@
+ k   eng tok/word  eng tok/char   hin tok/word  hin tok/char  ratio/word  ratio/char
+ 0       1.265206      0.225636       7.448452      1.579108     5.8871x     6.9985x
+ 1       1.398701      0.249646       7.616429      1.614606     5.4454x     6.4676x
+ 2       1.532197      0.273656       7.784405      1.650103     5.0806x     6.0298x
+k=1 vs k=0: ratio/word -7.50%, ratio/char -7.59%
+k=2 vs k=0: ratio/word -13.70%, ratio/char -13.84%

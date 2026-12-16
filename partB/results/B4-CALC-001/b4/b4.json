@@ -1,0 +1,117 @@
+{
+  "engine_assumption": "vLLM (spec names max_model_len, gpu_memory_utilization; engine not named)",
+  "primary_metric": "vllm:num_requests_running (Gauge; same name in V0 and V1)",
+  "companion_metric": "vllm:num_preemptions_total as scraped (V1 code name vllm:num_preemptions)",
+  "token_capacity": 105329,
+  "concurrency": 25,
+  "observed_in_csv": {
+    "16": {
+      "wall_clock_s": 49.97,
+      "preempted_seqs": 0,
+      "resident_n_minus_preempted": 16,
+      "kv_cache_util_peak": 0.62
+    },
+    "24": {
+      "wall_clock_s": 61.16,
+      "preempted_seqs": 0,
+      "resident_n_minus_preempted": 24,
+      "kv_cache_util_peak": 0.93
+    },
+    "32": {
+      "wall_clock_s": 94.71,
+      "preempted_seqs": 7,
+      "resident_n_minus_preempted": 25,
+      "kv_cache_util_peak": 0.97
+    },
+    "48": {
+      "wall_clock_s": 151.41,
+      "preempted_seqs": 23,
+      "resident_n_minus_preempted": 25,
+      "kv_cache_util_peak": 0.97
+    }
+  },
+  "predicted_metric": {
+    "16": {
+      "kv_demand_tokens": 65536,
+      "fits": true,
+      "running_plateau": 16,
+      "waiting_during_plateau": 0,
+      "phases": [
+        {
+          "running": 16,
+          "waiting": 0,
+          "duration_s": 49.97
+        }
+      ],
+      "predicted_end_s": 49.97,
+      "preemptions_total_increase_at_least": 0,
+      "gap_vs_observed_wall_s": 0.0
+    },
+    "24": {
+      "kv_demand_tokens": 98304,
+      "fits": true,
+      "running_plateau": 24,
+      "waiting_during_plateau": 0,
+      "phases": [
+        {
+          "running": 24,
+          "waiting": 0,
+          "duration_s": 61.16
+        }
+      ],
+      "predicted_end_s": 61.16,
+      "preemptions_total_increase_at_least": 0,
+      "gap_vs_observed_wall_s": 0.0
+    },
+    "32": {
+      "kv_demand_tokens": 131072,
+      "fits": false,
+      "running_plateau": 25,
+      "waiting_during_plateau": 7,
+      "phases": [
+        {
+          "running": 25,
+          "waiting": 7,
+          "duration_s": 62.56
+        },
+        {
+          "running": 7,
+          "waiting": 0,
+          "duration_s": 34.47
+        }
+      ],
+      "predicted_end_s": 97.03,
+      "preemptions_total_increase_at_least": 7,
+      "running_plateau_range": [
+        25,
+        27
+      ],
+      "gap_vs_observed_wall_s": -2.32
+    },
+    "48": {
+      "kv_demand_tokens": 196608,
+      "fits": false,
+      "running_plateau": 25,
+      "waiting_during_plateau": 23,
+      "phases": [
+        {
+          "running": 25,
+          "waiting": 23,
+          "duration_s": 62.56
+        },
+        {
+          "running": 23,
+          "waiting": 0,
+          "duration_s": 59.76
+        }
+      ],
+      "predicted_end_s": 122.32,
+      "preemptions_total_increase_at_least": 23,
+      "running_plateau_range": [
+        25,
+        26
+      ],
+      "gap_vs_observed_wall_s": 29.09
+    }
+  }
+}

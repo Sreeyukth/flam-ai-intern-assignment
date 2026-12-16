@@ -1,0 +1,25 @@
+operation                 eng          hin          mar          ben          kan          tam          tel          mal   (sentences changed / net code points)
+-- alone_on_raw
+csv_decode           0/    +0     0/    +0    64/  -269    67/  -334     0/    +0    60/  -261    68/  -433    58/  -244
+nfc                  0/    +0    93/  +122     0/    +0   609/ +1349     7/   -13     2/    -2     1/    -5     4/    -4
+trim_edges           0/    +0    18/   -21   184/  -201     0/    +0    83/  -100     0/    +0    30/   -35     0/    +0
+collapse_spaces      0/    +0     6/    -6    67/   -96    71/   -80   213/  -391    75/  -100   136/  -241    54/   -71
+remove_zwsp          1/    -2     1/    -2     0/    +0     0/    +0     0/    +0     5/   -10    17/   -19     0/    +0
+-- in_design
+csv_decode           0/    +0     0/    +0    64/  -281    67/  -349     0/    +0    60/  -275    68/  -436    58/  -253
+nfc                  0/    +0    93/  +122     0/    +0   609/ +1349     7/   -13     2/    -2     1/    -5     4/    -4
+trim_edges           0/    +0    18/   -21   194/  -213    15/   -15    83/  -100    12/   -14    32/   -38     6/    -9
+collapse_spaces      0/    +0     6/    -6    57/   -79    71/   -80   208/  -377    74/   -98   136/  -238    54/   -68
+remove_zwsp          1/    -2     1/    -2     0/    +0     0/    +0     0/    +0     5/   -10    17/   -19     0/    +0
+non-commuting pairs (sentences differing): {'csv_decode x trim_edges': {'mar_Deva': 10, 'ben_Beng': 15, 'tam_Taml': 12, 'tel_Telu': 2, 'mal_Mlym': 6}}
+after csv_decode, distinct outputs over 24 orders: {'eng_Latn': 1, 'hin_Deva': 1, 'mar_Deva': 1, 'ben_Beng': 1, 'kan_Knda': 1, 'tam_Taml': 1, 'tel_Telu': 1, 'mal_Mlym': 1}
+serialization: combined S2->P | pure S6->S3 | exposed whitespace  (sentences / net cp)
+  eng    0/   +0 |   0/   +0 |   0/  +0
+  hin    0/   +0 |   0/   +0 |   0/  +0
+  mar   64/ -281 |  64/ -269 |  10/ -12
+  ben   67/ -349 |  67/ -334 |  15/ -15
+  kan    0/   +0 |   0/   +0 |   0/  +0
+  tam   60/ -275 |  60/ -261 |  12/ -14
+  tel   68/ -436 |  68/ -433 |   2/  -3
+  mal   58/ -253 |  58/ -244 |   6/  -9
+clusters: {'sentences': 1012, 'articles': 281, 'size_distribution': {1: 1, 2: 49, 3: 85, 4: 75, 5: 68, 6: 3}, 'each_article_contiguous': True}

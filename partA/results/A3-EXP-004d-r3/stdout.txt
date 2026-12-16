@@ -1,0 +1,47 @@
+{
+ "hits": [
+  {
+   "lang": "mar_Deva",
+   "sentence_id": "devtest-0520",
+   "matches": [
+    "â€",
+    "â€",
+    "�",
+    "â€",
+    "â€",
+    "�"
+   ],
+   "code_points_suspect": [
+    "U+00E2",
+    "U+20AC",
+    "U+00E2",
+    "U+20AC",
+    "U+FFFD",
+    "U+00E2",
+    "U+20AC",
+    "U+00E2",
+    "U+20AC",
+    "U+FFFD"
+   ],
+   "remaining_after_hypothetical_repair": [],
+   "gpt2": {
+    "as_distributed": 197,
+    "hypothetical_repair": 189,
+    "difference": 8,
+    "share_of_language_total": 3.7668507714981235e-05
+   },
+   "o200k_base": {
+    "as_distributed": 49,
+    "hypothetical_repair": 45,
+    "difference": 4,
+    "share_of_language_total": 8.212034736906937e-05
+   },
+   "xlm-roberta-base": {
+    "as_distributed": 41,
+    "hypothetical_repair": 37,
+    "difference": 4,
+    "share_of_language_total": 0.00010789523372805007
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+  "exp_id": "A1-EXP-002",
+  "note": "A1: extract + validate FLORES-200 devtest, 8 languages",
+  "command": "submission/.venv/bin/python submission/partA/scripts/prepare_flores.py --tarball submission/partA/data/downloads/flores200_dataset.tar.gz --expected-sha256 b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6 --langs eng_Latn hin_Deva mar_Deva ben_Beng kan_Knda tam_Taml tel_Telu mal_Mlym --expected-count 1012 --outdir submission/partA/data/flores200",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:50:21+00:00",
+  "duration_s": 0.78,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/data/downloads/flores200_dataset.tar.gz": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6",
+    "submission/partA/scripts/prepare_flores.py": "f020087b2b1881e0e66e714b7a9c47c75291e2066bcec485da21c63307e21575"
+  },
+  "hashed_dirs": {},
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

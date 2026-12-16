@@ -1,0 +1,10 @@
+lang       csv-wrap cp removed quote unwrapped  ZWSP (lines) multi-sp edge-sp =eng anchor-ok
+eng_Latn          3          6              61         2 (1)        0       0    0      None
+hin_Deva          0          0               0         2 (1)        6      18    0       198
+mar_Deva         64        269               0         0 (0)       57     184    0       188
+ben_Beng         67        312               0         0 (0)       71       0    0       202
+kan_Knda          2          4              63         0 (0)      208      83    0       202
+tam_Taml         60        255               0        10 (5)       75       0    0       209
+tel_Telu         68        367               0       19 (17)      136      30    0       242
+mal_Mlym         58        244               0         0 (0)       54       0    0       182
+metadata: {'rows': 1012, 'distinct_urls': 281, 'max_sentences_per_url': 6}

@@ -1,0 +1,31 @@
+E-027 per language (P_primary): content tokens keep_accents -> defaults; Mn/Mc in text; Mn/Mc after decode (ka, defaults); unk counts
+  eng_Latn: tokens 30363 -> 30338 (delta -25, -0.1%)  text Mn/Mc=[0, 0]  decoded ka=[0, 0] (no-cleanup [0, 0])  decoded defaults=[0, 0]  unk ka=7 defaults=1
+  hin_Deva: tokens 32272 -> 43480 (delta +11208, +34.7%)  text Mn/Mc=[20529, 19916]  decoded ka=[20529, 19916] (no-cleanup [20529, 19916])  decoded defaults=[0, 0]  unk ka=0 defaults=0
+  mar_Deva: tokens 28716 -> 44486 (delta +15770, +54.9%)  text Mn/Mc=[20581, 23188]  decoded ka=[20581, 23188] (no-cleanup [20581, 23188])  decoded defaults=[0, 0]  unk ka=0 defaults=0
+  ben_Beng: tokens 27774 -> 47476 (delta +19702, +70.9%)  text Mn/Mc=[12913, 28208]  decoded ka=[12913, 28208] (no-cleanup [12913, 28208])  decoded defaults=[0, 0]  unk ka=3 defaults=0
+  kan_Knda: tokens 27455 -> 51587 (delta +24132, +87.9%)  text Mn/Mc=[25543, 21585]  decoded ka=[25543, 21585] (no-cleanup [25543, 21585])  decoded defaults=[0, 0]  unk ka=0 defaults=0
+  tam_Taml: tokens 28097 -> 56449 (delta +28352, +100.9%)  text Mn/Mc=[22732, 31675]  decoded ka=[22732, 31675] (no-cleanup [22732, 31675])  decoded defaults=[0, 0]  unk ka=0 defaults=0
+  tel_Telu: tokens 27245 -> 48219 (delta +20974, +77.0%)  text Mn/Mc=[34716, 12750]  decoded ka=[34716, 12750] (no-cleanup [34716, 12750])  decoded defaults=[0, 0]  unk ka=0 defaults=0
+  mal_Mlym: tokens 27682 -> 56102 (delta +28420, +102.7%)  text Mn/Mc=[27683, 25344]  decoded ka=[27683, 25344] (no-cleanup [27683, 25344])  decoded defaults=[0, 0]  unk ka=0 defaults=0
+
+E-081 ZWNJ/ZWJ (P_primary)
+  hin_Deva U+200D: occurrences 2 in 2 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 2; tokens(with)-tokens(without): HF +3, SP +3
+  mar_Deva U+200D: occurrences 27 in 27 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 27; tokens(with)-tokens(without): HF +31, SP +31
+  ben_Beng U+200C: occurrences 9 in 8 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 9; tokens(with)-tokens(without): HF +1, SP +1
+  ben_Beng U+200D: occurrences 2 in 2 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 2; tokens(with)-tokens(without): HF +2, SP +2
+  kan_Knda U+200C: occurrences 458 in 284 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 458; tokens(with)-tokens(without): HF +177, SP +177
+  kan_Knda U+200D: occurrences 70 in 60 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 70; tokens(with)-tokens(without): HF +6, SP +6
+  tel_Telu U+200C: occurrences 228 in 139 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 228; tokens(with)-tokens(without): HF +83, SP +83
+  mal_Mlym U+200C: occurrences 302 in 214 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 302; tokens(with)-tokens(without): HF +234, SP +234
+  mal_Mlym U+200D: occurrences 147 in 53 sentences; kept in HF-normalized 0; occurrences in sentences where norm(s)==norm(s with ch->space): 147; tokens(with)-tokens(without): HF +36, SP +36
+
+E-081 round trip on P_primary, keep_accents=True
+  eng_Latn: decode default {'own_norm': 1006, 'other': 6}  | clean_up=False {'own_norm': 1006, 'other': 6}  | 'other' sentences (id, contains <unk>): [(26, True), (118, True), (747, True), (752, True), (938, True), (943, True)]
+  hin_Deva: decode default {'exact': 965, 'own_norm': 47}  | clean_up=False {'exact': 965, 'own_norm': 47}  | 'other' sentences (id, contains <unk>): []
+  mar_Deva: decode default {'exact': 875, 'own_norm': 137}  | clean_up=False {'exact': 875, 'own_norm': 137}  | 'other' sentences (id, contains <unk>): []
+  ben_Beng: decode default {'exact': 882, 'own_norm': 127, 'other': 3}  | clean_up=False {'exact': 882, 'own_norm': 127, 'other': 3}  | 'other' sentences (id, contains <unk>): [(26, True), (747, True), (752, True)]
+  kan_Knda: decode default {'own_norm': 488, 'exact': 524}  | clean_up=False {'own_norm': 488, 'exact': 524}  | 'other' sentences (id, contains <unk>): []
+  tam_Taml: decode default {'own_norm': 136, 'exact': 876}  | clean_up=False {'own_norm': 136, 'exact': 876}  | 'other' sentences (id, contains <unk>): []
+  tel_Telu: decode default {'exact': 649, 'own_norm': 363}  | clean_up=False {'exact': 649, 'own_norm': 363}  | 'other' sentences (id, contains <unk>): []
+  mal_Mlym: decode default {'exact': 696, 'own_norm': 316}  | clean_up=False {'exact': 696, 'own_norm': 316}  | 'other' sentences (id, contains <unk>): []
+decode default clean_up_tokenization_spaces attr: False

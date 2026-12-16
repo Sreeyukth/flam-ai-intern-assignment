@@ -1,0 +1,11 @@
+--- fertility.py	2026-07-13 18:46:00
++++ submission/partA/experiments/A2-EXP-006/fertility_f2.py	2026-12-14 13:48:36
+@@ -46,7 +46,7 @@
+             if not line:
+                 continue
+             # normalize just in case -- some corpora are messy
+-            line = unicodedata.normalize("NFC", line)
++            # A2-EXP-006 (F2): NFC normalization removed
+             lines.append(line)
+     return lines
+ 

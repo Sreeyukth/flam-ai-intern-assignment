@@ -1,0 +1,33 @@
+{
+  "exp_id": "A2-EXP-006c",
+  "note": "F2 (c) gpt2 original vs no-NFC on precomposed hin",
+  "command": "submission/.venv/bin/python submission/partA/scripts/compare_variants.py --original fertility.py --variant submission/partA/experiments/A2-EXP-006/fertility_f2.py --corpus eng=corpus_sample/eng_sample.txt --corpus hin=submission/partA/data/synthetic/hin_sample_precomposed.txt --tokenizer gpt2 --out /dev/null",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:19:07+00:00",
+  "duration_s": 0.031,
+  "returncode": 2,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "fertility.py": "93528e332d552adad2bda677e82b6615a0d024be3a529fd146c6b4756e81d9d4",
+    "submission/partA/experiments/A2-EXP-006/fertility_f2.py": "4ea3b2f59f2b3ae0ba3459acb4ecb3264d5640f7ede0aa50ef88043bafbd5ff1",
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed",
+    "submission/partA/data/synthetic/hin_sample_precomposed.txt": "13c3a7ef782032c00d46de24f382ee8853cdcdfaeccaf33c2313620be78c510f"
+  },
+  "hashed_dirs": {}
+}

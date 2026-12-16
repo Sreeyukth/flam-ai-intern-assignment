@@ -1,0 +1,2223 @@
+{
+ "bench_itl_ms_range": [
+  43.1,
+  101.79
+ ],
+ "decision_rules": {
+  "infeasible_rates_above_min": {
+   "full": [],
+   "no_adapter": [],
+   "one_language": [],
+   "one_language_single_screen": []
+  },
+  "min_rate_for_tier": {
+   "full": 53,
+   "no_adapter": 44,
+   "one_language": 26,
+   "one_language_single_screen": 22
+  },
+  "min_rate_spot_check_in_week1": 71,
+  "operating_characteristics": {
+   "adapter_meaning_kill": {
+    "0.02": 0.015483640641781093,
+    "0.05": 0.3840008720438616,
+    "0.1": 0.942423113512966
+   },
+   "adapter_noninferior_pass": {
+    "0.35": 0.024602560957063146,
+    "0.4": 0.17890163272310555,
+    "0.5": 0.8643734879630827,
+    "0.55": 0.9823593519054852
+   },
+   "adapter_superior_pass": {
+    "0.5": 0.02844396682049033,
+    "0.6": 0.5432944858820687,
+    "0.65": 0.8749772001289398
+   },
+   "final_meaning_pass": {
+    "0.01": 0.9981945459015759,
+    "0.02": 0.8812667549163561,
+    "0.03": 0.4920064321431284,
+    "0.05": 0.035725553804255336
+   },
+   "final_natural_pass": {
+    "0.5": 0.02583700783207654,
+    "0.55": 0.4430225477093128,
+    "0.6": 0.9538705561574874,
+    "0.65": 0.9998184346622617
+   },
+   "final_pass_p060": 0.8406144096351688,
+   "final_pass_target": 0.8811067474203622,
+   "full_metric_at_p060": {
+    "bound": 0.7984608088954913,
+    "flags_allowed": 9,
+    "n": 324,
+    "p_flags": 0.8812667549163561,
+    "p_repeat": 0.9648654875718966,
+    "p_script": 0.9984580102497512,
+    "p_wins": 0.9538705561574874,
+    "product": 0.8098291554246938,
+    "repeat_agreement_needed": 27,
+    "repeats": 36,
+    "script_errors_allowed": 20,
+    "wins_needed": 180
+   },
+   "full_metric_at_target": {
+    "bound": 0.8444086874002656,
+    "flags_allowed": 9,
+    "n": 324,
+    "p_flags": 0.8812667549163561,
+    "p_repeat": 0.9648654875718966,
+    "p_script": 0.9984580102497512,
+    "p_wins": 0.9998184346622617,
+    "product": 0.8488385696506365,
+    "repeat_agreement_needed": 27,
+    "repeats": 36,
+    "script_errors_allowed": 20,
+    "wins_needed": 180
+   },
+   "full_metric_by_n": {
+    "always_from": 311,
+    "first_n": 288,
+    "n_below_in_range": [
+     234,
+     235,
+     236,
+     237,
+     238,
+     239,
+     240,
+     241,
+     242,
+     243,
+     244,
+     245,
+     246,
+     247,
+     248,
+     249,
+     250,
+     251,
+     252,
+     253,
+     254,
+     255,
+     256,
+     257,
+     258,
+     259,
+     260,
+     261,
+     262,
+     263,
+     264,
+     265,
+     266,
+     267,
+     268,
+     269,
+     270,
+     271,
+     272,
+     273,
+     274,
+     275,
+     276,
+     277,
+     278,
+     279,
+     280,
+     281,
+     282,
+     283,
+     284,
+     285,
+     286,
+     287,
+     299,
+     300,
+     301,
+     302,
+     303,
+     304,
+     305,
+     306,
+     307,
+     308,
+     309,
+     310
+    ]
+   },
+   "full_metric_script_at_324_replies_s0995": 0.9188915184576448,
+   "full_metric_sensitivity": {
+    "a=0.75": {
+     "s=0.99": {
+      "bound": 0.028496994099108997,
+      "product": 0.2898179796925523
+     },
+     "s=0.995": {
+      "bound": 0.4678616723502128,
+      "product": 0.5175720524227763
+     },
+     "s=0.998": {
+      "bound": 0.4694036603059698,
+      "product": 0.5183713748408244
+     }
+    },
+    "a=0.8": {
+     "s=0.99": {
+      "bound": 0.2725987184128854,
+      "product": 0.4100675925881602
+     },
+     "s=0.995": {
+      "bound": 0.7119633966639892,
+      "product": 0.7323200781161715
+     },
+     "s=0.998": {
+      "bound": 0.7135053846197462,
+      "product": 0.7334510508046792
+     }
+    },
+    "a=0.85": {
+     "s=0.99": {
+      "bound": 0.40504400914916183,
+      "product": 0.47531291187320973
+     },
+     "s=0.995": {
+      "bound": 0.8444086874002656,
+      "product": 0.8488385696506365
+     },
+     "s=0.998": {
+      "bound": 0.8459506753560226,
+      "product": 0.8501494899270494
+     }
+    },
+    "a=0.9": {
+     "s=0.99": {
+      "bound": 0.43798011061106323,
+      "product": 0.4915379240570364
+     },
+     "s=0.995": {
+      "bound": 0.877344788862167,
+      "product": 0.8778140419987502
+     },
+     "s=0.998": {
+      "bound": 0.878886776817924,
+      "product": 0.879169711106776
+     }
+    }
+   },
+   "old_rules_final_pass_at_target": 0.4052213785512087,
+   "old_rules_supporting_table_216_at_target": 0.5626418667117472,
+   "pass_probability_by_n": {
+    "always_from": 286,
+    "first_n": 234,
+    "n_below_in_range": [
+     237,
+     238,
+     239,
+     240,
+     241,
+     242,
+     243,
+     244,
+     245,
+     246,
+     247,
+     248,
+     249,
+     250,
+     251,
+     252,
+     253,
+     254,
+     255,
+     256,
+     257,
+     258,
+     259,
+     280,
+     281,
+     282,
+     283,
+     284,
+     285
+    ],
+    "worst_n_in_range": 259,
+    "worst_value": 0.7354515761559102
+   },
+   "repeat_agreement_break_even_at_target_n": {
+    "bound": 0.8272539525065737,
+    "product": 0.8230231635507262
+   },
+   "repeat_agreement_needed_per_language": 27,
+   "repeat_agreement_pooled_two_languages": 54,
+   "screen_go": {
+    "0.5": 0.03891527867922536,
+    "0.55": 0.280142749484373,
+    "0.6": 0.7460316965225767,
+    "0.65": 0.9750233657644187,
+    "0.7": 0.9995454216086794
+   },
+   "screen_go_with_meaning_kill": {
+    "0.5": 0.03747637996874548,
+    "0.55": 0.268918775022833,
+    "0.6": 0.7182034963309389,
+    "0.65": 0.9456222816479369,
+    "0.7": 0.9747577980101574
+   },
+   "screen_meaning_kill_81": {
+    "0.02": 0.023445434106885044,
+    "0.05": 0.3811417854370286,
+    "0.1": 0.9172952640777519
+   },
+   "screen_stage2_needed": {
+    "0.5": 0.4775857388071007,
+    "0.6": 0.5438639389303204,
+    "0.65": 0.22719898165722177
+   },
+   "selected_language_screen_go_null": {
+    "single_language_wins_only": 0.03891527867922536,
+    "wins_only": 0.07329639432787001,
+    "with_meaning_kill": 0.07065354751913323
+   },
+   "spot_go": {
+    "0.5": 0.02594694796446073,
+    "0.65": 0.6616191358854229,
+    "0.7": 0.895896081173142
+   }
+  },
+  "schedule": {
+   "20": {
+    "feasible": false,
+    "rate": 20,
+    "tiers_rejected": [
+     {
+      "reason": "stage 1 does not fit week 1",
+      "tier": "full"
+     },
+     {
+      "reason": "stage 1 does not fit week 1",
+      "tier": "no_adapter"
+     },
+     {
+      "reason": "stage 1 does not fit week 1",
+      "tier": "one_language"
+     },
+     {
+      "reason": "final n 261: complete-metric bound 0.783 < 0.8 at every n <= 261",
+      "tier": "one_language_single_screen"
+     }
+    ]
+   },
+   "22": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (one language)",
+      "hours": 4.090909090909091,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 4.090909090909091,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 5.909090909090909,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 8.98989898989899,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 8,
+    "final_hours": 14.898989898989898,
+    "final_pass_probability": 0.8161484112648848,
+    "final_pass_product": 0.8223147311941367,
+    "final_pass_wins_and_flags": 0.859062241190677,
+    "final_repeat_agreement_needed": 24,
+    "final_repeats": 32,
+    "final_wins_needed": 165,
+    "hours_by_week": [
+     7.090909090909091,
+     10.0,
+     9.98989898989899
+    ],
+    "languages_after_day1": 1,
+    "languages_screened_day1": 1,
+    "n_affordable": 295,
+    "n_final_per_language": 295,
+    "rate": 22,
+    "stage2_day": 8,
+    "tier": "one_language_single_screen",
+    "tiers_rejected": [
+     {
+      "reason": "stage 1 does not fit week 1",
+      "tier": "full"
+     },
+     {
+      "reason": "stage 1 does not fit week 1",
+      "tier": "no_adapter"
+     },
+     {
+      "reason": "stage 1 does not fit week 1",
+      "tier": "one_language"
+     }
+    ],
+    "total_hours": 27.08080808080808
+   },
+   "26": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 6.923076923076923,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 3.4615384615384617,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 6.538461538461538,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 7.307692307692308,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 13.846153846153847,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     9.923076923076923,
+     10.0,
+     8.307692307692308
+    ],
+    "languages_after_day1": 1,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 26,
+    "stage2_day": 8,
+    "tier": "one_language",
+    "tiers_rejected": [
+     {
+      "reason": "spot-check does not fit week 2",
+      "tier": "full"
+     },
+     {
+      "reason": "final n 141: complete-metric bound 0.229 < 0.8 at every n <= 141",
+      "tier": "no_adapter"
+     }
+    ],
+    "total_hours": 28.230769230769234
+   },
+   "30": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 6.0,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 3.0,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 7.0,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 5.0,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 12.0,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     9.0,
+     10.0,
+     6.0
+    ],
+    "languages_after_day1": 1,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 30,
+    "stage2_day": 8,
+    "tier": "one_language",
+    "tiers_rejected": [
+     {
+      "reason": "spot-check does not fit week 2",
+      "tier": "full"
+     },
+     {
+      "reason": "final n 175: complete-metric bound 0.371 < 0.8 at every n <= 175",
+      "tier": "no_adapter"
+     }
+    ],
+    "total_hours": 25.0
+   },
+   "37": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 4.864864864864865,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 2.4324324324324325,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 7.5675675675675675,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 2.1621621621621623,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 9.72972972972973,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     7.864864864864865,
+     10.0,
+     3.1621621621621623
+    ],
+    "languages_after_day1": 1,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 37,
+    "stage2_day": 8,
+    "tier": "one_language",
+    "tiers_rejected": [
+     {
+      "reason": "adapter gate does not fit week 2",
+      "tier": "full"
+     },
+     {
+      "reason": "final n 235: complete-metric bound 0.718 < 0.8 at every n <= 235",
+      "tier": "no_adapter"
+     }
+    ],
+    "total_hours": 21.027027027027028
+   },
+   "40": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 4.5,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 2.25,
+      "week": 1
+     },
+     {
+      "block": "final evaluation",
+      "hours": 9.0,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 0.0,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 9.0,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     9.75,
+     9.0,
+     1.0
+    ],
+    "languages_after_day1": 1,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 40,
+    "stage2_day": 3,
+    "tier": "one_language",
+    "tiers_rejected": [
+     {
+      "reason": "adapter gate does not fit week 2",
+      "tier": "full"
+     },
+     {
+      "reason": "final n 261: complete-metric bound 0.783 < 0.8 at every n <= 261",
+      "tier": "no_adapter"
+     }
+    ],
+    "total_hours": 19.75
+   },
+   "44": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 4.090909090909091,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 4.090909090909091,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 5.909090909090909,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 8.98989898989899,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 8,
+    "final_hours": 14.898989898989898,
+    "final_pass_probability": 0.8161484112648848,
+    "final_pass_product": 0.8223147311941367,
+    "final_pass_wins_and_flags": 0.859062241190677,
+    "final_repeat_agreement_needed": 24,
+    "final_repeats": 32,
+    "final_wins_needed": 165,
+    "hours_by_week": [
+     7.090909090909091,
+     10.0,
+     9.98989898989899
+    ],
+    "languages_after_day1": 2,
+    "languages_screened_day1": 2,
+    "n_affordable": 295,
+    "n_final_per_language": 295,
+    "rate": 44,
+    "stage2_day": 8,
+    "tier": "no_adapter",
+    "tiers_rejected": [
+     {
+      "reason": "adapter gate does not fit week 2",
+      "tier": "full"
+     }
+    ],
+    "total_hours": 27.08080808080808
+   },
+   "45": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 4.0,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 4.0,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 6.0,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 8.716049382716049,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 8,
+    "final_hours": 14.716049382716049,
+    "final_pass_probability": 0.8020543807214239,
+    "final_pass_product": 0.8096675791973594,
+    "final_pass_wins_and_flags": 0.853130274100474,
+    "final_repeat_agreement_needed": 25,
+    "final_repeats": 33,
+    "final_wins_needed": 166,
+    "hours_by_week": [
+     7.0,
+     10.0,
+     9.716049382716049
+    ],
+    "languages_after_day1": 2,
+    "languages_screened_day1": 2,
+    "n_affordable": 303,
+    "n_final_per_language": 298,
+    "rate": 45,
+    "stage2_day": 8,
+    "tier": "no_adapter",
+    "tiers_rejected": [
+     {
+      "reason": "adapter gate does not fit week 2",
+      "tier": "full"
+     }
+    ],
+    "total_hours": 26.71604938271605
+   },
+   "52": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 3.4615384615384617,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 3.4615384615384617,
+      "week": 1
+     },
+     {
+      "block": "final evaluation",
+      "hours": 10,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 3.8461538461538467,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": false,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 13.846153846153847,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     9.923076923076923,
+     10,
+     4.846153846153847
+    ],
+    "languages_after_day1": 2,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 52,
+    "stage2_day": 3,
+    "tier": "no_adapter",
+    "tiers_rejected": [
+     {
+      "reason": "final n 284: complete-metric bound 0.704 < 0.8 at every n <= 284",
+      "tier": "full"
+     }
+    ],
+    "total_hours": 24.76923076923077
+   },
+   "53": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 3.3962264150943398,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 3.3962264150943398,
+      "week": 1
+     },
+     {
+      "block": "teacher spot-check (fallback)",
+      "hours": 2.515723270440252,
+      "week": 2
+     },
+     {
+      "block": "adapter gate",
+      "hours": 4.1928721174004195,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 3.2914046121593286,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 8.9937106918239,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": true,
+    "feasible": true,
+    "final_flags_allowed": 8,
+    "final_hours": 12.285115303983227,
+    "final_pass_probability": 0.8200713339352689,
+    "final_pass_product": 0.8260741273045238,
+    "final_pass_wins_and_flags": 0.8629896367797392,
+    "final_repeat_agreement_needed": 24,
+    "final_repeats": 32,
+    "final_wins_needed": 164,
+    "hours_by_week": [
+     9.79245283018868,
+     10.0,
+     9.9937106918239
+    ],
+    "languages_after_day1": 2,
+    "languages_screened_day1": 2,
+    "n_affordable": 293,
+    "n_final_per_language": 293,
+    "rate": 53,
+    "stage2_day": 3,
+    "tier": "full",
+    "tiers_rejected": [],
+    "total_hours": 29.78616352201258
+   },
+   "60": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 3.0,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 3.0,
+      "week": 1
+     },
+     {
+      "block": "teacher spot-check (fallback)",
+      "hours": 2.2222222222222223,
+      "week": 2
+     },
+     {
+      "block": "adapter gate",
+      "hours": 3.7037037037037037,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 4.074074074074074,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 7.925925925925926,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": true,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 12.0,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     9.0,
+     10.0,
+     8.925925925925926
+    ],
+    "languages_after_day1": 2,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 60,
+    "stage2_day": 3,
+    "tier": "full",
+    "tiers_rejected": [],
+    "total_hours": 27.925925925925924
+   },
+   "90": {
+    "blocks": [
+     {
+      "block": "calibration",
+      "hours": 3,
+      "week": 1
+     },
+     {
+      "block": "screen stage 1 (both languages)",
+      "hours": 2.0,
+      "week": 1
+     },
+     {
+      "block": "screen stage 2",
+      "hours": 2.0,
+      "week": 1
+     },
+     {
+      "block": "teacher spot-check (fallback)",
+      "hours": 1.4814814814814816,
+      "week": 2
+     },
+     {
+      "block": "adapter gate",
+      "hours": 2.4691358024691357,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 6.049382716049383,
+      "week": 2
+     },
+     {
+      "block": "final evaluation",
+      "hours": 1.950617283950617,
+      "week": 3
+     },
+     {
+      "block": "launch review (day 21)",
+      "hours": 1,
+      "week": 3
+     }
+    ],
+    "fallback_covered": true,
+    "feasible": true,
+    "final_flags_allowed": 9,
+    "final_hours": 8.0,
+    "final_pass_probability": 0.8444086874002656,
+    "final_pass_product": 0.8488385696506365,
+    "final_pass_wins_and_flags": 0.8811067474203622,
+    "final_repeat_agreement_needed": 27,
+    "final_repeats": 36,
+    "final_wins_needed": 180,
+    "hours_by_week": [
+     7.0,
+     10.0,
+     2.950617283950617
+    ],
+    "languages_after_day1": 2,
+    "languages_screened_day1": 2,
+    "n_affordable": 324,
+    "n_final_per_language": 324,
+    "rate": 90,
+    "stage2_day": 3,
+    "tier": "full",
+    "tiers_rejected": [],
+    "total_hours": 19.950617283950617
+   }
+  },
+  "test_cases": {
+   "1_no_improvement": {
+    "killed_by_day3_or_8": 0.9625236200312546,
+    "launch": 0.0008220605651574024,
+    "old_rule_day3_kill": {
+     "adapter_pass_vs_prompt": 0.02844396682049033,
+     "day3_kill_at_least_one_language": 0.24866842998521854,
+     "day3_kill_both": 0.017743879686101874,
+     "day3_kill_one_language": 0.13320615483566017,
+     "final_pass": 0.0012265581171183738,
+     "final_pass_supporting_table_216": 0.013645501898604437
+    },
+    "p": 0.5,
+    "q": 0.02,
+    "screen_go": 0.03747637996874548
+   },
+   "2_natural_but_meaning_damaging": {
+    "final_meaning_pass": 4.967758275698744e-07,
+    "launch": 3.793055431722191e-08,
+    "meaning_kill_stage1": 0.9172952640777519,
+    "p": 0.7,
+    "q": 0.1,
+    "screen_go": 0.07925600232719877
+   },
+   "3_adapter_equal_quality_lower_cost": {
+    "gate_pass": 0.8509898394951794,
+    "gate_pass_if_clearly_worse_0_35": 0.024221623744336465,
+    "gate_pass_if_meaning_damaging_q_0_10": 0.049767934198852025,
+    "gate_pass_without_cost_benefit": 0.02800355065981511,
+    "old_rule_pass": 0.02844396682049033,
+    "p_vs_prompt": 0.5,
+    "q": 0.02,
+    "then_final_pass_at_target": 0.8488385696506365
+   },
+   "4_better_but_too_expensive": {
+    "cost_budget_loss": 0.1,
+    "outcome": "asserted, not computed: the cost budget is defined with prefix caching on, and that loss is UNKNOWN until G1. If G1 measures >= 10%, the candidate fails the cost condition and the cost motive opens the adapter gate at the non-inferiority bar; if not, it launches on quality alone. The rewriter fails the no-streaming-loss condition by design",
+    "p": 0.7,
+    "prompt_concurrency_loss_no_cache": {
+     "high": 0.45238095238095233,
+     "low": 0.09523809523809523,
+     "medium": 0.3142857142857143
+    },
+    "q": 0.02,
+    "quality_screen_go": 0.9747577980101574,
+    "within_budget_without_cache": {
+     "high": false,
+     "low": true,
+     "medium": false
+    }
+   },
+   "5_good_hindi_poor_kannada": {
+    "hindi_screen_go": 0.9747577980101574,
+    "kannada_killed": 0.9625236200312546,
+    "launch_hindi_only": 0.8268819528471315,
+    "old_rule_kannada_killed_day3": 6.631321891437195e-08,
+    "p_hindi": 0.7,
+    "p_kannada": 0.5
+   }
+  },
+  "thresholds": {
+   "adapter_kill_flags": 6,
+   "adapter_noninferior_wins": 45,
+   "adapter_noninferiority_margin": 0.35,
+   "adapter_superior_wins": 60,
+   "calibration_hours": 3,
+   "capability_margin_points": 2,
+   "cost_budget_concurrency_loss": 0.1,
+   "duplicate_fraction": 0.1,
+   "final_flags_allowed": 9,
+   "final_repeats_per_language": 36,
+   "final_wins_needed": 180,
+   "language_script_min": 0.99,
+   "launch_review_hours": 1,
+   "meaning_cap": 0.05,
+   "meaning_cert_alpha": 0.05,
+   "meaning_screen_alpha": 0.05,
+   "n_adapter": 100,
+   "n_final_min": 234,
+   "n_final_target": 324,
+   "n_screen": 81,
+   "n_spot": 60,
+   "p_target": 0.65,
+   "power_target": 0.8,
+   "q_target": 0.02,
+   "repeat_agreement_min": 0.75,
+   "repeat_agreement_needed_per_language": 27,
+   "repeat_agreement_plan": 0.85,
+   "screen_go1": 50,
+   "screen_go_pooled": 94,
+   "screen_kill_flags1": 5,
+   "screen_kill_flags_pooled": 7,
+   "screen_stop_max_wins": 40,
+   "script_check_n": 2000,
+   "script_correct_plan": 0.995,
+   "script_errors_allowed": 20,
+   "spot_check_deadline_day": 10,
+   "spot_go": 38,
+   "weekly_cap": 10
+  }
+ },
+ "inputs_used": {
+  "capacity": {
+   "full_sequences": 25,
+   "kv_bytes_per_token": 114688,
+   "kv_pool_bytes": 12080000000.0,
+   "weight_bytes": 8400000000.0
+  },
+  "config": {
+   "_readme": "Every Part C input. status: GIVEN (assignment text or bench/model_spec.md), SOURCE-BACKED (primary source, see sources/S*.md), ASSUMED (our choice; sensitivity via low/medium/high), CALCULATED-INPUT (derived in prose from other inputs). Scenario keys: low = least demanding plausible value, high = most demanding. Verified results read from files, not this config: L4 KV pool and bytes/token (Part B E-046/E-047), language parity (Part A E-042).",
+   "inputs": {
+    "a100_bandwidth_gb_s": {
+     "source": "NVIDIA A100 datasheet (Jun21): 2,039 GB/s 80GB SXM; 1,935 GB/s 80GB PCIe. Form factor not given, so high uses PCIe",
+     "status": "SOURCE-BACKED (S1 \u00a71)",
+     "value": {
+      "high": 1935,
+      "low": 2039,
+      "medium": 2039
+     }
+    },
+    "a100_bf16_dense_tflops": {
+     "source": "NVIDIA A100 datasheet: BF16 Tensor Core 312 TFLOPS dense (624 only with sparsity)",
+     "status": "SOURCE-BACKED (S1 \u00a71)",
+     "value": 312
+    },
+    "a100_cuda_visible_bytes": {
+     "source": "deviceQuery output for 'NVIDIA A100-SXM4-80GB': 'Total amount of global memory: 81251 MBytes (85198045184 bytes)', https://gist.github.com/gengwg/3520df2ebf8872e5ee4818367e3a4122 (quoted in VER-011; not re-fetched by the lead)",
+     "status": "SECONDARY SOURCE (not NVIDIA)",
+     "value": 85198045184
+    },
+    "a100_days": {
+     "source": "assignment Part C: one A100-80GB for 2 weeks",
+     "status": "GIVEN",
+     "value": 14
+    },
+    "a100_memory_bytes": {
+     "source": "NVIDIA A100 datasheet: '80GB HBM2e'; read as 80e9 bytes, the same decimal-GB convention as every memory estimate here (VER-011 D10)",
+     "status": "SOURCE-BACKED (S1 \u00a71) / ASSUMED decimal unit",
+     "value": 80000000000.0
+    },
+    "a100_usable_fraction": {
+     "source": "share of wall-clock hours doing useful GPU work (setup, debugging, failed runs, idle nights excluded)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.5,
+      "low": 0.85,
+      "medium": 0.7
+     }
+    },
+    "adapter_noninferiority_margin": {
+     "source": "adapter passes the cost-motivated gate unless the reviewer clearly prefers the prompt: Wilson lower bound of adapter share > 0.35",
+     "status": "ASSUMED (policy)",
+     "value": 0.35
+    },
+    "base_weight_bytes_per_param": {
+     "source": "QLoRA: NF4 4 bits + double-quantized constants 0.127 bits = 4.127/8 B/param (low); bf16 2 B/param (medium, high)",
+     "status": "SOURCE-BACKED (S1 \u00a73)",
+     "value": {
+      "high": 2,
+      "low": 0.5159,
+      "medium": 2
+     }
+    },
+    "calibration_hours": {
+     "source": "rubric agreement with the reviewer before any scored judgment",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 2,
+      "medium": 3
+     }
+    },
+    "calibration_hours_schedule": {
+     "source": "calibration in the schedule sensitivity (held fixed while the rate varies)",
+     "status": "ASSUMED",
+     "value": 3
+    },
+    "capability_margin_points": {
+     "source": "largest acceptable drop on a held-out non-style task set",
+     "status": "ASSUMED (policy)",
+     "value": 2
+    },
+    "chunked_loss_bytes_per_elem": {
+     "source": "logits bytes per element when the loss is computed in chunks so only bf16 logits are held (the 'low' value of logits_bytes_per_elem); used for the chunked-loss alternatives in VER-011 D10/D11",
+     "status": "ASSUMED",
+     "value": 2
+    },
+    "cost_budget_concurrency_loss": {
+     "source": "largest acceptable loss of concurrent sequences at a typical request, measured with prefix caching on",
+     "status": "ASSUMED (product decision)",
+     "value": 0.1
+    },
+    "duplicate_fraction": {
+     "source": "share of items repeated blind to measure test-retest consistency",
+     "status": "ASSUMED",
+     "value": 0.1
+    },
+    "embedding_weight_bytes_per_param": {
+     "source": "embedding and output layer kept in bf16 even when the rest of the base is 4-bit (QLoRA practice; VER-010 E-066 item 2)",
+     "status": "ASSUMED",
+     "value": 2
+    },
+    "epochs": {
+     "source": "passes over the SFT set",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 2,
+      "medium": 3
+     }
+    },
+    "few_shot_k": {
+     "source": "in-language casual examples in the prompt",
+     "status": "ASSUMED",
+     "value": {
+      "high": 4,
+      "low": 0,
+      "medium": 2
+     }
+    },
+    "full_ft_8bit_adam_bytes_per_param": {
+     "source": "6 B weights + 2 B 8-bit Adam states + 4 B gradients: 'a quantized version of Adam from bitsandbytes to compress it to 2 bytes per parameter'",
+     "status": "SOURCE-BACKED (HF memory guide, quoted in VER-010)",
+     "value": 12
+    },
+    "full_ft_bytes_per_param": {
+     "source": "S1",
+     "status": "SOURCE-BACKED (S1 \u00a74, \u00a710): ZeRO 16 B/param (fp16 grads); HF memory guide 18 B/param (fp32 grads)",
+     "value": {
+      "high": 18,
+      "low": 16,
+      "medium": 16
+     }
+    },
+    "generation_batch": {
+     "source": "concurrent sequences during offline generation on the A100",
+     "status": "ASSUMED",
+     "value": {
+      "high": 16,
+      "low": 64,
+      "medium": 32
+     }
+    },
+    "generation_efficiency": {
+     "source": "achieved share of the bandwidth-bound decode ceiling",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.25,
+      "low": 0.6,
+      "medium": 0.4
+     }
+    },
+    "generation_oversample": {
+     "source": "casual candidates generated per kept pair (filtering discards the rest)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 5,
+      "low": 2,
+      "medium": 3
+     }
+    },
+    "instruction_tokens": {
+     "source": "English style instruction added to the system prompt",
+     "status": "ASSUMED",
+     "value": {
+      "high": 400,
+      "low": 100,
+      "medium": 200
+     }
+    },
+    "judgments_per_hour": {
+     "source": "blind pairwise judgment of two short replies plus a meaning-change flag",
+     "status": "ASSUMED; measured on day 1",
+     "value": {
+      "high": 30,
+      "low": 90,
+      "medium": 60
+     }
+    },
+    "l4_bandwidth_gb_s": {
+     "source": "bench/model_spec.md",
+     "status": "GIVEN (spec) / ASSUMED production GPU",
+     "value": 300
+    },
+    "l4_fp16_dense_tflops": {
+     "source": "bench/model_spec.md",
+     "status": "GIVEN (spec) / ASSUMED production GPU",
+     "value": 121
+    },
+    "language_script_min": {
+     "source": "share of candidate replies in the requested language and script (automatic check, all six languages); the threshold was quoted in the memo without a source until VER-011 D12; holds only if the product rules out English words and Roman script",
+     "status": "ASSUMED (policy)",
+     "value": 0.99
+    },
+    "launch_review_hours": {
+     "source": "reviewer time at the day-21 launch review",
+     "status": "ASSUMED (allocation)",
+     "value": 1
+    },
+    "live_layer_factor": {
+     "source": "Korthikanti et al. 2022 Eq. 1: s*b*h*(34 + 5as/h) bytes/layer, GPT-style layer; the 5as/h term dropped assuming FlashAttention (our inference, S1 \u00a710d). SwiGLU/GQA constants differ",
+     "status": "SOURCE-BACKED (S1 \u00a710c) with caveat",
+     "value": 34
+    },
+    "logits_bytes_per_elem": {
+     "source": "low: fused/chunked cross-entropy keeps only bf16 logits; medium/high: Hugging Face-style loss keeps bf16 logits, an fp32 upcast and an fp32 gradient, 10-14 B/element (VER-010, E-066 item 1). Was 2/4/4",
+     "status": "ASSUMED",
+     "value": {
+      "high": 14,
+      "low": 2,
+      "medium": 10
+     }
+    },
+    "lora_flops_per_param_token": {
+     "source": "4N (forward 2N + activation-gradient backward 2N; PaLM App. B split, S1 \u00a77) plus 2N for the forward recompute that the checkpointed-memory estimate assumes (Korthikanti: 30-40% time overhead with full recomputation, VER-010 E-066 item 3); high keeps 6N + 2N. Was 4/4/6",
+     "status": "ASSUMED (derived)",
+     "value": {
+      "high": 8,
+      "low": 6,
+      "medium": 6
+     }
+    },
+    "lora_mlp": {
+     "source": "adapters on MLP matrices too",
+     "status": "ASSUMED",
+     "value": {
+      "high": 1,
+      "low": 0,
+      "medium": 1
+     }
+    },
+    "lora_rank": {
+     "source": "S1 (LoRA paper ranks)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 64,
+      "low": 8,
+      "medium": 16
+     }
+    },
+    "main_params": {
+     "source": "bench/model_spec.md",
+     "status": "GIVEN (spec) / ASSUMED applicable",
+     "value": 4200000000.0
+    },
+    "meaning_cap": {
+     "source": "launched candidate must show a meaning-change rate below 5% (one-sided bound)",
+     "status": "ASSUMED (policy)",
+     "value": 0.05
+    },
+    "meaning_cert_alpha": {
+     "source": "one-sided exact (Clopper-Pearson) level for the final meaning bound; was a two-sided 95% Wilson interval",
+     "status": "ASSUMED (policy)",
+     "value": 0.05
+    },
+    "meaning_change_assumed": {
+     "source": "share of candidate replies flagged as differing in a fact, number, name, instruction or intent. Renamed from meaning_change_observed per VER-010 / QR-02: nothing was observed",
+     "status": "ASSUMED (not observed; measured from day 1)",
+     "value": {
+      "high": 0.03,
+      "low": 0.01,
+      "medium": 0.02
+     }
+    },
+    "meaning_change_cap": {
+     "source": "maximum tolerated meaning-change rate, upper 95% bound",
+     "status": "ASSUMED (policy)",
+     "value": 0.05
+    },
+    "meaning_screen_alpha": {
+     "source": "screens kill when the flag count rejects the assumed 2% rate at one-sided alpha 0.05",
+     "status": "ASSUMED (policy)",
+     "value": 0.05
+    },
+    "memory_planning_margin_fraction": {
+     "source": "an estimate 'fits' only if it leaves >= 10% of 80e9 B (8 GB): the estimates exclude CUDA context, cuBLAS workspace, allocator fragmentation and loss/optimizer temporaries, and use GPT-style activation constants (VER-011 D10)",
+     "status": "ASSUMED (policy)",
+     "value": 0.1
+    },
+    "n_adapter": {
+     "source": "adapter vs best prompt, items per language",
+     "status": "ASSUMED (allocation)",
+     "value": 100
+    },
+    "n_final_target": {
+     "source": "final evaluation items per language; 12 h for two languages at 60/h",
+     "status": "ASSUMED (allocation)",
+     "value": 324
+    },
+    "n_screen": {
+     "source": "items per language per screen stage: 81 unique prompts + 9 blind repeats = 90 judgments per language (VER-012 V12-23)",
+     "status": "ASSUMED (allocation)",
+     "value": 81
+    },
+    "n_spot": {
+     "source": "fallback teacher spot-check, items per language",
+     "status": "ASSUMED (allocation)",
+     "value": 60
+    },
+    "p_target": {
+     "source": "naturalness win rate a useful candidate is assumed to reach",
+     "status": "ASSUMED effect size",
+     "value": 0.65
+    },
+    "power_target": {
+     "source": "minimum planned probability that a candidate at the planning values passes the COMPLETE success metric (wins, meaning flags, repeat agreement, language/script) at the final n; planning uses the Bonferroni lower bound 1 - sum of the gates' failure probabilities, which needs no independence assumption (VER-012 V12-04). Revisions 2-3 applied it to the wins and meaning tests only. Tested per n, because whole-count thresholds make it saw-toothed (VER-011 D2)",
+     "status": "ASSUMED (policy)",
+     "value": 0.8
+    },
+    "prefill_mfu": {
+     "source": "achieved share of L4 peak during rewriter prefill",
+     "status": "ASSUMED",
+     "value": {
+      "high": 0.3,
+      "low": 0.5,
+      "medium": 0.4
+     }
+    },
+    "prompt_tokens_per_example": {
+     "source": "user turn and template per training example",
+     "status": "ASSUMED",
+     "value": {
+      "high": 250,
+      "low": 100,
+      "medium": 150
+     }
+    },
+    "q_target": {
+     "source": "meaning-change rate a useful candidate is assumed to have",
+     "status": "ASSUMED",
+     "value": 0.02
+    },
+    "repeat_agreement_min": {
+     "source": "test-retest agreement on repeated items; below it the reviewer's judgments are not trusted and launch is deferred",
+     "status": "ASSUMED (policy)",
+     "value": 0.75
+    },
+    "repeat_agreement_plan": {
+     "source": "the reviewer's true test-retest agreement on blind repeats after calibration, used only to plan the evaluation; no source. Break-even for the 0.8 planning bound at 324 items is about 0.83 (C-CALC-007); day 1 gives a first estimate from 18 repeats",
+     "status": "ASSUMED (planning value)",
+     "value": 0.85
+    },
+    "reply_english_tokens": {
+     "source": "length of one assistant reply if it were English; scaled per language by parity",
+     "status": "ASSUMED",
+     "value": {
+      "high": 350,
+      "low": 120,
+      "medium": 200
+     }
+    },
+    "reviewer_hours_per_week": {
+     "source": "assignment Part C",
+     "status": "GIVEN",
+     "value": 10
+    },
+    "reviewer_weeks_before_review": {
+     "source": "assignment: launch review in three weeks at 10 h/week = 30 h. Revised 2026-12-14 (C-FIX-001): was ASSUMED 3/2.5/2; the launch-review hour is now an explicit block in the schedule instead of a shortened third week",
+     "status": "GIVEN",
+     "value": 3
+    },
+    "rewrite_instruction_tokens": {
+     "source": "rewriter instruction per call",
+     "status": "ASSUMED",
+     "value": 100
+    },
+    "rewriter_concurrent_rewrites": {
+     "source": "rewrites in flight at once; 25 = one per full main-model sequence (E-047)",
+     "status": "ASSUMED",
+     "value": {
+      "high": 25,
+      "low": 8,
+      "medium": 16
+     }
+    },
+    "rewriter_kv_bytes_per_token": {
+     "source": "2 x layers x kv_heads x head_dim x 2 B; Gemma value is an upper bound (sliding-window layers)",
+     "status": "CALCULATED from configs (S2 \u00a72)",
+     "value": {
+      "high": 114688,
+      "low": 12288,
+      "medium": 26624
+     }
+    },
+    "rewriter_params": {
+     "source": "S2 \u00a72: low Qwen2.5-0.5B-Instruct; medium gemma-3-1b-it; high Qwen3-0.6B as stored (output layer stored separately)",
+     "status": "SOURCE-BACKED (S2: Hub metadata + config recount)",
+     "value": {
+      "high": 751632384.0,
+      "low": 494032768.0,
+      "medium": 999885952.0
+     }
+    },
+    "rewriter_parity_same_as_main": {
+     "source": "rewriter tokenizer parity taken equal to the main-model proxy parity (S2: not measured for the candidates)",
+     "status": "ASSUMED",
+     "value": 1
+    },
+    "screen_stop_max_wins": {
+     "source": "stage-1 futility stop: 40 or fewer of 81 wins means the point estimate is at or below parity",
+     "status": "ASSUMED (policy)",
+     "value": 40
+    },
+    "script_check_n": {
+     "source": "replies per certified language checked automatically for language and script on day 19 (no reviewer hours; about 0.7M generated tokens at medium). Added in C-FIX-003: at 324 replies the 99% gate passed a 99.5%-correct candidate only 0.919 of the time (VER-012 V12-04)",
+     "status": "ASSUMED (allocation)",
+     "value": 2000
+    },
+    "script_correct_plan": {
+     "source": "true share of candidate replies in the requested language and script, used only to plan; no source; depends on the open code-mixing decision",
+     "status": "ASSUMED (planning value)",
+     "value": 0.995
+    },
+    "sft_pairs": {
+     "source": "low: LIMA 1,000 (65B, English); medium: LIMA footnote 5, >=2,000 for stability at 7B; high: ~9.2k (QLoRA OASST1 9,209; AlpaGasus 9,229 kept). None measured register, a 4B model or Indic languages",
+     "status": "ASSUMED, anchored on sources (S3 \u00a71, S1 \u00a73)",
+     "value": {
+      "high": 9200,
+      "low": 1000,
+      "medium": 2000
+     }
+    },
+    "shot_english_tokens": {
+     "source": "one example exchange, English-equivalent length",
+     "status": "ASSUMED",
+     "value": {
+      "high": 200,
+      "low": 80,
+      "medium": 120
+     }
+    },
+    "spot_check_deadline_day": {
+     "source": "fallback teacher spot-check runs in week 2, before the day-10 adapter gate; 'by day 5' broke the 10 h weekly cap at 60/h (week 1 would hold 11.2 h) and fits only at >= 71/h (VER-011 D3)",
+     "status": "ASSUMED (policy)",
+     "value": 10
+    },
+    "target_win_rate": {
+     "source": "share of blind pairwise judgments preferring the candidate as more conversational",
+     "status": "ASSUMED effect size",
+     "value": {
+      "high": 0.6,
+      "low": 0.7,
+      "medium": 0.65
+     }
+    },
+    "tied_embeddings": {
+     "source": "spec does not say; only changes the inferred MLP width",
+     "status": "UNKNOWN -> ASSUMED",
+     "value": {
+      "high": 1,
+      "low": 0,
+      "medium": 0
+     }
+    },
+    "train_micro_batch": {
+     "source": "sequences per micro-batch",
+     "status": "ASSUMED",
+     "value": {
+      "high": 16,
+      "low": 4,
+      "medium": 8
+     }
+    },
+    "train_seq_len": {
+     "source": "padded/packed training sequence length",
+     "status": "ASSUMED",
+     "value": {
+      "high": 2048,
+      "low": 1024,
+      "medium": 1024
+     }
+    },
+    "training_mfu": {
+     "source": "S1 \u00a78",
+     "status": "ASSUMED (S1 \u00a78: reported MFU at scale 21.3-46.2%, MT-NLG on A100 30.2%; no source for a single-GPU LoRA run)",
+     "value": {
+      "high": 0.15,
+      "low": 0.45,
+      "medium": 0.3
+     }
+    },
+    "typical_request_tokens": {
+     "source": "prompt + history + reply of a typical chat request",
+     "status": "ASSUMED",
+     "value": {
+      "high": 2500,
+      "low": 1000,
+      "medium": 1500
+     }
+    }
+   },
+   "main_arch": {
+    "_status": "ASSUMED applicable: bench/model_spec.md describes the serving stack of 'our' benchmark; Part C names no model",
+    "_vocab_note": "spec says '128k'; 128000 vs 131072 changes the inferred MLP width by under 1%",
+    "d_model": 3072,
+    "head_dim": 128,
+    "kv_heads": 8,
+    "layers": 28,
+    "q_heads": 24,
+    "vocab": 128000
+   }
+  },
+  "parity": {
+   "low": {
+    "ben_Beng": 1.361305893480317,
+    "hin_Deva": 1.2465673004794364,
+    "kan_Knda": 1.3521737712403379,
+    "mar_Deva": 1.209125599295522,
+    "tam_Taml": 1.3401715534392225,
+    "tel_Telu": 1.3027950816998792
+   },
+   "medium": {
+    "ben_Beng": 1.7077363896848137,
+    "hin_Deva": 1.5720983887173,
+    "kan_Knda": 1.967997618427418,
+    "mar_Deva": 1.8125627953708183,
+    "tam_Taml": 1.9767796673240798,
+    "tel_Telu": 1.9260224016671008
+   }
+  }
+ },
+ "rewriter_equal_settings": {
+  "Qwen2.5-0.5B-Instruct": 23,
+  "Qwen3-0.6B": 19,
+  "gemma-3-1b-it": 20
+ },
+ "scenarios": {
+  "high": {
+   "a100_usable_hours": 168.0,
+   "a100_wall_hours": 336,
+   "deployment": {
+    "adapter_mb_bf16": 235.68633600000004,
+    "adapter_mb_by_mlp_shape": {
+     "tied=0,mlp_matrices=2": 208.292288,
+     "tied=0,mlp_matrices=3": 219.302336,
+     "tied=1,mlp_matrices=2": 224.676288,
+     "tied=1,mlp_matrices=3": 235.68633600000004
+    },
+    "full_seqs_with_second_full_model": 7,
+    "full_seqs_with_unmerged_adapter": 25,
+    "slack_mb_before_losing_a_full_sequence": 335.9488
+   },
+   "memory_gb": {
+    "activations_checkpointed": 9.05969664,
+    "activations_checkpointed_incl_logits": 67.77995264,
+    "fit": {
+     "full_ft_total_8bit_adam": {
+      "fits_with_margin": false,
+      "gb": 118.17995264000001,
+      "headroom_gb_vs_80e9": -38.17995264000001,
+      "headroom_gb_vs_cuda_visible": -32.981907456000016
+     },
+     "full_ft_total_8bit_adam_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 67.84830464000001,
+      "headroom_gb_vs_80e9": 12.15169535999999,
+      "headroom_gb_vs_cuda_visible": 17.349740543999985
+     },
+     "full_ft_total_lower_bound": {
+      "fits_with_margin": false,
+      "gb": 143.37995264,
+      "headroom_gb_vs_80e9": -63.37995264,
+      "headroom_gb_vs_cuda_visible": -58.181907456000005
+     },
+     "full_ft_total_lower_bound_chunked_loss": {
+      "fits_with_margin": false,
+      "gb": 93.04830464,
+      "headroom_gb_vs_80e9": -13.048304639999998,
+      "headroom_gb_vs_cuda_visible": -7.850259456000003
+     },
+     "lora_total": {
+      "fits_with_margin": false,
+      "gb": 78.301129664,
+      "headroom_gb_vs_80e9": 1.6988703359999988,
+      "headroom_gb_vs_cuda_visible": 6.896915519999993
+     },
+     "lora_total_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 27.969481664,
+      "headroom_gb_vs_80e9": 52.030518336,
+      "headroom_gb_vs_cuda_visible": 57.228563519999994
+     }
+    },
+    "full_ft_states": 75.6,
+    "full_ft_states_8bit_adam": 50.4,
+    "full_ft_total_8bit_adam": 118.17995264000001,
+    "full_ft_total_8bit_adam_chunked_loss": 67.84830464000001,
+    "full_ft_total_lower_bound": 143.37995264,
+    "full_ft_total_lower_bound_chunked_loss": 93.04830464,
+    "inferred_d_ff": 12021.565476190477,
+    "logits": 58.720256,
+    "logits_chunked_loss": 8.388608,
+    "lora_adapter_states": 2.121177024,
+    "lora_base_weights": 8.4,
+    "lora_total": 78.301129664,
+    "lora_total_chunked_loss": 27.969481664,
+    "lora_trainable_params": 117843168.00000001
+   },
+   "n_meaning_fractional_C_CALC_001": 457,
+   "n_meaning_whole_counts": 539,
+   "n_meaning_whole_counts_exact": 410,
+   "n_needed_lower_above_half_at_target": 97,
+   "prompting": {
+    "ben_Beng": {
+     "concurrency_loss": 0.4285714285714286,
+     "kv_mb_per_request": 202.56069684813752,
+     "overhead_tokens": 1766.189111747851,
+     "overhead_tokens_xlmr": 1489.0447147842538,
+     "parity_used": 1.7077363896848137,
+     "seqs_at_typical_after": 24,
+     "seqs_at_typical_after_xlmr": 26,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.4311985136103152
+    },
+    "hin_Deva": {
+     "concurrency_loss": 0.40476190476190477,
+     "kv_mb_per_request": 190.11585600416777,
+     "overhead_tokens": 1657.67871097384,
+     "overhead_tokens_xlmr": 1397.2538403835492,
+     "parity_used": 1.5720983887173,
+     "seqs_at_typical_after": 25,
+     "seqs_at_typical_after_xlmr": 27,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.40470671654634766
+    },
+    "kan_Knda": {
+     "concurrency_loss": 0.45238095238095233,
+     "kv_mb_per_request": 226.43976868976296,
+     "overhead_tokens": 1974.3980947419343,
+     "overhead_tokens_xlmr": 1481.7390169922703,
+     "parity_used": 1.967997618427418,
+     "seqs_at_typical_after": 23,
+     "seqs_at_typical_after_xlmr": 26,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.48203078484910505
+    },
+    "mar_Deva": {
+     "concurrency_loss": 0.4285714285714286,
+     "kv_mb_per_request": 212.17856150039074,
+     "overhead_tokens": 1850.0502362966547,
+     "overhead_tokens_xlmr": 1367.3004794364178,
+     "parity_used": 1.8125627953708183,
+     "seqs_at_typical_after": 24,
+     "seqs_at_typical_after_xlmr": 27,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.45167242097086296
+    },
+    "tam_Taml": {
+     "concurrency_loss": 0.45238095238095233,
+     "kv_mb_per_request": 227.24552518885125,
+     "overhead_tokens": 1981.4237338592638,
+     "overhead_tokens_xlmr": 1472.137242751378,
+     "parity_used": 1.9767796673240798,
+     "seqs_at_typical_after": 23,
+     "seqs_at_typical_after_xlmr": 26,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.48374602877423434
+    },
+    "tel_Telu": {
+     "concurrency_loss": 0.45238095238095233,
+     "kv_mb_per_request": 222.58852576191717,
+     "overhead_tokens": 1940.8179213336807,
+     "overhead_tokens_xlmr": 1442.2360653599035,
+     "parity_used": 1.9260224016671008,
+     "seqs_at_typical_after": 23,
+     "seqs_at_typical_after_xlmr": 26,
+     "seqs_at_typical_before": 42,
+     "share_of_4096": 0.47383250032560564
+    }
+   },
+   "reviewer": {
+    "repeats": 78.0,
+    "total": 780,
+    "unique": 702.0,
+    "work_hours": 26
+   },
+   "reviewer_hours": 30,
+   "rewriter": {
+    "extra_weight_read_fraction": 0.17896009142857142,
+    "first_visible_at_bench_itl_s": [
+     27.56330511417904,
+     65.09672453764001
+    ],
+    "kv_reserve_gb": 3.9539825718503083,
+    "latency_floor": {
+     "first_visible_s": 17.933039483755095,
+     "main_s": 17.906555526612834,
+     "rewriter_s": 3.2310427713556833,
+     "total_s": 21.137598297968516
+    },
+    "main_full_seqs_after": 14,
+    "main_full_seqs_before": 25,
+    "main_pool_gb_after": 6.6227526601496916,
+    "main_pool_gb_before": 12.08,
+    "reply_tokens": 639.5198402361726,
+    "tokens_per_rewrite": 1379.0396804723453,
+    "weight_gb": 1.503264768
+   },
+   "sft": {
+    "full_train_gpu_hours": 11.221670133609006,
+    "generated_tokens": 29417912.65086394,
+    "generation_gpu_hours": 8.868449119554159,
+    "generation_tok_s": 921.4285714285716,
+    "lora_train_flops": 1.8906269841104456e+18,
+    "lora_train_gpu_hours": 11.221670133609006,
+    "pairs": 9200,
+    "tokens_per_example": 1529.0396804723453,
+    "train_tokens": 56268660.24138231
+   }
+  },
+  "low": {
+   "a100_usable_hours": 285.59999999999997,
+   "a100_wall_hours": 336,
+   "deployment": {
+    "adapter_mb_bf16": 9.17504,
+    "adapter_mb_by_mlp_shape": {
+     "tied=0,mlp_matrices=2": 9.17504,
+     "tied=0,mlp_matrices=3": 9.17504,
+     "tied=1,mlp_matrices=2": 9.17504,
+     "tied=1,mlp_matrices=3": 9.17504
+    },
+    "full_seqs_with_second_full_model": 7,
+    "full_seqs_with_unmerged_adapter": 25,
+    "slack_mb_before_losing_a_full_sequence": 335.9488
+   },
+   "memory_gb": {
+    "activations_checkpointed": 1.13246208,
+    "activations_checkpointed_incl_logits": 2.18103808,
+    "fit": {
+     "full_ft_total_8bit_adam": {
+      "fits_with_margin": true,
+      "gb": 52.58103808,
+      "headroom_gb_vs_80e9": 27.41896192,
+      "headroom_gb_vs_cuda_visible": 32.617007103999995
+     },
+     "full_ft_total_8bit_adam_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 52.58103808,
+      "headroom_gb_vs_80e9": 27.41896192,
+      "headroom_gb_vs_cuda_visible": 32.617007103999995
+     },
+     "full_ft_total_lower_bound": {
+      "fits_with_margin": true,
+      "gb": 69.38103808,
+      "headroom_gb_vs_80e9": 10.618961920000004,
+      "headroom_gb_vs_cuda_visible": 15.817007103999998
+     },
+     "full_ft_total_lower_bound_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 69.38103808,
+      "headroom_gb_vs_80e9": 10.618961920000004,
+      "headroom_gb_vs_cuda_visible": 15.817007103999998
+     },
+     "lora_total": {
+      "fits_with_margin": true,
+      "gb": 5.5883621312,
+      "headroom_gb_vs_80e9": 74.4116378688,
+      "headroom_gb_vs_cuda_visible": 79.6096830528
+     },
+     "lora_total_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 5.5883621312,
+      "headroom_gb_vs_80e9": 74.4116378688,
+      "headroom_gb_vs_cuda_visible": 79.6096830528
+     }
+    },
+    "full_ft_states": 67.2,
+    "full_ft_states_8bit_adam": 50.4,
+    "full_ft_total_8bit_adam": 52.58103808,
+    "full_ft_total_8bit_adam_chunked_loss": 52.58103808,
+    "full_ft_total_lower_bound": 69.38103808,
+    "full_ft_total_lower_bound_chunked_loss": 69.38103808,
+    "inferred_d_ff": 10497.755952380952,
+    "logits": 1.048576,
+    "logits_chunked_loss": 1.048576,
+    "lora_adapter_states": 0.07340032,
+    "lora_base_weights": 3.3339237311999996,
+    "lora_total": 5.5883621312,
+    "lora_total_chunked_loss": 5.5883621312,
+    "lora_trainable_params": 4587520
+   },
+   "n_meaning_fractional_C_CALC_001": 115,
+   "n_meaning_whole_counts": 142,
+   "n_meaning_whole_counts_exact": 124,
+   "n_needed_lower_above_half_at_target": 25,
+   "prompting": {
+    "ben_Beng": {
+     "concurrency_loss": 0.09523809523809523,
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "overhead_tokens_xlmr": 100.0,
+     "parity_used": 1.361305893480317,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_after_xlmr": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "hin_Deva": {
+     "concurrency_loss": 0.09523809523809523,
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "overhead_tokens_xlmr": 100.0,
+     "parity_used": 1.2465673004794364,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_after_xlmr": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "kan_Knda": {
+     "concurrency_loss": 0.09523809523809523,
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "overhead_tokens_xlmr": 100.0,
+     "parity_used": 1.3521737712403379,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_after_xlmr": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "mar_Deva": {
+     "concurrency_loss": 0.09523809523809523,
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "overhead_tokens_xlmr": 100.0,
+     "parity_used": 1.209125599295522,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_after_xlmr": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "tam_Taml": {
+     "concurrency_loss": 0.09523809523809523,
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "overhead_tokens_xlmr": 100.0,
+     "parity_used": 1.3401715534392225,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_after_xlmr": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    },
+    "tel_Telu": {
+     "concurrency_loss": 0.09523809523809523,
+     "kv_mb_per_request": 11.4688,
+     "overhead_tokens": 100.0,
+     "overhead_tokens_xlmr": 100.0,
+     "parity_used": 1.3027950816998792,
+     "seqs_at_typical_after": 95,
+     "seqs_at_typical_after_xlmr": 95,
+     "seqs_at_typical_before": 105,
+     "share_of_4096": 0.0244140625
+    }
+   },
+   "reviewer": {
+    "repeats": 252.0,
+    "total": 2520,
+    "unique": 2268.0,
+    "work_hours": 28
+   },
+   "reviewer_hours": 30,
+   "rewriter": {
+    "extra_weight_read_fraction": 0.11762684952380953,
+    "first_visible_at_bench_itl_s": [
+     9.4502760391471,
+     22.318876984333716
+    ],
+    "kv_reserve_gb": 0.052939445742566885,
+    "latency_floor": {
+     "first_visible_s": 6.142971410855076,
+     "main_s": 6.139390466267257,
+     "rewriter_s": 0.7257381031313486,
+     "total_s": 6.865128569398606
+    },
+    "main_full_seqs_after": 23,
+    "main_full_seqs_before": 25,
+    "main_pool_gb_after": 11.038995018257433,
+    "main_pool_gb_before": 12.08,
+    "reply_tokens": 219.2639452238306,
+    "tokens_per_rewrite": 538.5278904476612,
+    "weight_gb": 0.988065536
+   },
+   "sft": {
+    "full_train_gpu_hours": 0.07159914972713444,
+    "generated_tokens": 438527.8904476612,
+    "generation_gpu_hours": 0.013068494364806536,
+    "generation_tok_s": 9321.142857142857,
+    "lora_train_flops": 2.7141805678562124e+16,
+    "lora_train_gpu_hours": 0.05369936229535083,
+    "pairs": 1000,
+    "tokens_per_example": 538.5278904476612,
+    "train_tokens": 1077055.7808953223
+   }
+  },
+  "medium": {
+   "a100_usable_hours": 235.2,
+   "a100_wall_hours": 336,
+   "deployment": {
+    "adapter_mb_bf16": 54.825584,
+    "adapter_mb_by_mlp_shape": {
+     "tied=0,mlp_matrices=2": 52.073072,
+     "tied=0,mlp_matrices=3": 54.825584,
+     "tied=1,mlp_matrices=2": 56.169072,
+     "tied=1,mlp_matrices=3": 58.92158400000001
+    },
+    "full_seqs_with_second_full_model": 7,
+    "full_seqs_with_unmerged_adapter": 25,
+    "slack_mb_before_losing_a_full_sequence": 335.9488
+   },
+   "memory_gb": {
+    "activations_checkpointed": 2.26492416,
+    "activations_checkpointed_incl_logits": 12.75068416,
+    "fit": {
+     "full_ft_total_8bit_adam": {
+      "fits_with_margin": true,
+      "gb": 63.15068416,
+      "headroom_gb_vs_80e9": 16.849315840000003,
+      "headroom_gb_vs_cuda_visible": 22.047361023999997
+     },
+     "full_ft_total_8bit_adam_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 54.76207616,
+      "headroom_gb_vs_80e9": 25.23792384,
+      "headroom_gb_vs_cuda_visible": 30.435969023999995
+     },
+     "full_ft_total_lower_bound": {
+      "fits_with_margin": false,
+      "gb": 79.95068416000001,
+      "headroom_gb_vs_80e9": 0.04931583999999134,
+      "headroom_gb_vs_cuda_visible": 5.247361023999986
+     },
+     "full_ft_total_lower_bound_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 71.56207616,
+      "headroom_gb_vs_80e9": 8.437923839999996,
+      "headroom_gb_vs_cuda_visible": 13.63596902399999
+     },
+     "lora_total": {
+      "fits_with_margin": true,
+      "gb": 21.589288832,
+      "headroom_gb_vs_80e9": 58.410711168,
+      "headroom_gb_vs_cuda_visible": 63.60875635199999
+     },
+     "lora_total_chunked_loss": {
+      "fits_with_margin": true,
+      "gb": 13.200680832,
+      "headroom_gb_vs_80e9": 66.799319168,
+      "headroom_gb_vs_cuda_visible": 71.99736435199999
+     }
+    },
+    "full_ft_states": 67.2,
+    "full_ft_states_8bit_adam": 50.4,
+    "full_ft_total_8bit_adam": 63.15068416,
+    "full_ft_total_8bit_adam_chunked_loss": 54.76207616,
+    "full_ft_total_lower_bound": 79.95068416000001,
+    "full_ft_total_lower_bound_chunked_loss": 71.56207616,
+    "inferred_d_ff": 10497.755952380952,
+    "logits": 10.48576,
+    "logits_chunked_loss": 2.097152,
+    "lora_adapter_states": 0.438604672,
+    "lora_base_weights": 8.4,
+    "lora_total": 21.589288832,
+    "lora_total_chunked_loss": 13.200680832,
+    "lora_trainable_params": 27412792.0
+   },
+   "n_meaning_fractional_C_CALC_001": 203,
+   "n_meaning_whole_counts": 257,
+   "n_meaning_whole_counts_exact": 208,
+   "n_needed_lower_above_half_at_target": 43,
+   "prompting": {
+    "ben_Beng": {
+     "concurrency_loss": 0.30000000000000004,
+     "kv_mb_per_request": 69.94324905444125,
+     "overhead_tokens": 609.8567335243553,
+     "overhead_tokens_xlmr": 526.713414435276,
+     "parity_used": 1.7077363896848137,
+     "seqs_at_typical_after": 49,
+     "seqs_at_typical_after_xlmr": 51,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.14889080408309455
+    },
+    "hin_Deva": {
+     "concurrency_loss": 0.2857142857142857,
+     "kv_mb_per_request": 66.20979680125033,
+     "overhead_tokens": 577.303613292152,
+     "overhead_tokens_xlmr": 499.1761521150647,
+     "parity_used": 1.5720983887173,
+     "seqs_at_typical_after": 50,
+     "seqs_at_typical_after_xlmr": 52,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1409432649639043
+    },
+    "kan_Knda": {
+     "concurrency_loss": 0.3142857142857143,
+     "kv_mb_per_request": 77.1069706069289,
+     "overhead_tokens": 672.3194284225804,
+     "overhead_tokens_xlmr": 524.5217050976811,
+     "parity_used": 1.967997618427418,
+     "seqs_at_typical_after": 48,
+     "seqs_at_typical_after_xlmr": 52,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.16414048545473153
+    },
+    "mar_Deva": {
+     "concurrency_loss": 0.30000000000000004,
+     "kv_mb_per_request": 72.82860845011723,
+     "overhead_tokens": 635.0150708889964,
+     "overhead_tokens_xlmr": 490.1901438309253,
+     "parity_used": 1.8125627953708183,
+     "seqs_at_typical_after": 49,
+     "seqs_at_typical_after_xlmr": 52,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1550329762912589
+    },
+    "tam_Taml": {
+     "concurrency_loss": 0.3142857142857143,
+     "kv_mb_per_request": 77.34869755665538,
+     "overhead_tokens": 674.4271201577792,
+     "overhead_tokens_xlmr": 521.6411728254134,
+     "parity_used": 1.9767796673240798,
+     "seqs_at_typical_after": 48,
+     "seqs_at_typical_after_xlmr": 52,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1646550586322703
+    },
+    "tel_Telu": {
+     "concurrency_loss": 0.3142857142857143,
+     "kv_mb_per_request": 75.95159772857515,
+     "overhead_tokens": 662.2453764001042,
+     "overhead_tokens_xlmr": 512.670819607971,
+     "parity_used": 1.9260224016671008,
+     "seqs_at_typical_after": 48,
+     "seqs_at_typical_after_xlmr": 52,
+     "seqs_at_typical_before": 70,
+     "share_of_4096": 0.1616810000976817
+    }
+   },
+   "reviewer": {
+    "repeats": 162.0,
+    "total": 1620,
+    "unique": 1458.0,
+    "work_hours": 27
+   },
+   "reviewer_hours": 30,
+   "rewriter": {
+    "extra_weight_read_fraction": 0.23806808380952382,
+    "first_visible_at_bench_itl_s": [
+     15.750460065245166,
+     37.198128307222866
+    ],
+    "kv_reserve_gb": 0.3539415081407609,
+    "latency_floor": {
+     "first_visible_s": 10.247416544233955,
+     "main_s": 10.232317443778761,
+     "rewriter_s": 2.451087307226368,
+     "total_s": 12.68340475100513
+    },
+    "main_full_seqs_after": 20,
+    "main_full_seqs_before": 25,
+    "main_pool_gb_after": 9.72628658785924,
+    "main_pool_gb_before": 12.08,
+    "reply_tokens": 365.43990870638436,
+    "tokens_per_rewrite": 830.8798174127687,
+    "weight_gb": 1.999771904
+   },
+   "sft": {
+    "full_train_gpu_hours": 0.5270221129819984,
+    "generated_tokens": 2192639.452238306,
+    "generation_gpu_hours": 0.196027415472098,
+    "generation_tok_s": 3107.0476190476193,
+    "lora_train_flops": 1.3318902839281064e+17,
+    "lora_train_gpu_hours": 0.39526658473649884,
+    "pairs": 2000,
+    "tokens_per_example": 880.8798174127687,
+    "train_tokens": 5285278.904476613
+   }
+  }
+ }
+}

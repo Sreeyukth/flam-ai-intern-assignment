@@ -1,0 +1,31 @@
+quantity                                           low          medium            high
+--------------------------------------------------------------------------------------
+A100 usable hours                                  286             235             168
+reviewer unique judgments (30 h)                  2268            1458             702
+n meaning <5%, whole counts                        142             257             539
+SFT pairs                                         1000            2000            9200
+pair generation GPU-h                             0.01            0.20            8.87
+LoRA train GPU-h (with recompute)                 0.05            0.40           11.22
+LoRA total GB                                      5.6            21.6            78.3
+full FT GB, AdamW 16-18 B/param                   69.4            80.0           143.4
+full FT GB, 8-bit Adam                            52.6            63.2           118.2
+adapter MB (bf16, unmerged)                        9.2            54.8           235.7
+main 4096-seqs with rewriter                  25 -> 23        25 -> 20        25 -> 14
+first visible text, floor (s)                      6.1            10.2            17.9
+first visible text, bench ITL (s)             9.5-22.3       15.8-37.2       27.6-65.1
+prompt overhead tok (kan)                          100             672            1974
+
+decision rules (per language)
+screen: go >= 50/81, stop <= 40/81, else pooled go >= 94/162; meaning kill >= 5/81 or >= 7/162
+screen P(go) by p: 0.5 0.039, 0.55 0.280, 0.6 0.746, 0.65 0.975, 0.7 1.000
+adapter: non-inferior >= 45/100, superior >= 60/100, meaning kill >= 6/100
+final n 324: wins >= 180, flags <= 9; min n for power 0.8: 234
+final P(pass) at p 0.65, q 0.02: 0.881; old rules: 0.405
+
+reviewer schedule (worst-case path)
+ 30/h: tier one_language n_final 324 weeks 9.0/10.0/6.0 = 25.0 h; stage 2 by day 8
+ 45/h: tier no_adapter   n_final 303 weeks 7.0/10.0/10.0 = 27.0 h; stage 2 by day 8
+ 60/h: tier full         n_final 324 weeks 9.0/10.0/8.9 = 27.9 h; stage 2 by day 3
+ 90/h: tier full         n_final 324 weeks 7.0/10.0/3.0 = 20.0 h; stage 2 by day 3
+min rate per tier: full 52, no_adapter 37, one_language 26
+rewriter at equal settings: Qwen2.5-0.5B-Instruct 23, gemma-3-1b-it 20, Qwen3-0.6B 19

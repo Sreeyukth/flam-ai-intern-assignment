@@ -1,0 +1,146 @@
+{
+ "languages": {
+  "eng_Latn": {
+   "csv_wrapped_lines": 3,
+   "csv_unescape_codepoints_removed": 6,
+   "quote_lines_not_wrapped": 61,
+   "format_chars": {
+    "U+200B ZERO WIDTH SPACE": 2
+   },
+   "zwsp_lines": [
+    683
+   ],
+   "internal_multispace_lines": 0,
+   "edge_space_lines": 0,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": null
+  },
+  "hin_Deva": {
+   "csv_wrapped_lines": 0,
+   "csv_unescape_codepoints_removed": 0,
+   "quote_lines_not_wrapped": 0,
+   "format_chars": {
+    "U+200B ZERO WIDTH SPACE": 2,
+    "U+200D ZERO WIDTH JOINER": 2
+   },
+   "zwsp_lines": [
+    2
+   ],
+   "internal_multispace_lines": 6,
+   "edge_space_lines": 18,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 198
+  },
+  "mar_Deva": {
+   "csv_wrapped_lines": 64,
+   "csv_unescape_codepoints_removed": 269,
+   "quote_lines_not_wrapped": 0,
+   "format_chars": {
+    "U+200D ZERO WIDTH JOINER": 27
+   },
+   "zwsp_lines": [],
+   "internal_multispace_lines": 57,
+   "edge_space_lines": 184,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 188
+  },
+  "ben_Beng": {
+   "csv_wrapped_lines": 67,
+   "csv_unescape_codepoints_removed": 312,
+   "quote_lines_not_wrapped": 0,
+   "format_chars": {
+    "U+200C ZERO WIDTH NON-JOINER": 9,
+    "U+200D ZERO WIDTH JOINER": 2
+   },
+   "zwsp_lines": [],
+   "internal_multispace_lines": 71,
+   "edge_space_lines": 0,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 202
+  },
+  "kan_Knda": {
+   "csv_wrapped_lines": 2,
+   "csv_unescape_codepoints_removed": 4,
+   "quote_lines_not_wrapped": 63,
+   "format_chars": {
+    "U+200C ZERO WIDTH NON-JOINER": 458,
+    "U+200D ZERO WIDTH JOINER": 70
+   },
+   "zwsp_lines": [],
+   "internal_multispace_lines": 208,
+   "edge_space_lines": 83,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 202
+  },
+  "tam_Taml": {
+   "csv_wrapped_lines": 60,
+   "csv_unescape_codepoints_removed": 255,
+   "quote_lines_not_wrapped": 0,
+   "format_chars": {
+    "U+200B ZERO WIDTH SPACE": 10
+   },
+   "zwsp_lines": [
+    40,
+    317,
+    715,
+    855,
+    967
+   ],
+   "internal_multispace_lines": 75,
+   "edge_space_lines": 0,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 209
+  },
+  "tel_Telu": {
+   "csv_wrapped_lines": 68,
+   "csv_unescape_codepoints_removed": 367,
+   "quote_lines_not_wrapped": 0,
+   "format_chars": {
+    "U+200C ZERO WIDTH NON-JOINER": 228,
+    "U+200B ZERO WIDTH SPACE": 19
+   },
+   "zwsp_lines": [
+    47,
+    66,
+    133,
+    160,
+    201,
+    228,
+    292,
+    489,
+    569,
+    643,
+    845,
+    912,
+    926,
+    966,
+    971,
+    995,
+    1006
+   ],
+   "internal_multispace_lines": 136,
+   "edge_space_lines": 30,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 242
+  },
+  "mal_Mlym": {
+   "csv_wrapped_lines": 58,
+   "csv_unescape_codepoints_removed": 244,
+   "quote_lines_not_wrapped": 0,
+   "format_chars": {
+    "U+200C ZERO WIDTH NON-JOINER": 302,
+    "U+200D ZERO WIDTH JOINER": 147
+   },
+   "zwsp_lines": [],
+   "internal_multispace_lines": 54,
+   "edge_space_lines": 0,
+   "identical_to_english": 0,
+   "anchor_confirmed_lines": 182
+  }
+ },
+ "metadata": {
+  "rows": 1012,
+  "distinct_urls": 281,
+  "max_sentences_per_url": 6
+ }
+}

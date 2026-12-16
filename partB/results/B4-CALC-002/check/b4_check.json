@@ -1,0 +1,70 @@
+{
+  "blocks": 6583,
+  "limit": 25,
+  "runs": {
+    "16": {
+      "running_plateau": 16,
+      "waiting_during_plateau": 0,
+      "waves": [
+        16
+      ],
+      "phase_durations_s": [
+        49.97
+      ],
+      "predicted_end_s": 49.97,
+      "preemptions_at_least": 0,
+      "csv_preempted_seqs": 0,
+      "csv_wall_s": 49.97,
+      "gap_s": 0.0
+    },
+    "24": {
+      "running_plateau": 24,
+      "waiting_during_plateau": 0,
+      "waves": [
+        24
+      ],
+      "phase_durations_s": [
+        61.16
+      ],
+      "predicted_end_s": 61.16,
+      "preemptions_at_least": 0,
+      "csv_preempted_seqs": 0,
+      "csv_wall_s": 61.16,
+      "gap_s": 0.0
+    },
+    "32": {
+      "running_plateau": 25,
+      "waiting_during_plateau": 7,
+      "waves": [
+        25,
+        7
+      ],
+      "phase_durations_s": [
+        62.56,
+        34.47
+      ],
+      "predicted_end_s": 97.03,
+      "preemptions_at_least": 7,
+      "csv_preempted_seqs": 7,
+      "csv_wall_s": 94.71,
+      "gap_s": -2.32
+    },
+    "48": {
+      "running_plateau": 25,
+      "waiting_during_plateau": 23,
+      "waves": [
+        25,
+        23
+      ],
+      "phase_durations_s": [
+        62.56,
+        59.76
+      ],
+      "predicted_end_s": 122.32,
+      "preemptions_at_least": 23,
+      "csv_preempted_seqs": 23,
+      "csv_wall_s": 151.41,
+      "gap_s": 29.09
+    }
+  }
+}

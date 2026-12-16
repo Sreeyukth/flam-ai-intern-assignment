@@ -1,0 +1,4 @@
+eng: REPORT_v0 fertility=1.27 tok/char=0.226 | rerun fertility=1.27 tok/char=0.226 | MATCH
+hin: REPORT_v0 fertility=7.45 tok/char=1.579 | rerun fertility=7.45 tok/char=1.579 | MATCH
+ratio: REPORT_v0 5.89 | rerun 5.89 | MATCH
+ALL MATCH

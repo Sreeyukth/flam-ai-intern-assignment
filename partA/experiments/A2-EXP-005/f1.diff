@@ -1,0 +1,11 @@
+--- fertility.py	2026-07-13 18:46:00
++++ submission/partA/experiments/A2-EXP-005/fertility_f1.py	2026-12-14 13:44:57
+@@ -30,7 +30,7 @@
+         from transformers import AutoTokenizer
+ 
+         tok = AutoTokenizer.from_pretrained(spec[3:])
+-        return lambda s: tok.encode(s, add_special_tokens=False)
++        return lambda s: tok.encode(s, add_special_tokens=True)  # A2-EXP-005 (F1): was False
+     else:
+         import tiktoken
+ 

@@ -1,0 +1,244 @@
+[hin] भारत में विज्ञान की प्रगति  input cps: 092D/Lo 093E/Mc 0930/Lo 0924/Lo 0020/Zs 092E/Lo 0947/Mn 0902/Mn 0020/Zs 0935/Lo 093F/Mc 091C/Lo 094D/Mn 091E/Lo 093E/Mc 0928/Lo 0020/Zs 0915/Lo 0940/Mc 0020/Zs 092A/Lo 094D/Mn 0930/Lo 0917/Lo 0924/Lo 093F/Mc  marks=9
+   defaults:     norm='भरत म वजञन क परगत' cps=092D/Lo 0930/Lo 0924/Lo 0020/Zs 092E/Lo 0020/Zs 0935/Lo 091C/Lo 091E/Lo 0928/Lo 0020/Zs 0915/Lo 0020/Zs 092A/Lo 0930/Lo 0917/Lo 0924/Lo tokens=8 ['▁भरत', '▁म', '▁वज', 'ञ', 'न', '▁क', '▁पर', 'गत'] decode='भरत म वजञन क परगत' marks_after=0
+   keep_accents: norm='भारत में विज्ञान की प्रगति' tokens=5 ['▁भारत', '▁में', '▁विज्ञान', '▁की', '▁प्रगति'] decode='भारत में विज्ञान की प्रगति' marks_after=9
+   raw SP:       norm='▁भारत▁में▁विज्ञान▁की▁प्रगति' tokens=5 ['▁भारत', '▁में', '▁विज्ञान', '▁की', '▁प्रगति'] decode='भारत में विज्ञान की प्रगति'
+[hin] कि  input cps: 0915/Lo 093F/Mc  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='कि' tokens=1 ['▁कि'] decode='कि' marks_after=1
+   raw SP:       norm='▁कि' tokens=1 ['▁कि'] decode='कि'
+[hin] की  input cps: 0915/Lo 0940/Mc  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='की' tokens=1 ['▁की'] decode='की' marks_after=1
+   raw SP:       norm='▁की' tokens=1 ['▁की'] decode='की'
+[hin] कु  input cps: 0915/Lo 0941/Mn  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='कु' tokens=1 ['▁कु'] decode='कु' marks_after=1
+   raw SP:       norm='▁कु' tokens=1 ['▁कु'] decode='कु'
+[hin] के  input cps: 0915/Lo 0947/Mn  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='के' tokens=1 ['▁के'] decode='के' marks_after=1
+   raw SP:       norm='▁के' tokens=1 ['▁के'] decode='के'
+[hin] को  input cps: 0915/Lo 094B/Mc  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='को' tokens=1 ['▁को'] decode='को' marks_after=1
+   raw SP:       norm='▁को' tokens=1 ['▁को'] decode='को'
+[hin] कं  input cps: 0915/Lo 0902/Mn  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='कं' tokens=1 ['▁कं'] decode='कं' marks_after=1
+   raw SP:       norm='▁कं' tokens=1 ['▁कं'] decode='कं'
+[hin] कः  input cps: 0915/Lo 0903/Mc  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='कः' tokens=2 ['▁क', 'ः'] decode='कः' marks_after=1
+   raw SP:       norm='▁कः' tokens=2 ['▁क', 'ः'] decode='कः'
+[hin] क्ष  input cps: 0915/Lo 094D/Mn 0937/Lo  marks=1
+   defaults:     norm='कष' cps=0915/Lo 0937/Lo tokens=2 ['▁क', 'ष'] decode='कष' marks_after=0
+   keep_accents: norm='क्ष' tokens=1 ['▁क्ष'] decode='क्ष' marks_after=1
+   raw SP:       norm='▁क्ष' tokens=1 ['▁क्ष'] decode='क्ष'
+[hin] क़  input cps: 0915/Lo 093C/Mn  marks=1
+   defaults:     norm='क' cps=0915/Lo tokens=1 ['▁क'] decode='क' marks_after=0
+   keep_accents: norm='क़' tokens=1 ['▁क़'] decode='क़' marks_after=1
+   raw SP:       norm='▁क़' tokens=1 ['▁क़'] decode='क़'
+[mar] महाराष्ट्र  input cps: 092E/Lo 0939/Lo 093E/Mc 0930/Lo 093E/Mc 0937/Lo 094D/Mn 091F/Lo 094D/Mn 0930/Lo  marks=4
+   defaults:     norm='महरषटर' cps=092E/Lo 0939/Lo 0930/Lo 0937/Lo 091F/Lo 0930/Lo tokens=4 ['▁मह', 'र', 'ष', 'टर'] decode='महरषटर' marks_after=0
+   keep_accents: norm='महाराष्ट्र' tokens=1 ['▁महाराष्ट्र'] decode='महाराष्ट्र' marks_after=4
+   raw SP:       norm='▁महाराष्ट्र' tokens=1 ['▁महाराष्ट्र'] decode='महाराष्ट्र'
+[mar] ळा  input cps: 0933/Lo 093E/Mc  marks=1
+   defaults:     norm='ळ' cps=0933/Lo tokens=2 ['▁', 'ळ'] decode='ळ' marks_after=0
+   keep_accents: norm='ळा' tokens=2 ['▁', 'ळा'] decode='ळा' marks_after=1
+   raw SP:       norm='▁ळा' tokens=2 ['▁', 'ळा'] decode='ळा'
+[mar] झाडं  input cps: 091D/Lo 093E/Mc 0921/Lo 0902/Mn  marks=2
+   defaults:     norm='झड' cps=091D/Lo 0921/Lo tokens=1 ['▁झड'] decode='झड' marks_after=0
+   keep_accents: norm='झाडं' tokens=2 ['▁झाड', 'ं'] decode='झाडं' marks_after=2
+   raw SP:       norm='▁झाडं' tokens=2 ['▁झाड', 'ं'] decode='झाडं'
+[ben] বাংলা ভাষা  input cps: 09AC/Lo 09BE/Mc 0982/Mc 09B2/Lo 09BE/Mc 0020/Zs 09AD/Lo 09BE/Mc 09B7/Lo 09BE/Mc  marks=5
+   defaults:     norm='বল ভষ' cps=09AC/Lo 09B2/Lo 0020/Zs 09AD/Lo 09B7/Lo tokens=3 ['▁বল', '▁ভ', 'ষ'] decode='বল ভষ' marks_after=0
+   keep_accents: norm='বাংলা ভাষা' tokens=2 ['▁বাংলা', '▁ভাষা'] decode='বাংলা ভাষা' marks_after=5
+   raw SP:       norm='▁বাংলা▁ভাষা' tokens=2 ['▁বাংলা', '▁ভাষা'] decode='বাংলা ভাষা'
+[ben] কি  input cps: 0995/Lo 09BF/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কি' tokens=1 ['▁কি'] decode='কি' marks_after=1
+   raw SP:       norm='▁কি' tokens=1 ['▁কি'] decode='কি'
+[ben] কী  input cps: 0995/Lo 09C0/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কী' tokens=1 ['▁কী'] decode='কী' marks_after=1
+   raw SP:       norm='▁কী' tokens=1 ['▁কী'] decode='কী'
+[ben] কে  input cps: 0995/Lo 09C7/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কে' tokens=1 ['▁কে'] decode='কে' marks_after=1
+   raw SP:       norm='▁কে' tokens=1 ['▁কে'] decode='কে'
+[ben] কো  input cps: 0995/Lo 09CB/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কো' tokens=1 ['▁কো'] decode='কো' marks_after=1
+   raw SP:       norm='▁কো' tokens=1 ['▁কো'] decode='কো'
+[ben] কৌ  input cps: 0995/Lo 09CC/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কৌ' tokens=1 ['▁কৌ'] decode='কৌ' marks_after=1
+   raw SP:       norm='▁কৌ' tokens=1 ['▁কৌ'] decode='কৌ'
+[ben] ক্ষ  input cps: 0995/Lo 09CD/Mn 09B7/Lo  marks=1
+   defaults:     norm='কষ' cps=0995/Lo 09B7/Lo tokens=1 ['▁কষ'] decode='কষ' marks_after=0
+   keep_accents: norm='ক্ষ' tokens=1 ['▁ক্ষ'] decode='ক্ষ' marks_after=1
+   raw SP:       norm='▁ক্ষ' tokens=1 ['▁ক্ষ'] decode='ক্ষ'
+[ben] কং  input cps: 0995/Lo 0982/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কং' tokens=1 ['▁কং'] decode='কং' marks_after=1
+   raw SP:       norm='▁কং' tokens=1 ['▁কং'] decode='কং'
+[ben] কঃ  input cps: 0995/Lo 0983/Mc  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কঃ' tokens=2 ['▁ক', 'ঃ'] decode='কঃ' marks_after=1
+   raw SP:       norm='▁কঃ' tokens=2 ['▁ক', 'ঃ'] decode='কঃ'
+[ben] কঁ  input cps: 0995/Lo 0981/Mn  marks=1
+   defaults:     norm='ক' cps=0995/Lo tokens=1 ['▁ক'] decode='ক' marks_after=0
+   keep_accents: norm='কঁ' tokens=2 ['▁ক', 'ঁ'] decode='কঁ' marks_after=1
+   raw SP:       norm='▁কঁ' tokens=2 ['▁ক', 'ঁ'] decode='কঁ'
+[kan] ಕನ್ನಡ ಭಾಷೆ  input cps: 0C95/Lo 0CA8/Lo 0CCD/Mn 0CA8/Lo 0CA1/Lo 0020/Zs 0CAD/Lo 0CBE/Mc 0CB7/Lo 0CC6/Mn  marks=3
+   defaults:     norm='ಕನನಡ ಭಷ' cps=0C95/Lo 0CA8/Lo 0CA8/Lo 0CA1/Lo 0020/Zs 0CAD/Lo 0CB7/Lo tokens=6 ['▁', 'ಕನ', 'ನ', 'ಡ', '▁ಭ', 'ಷ'] decode='ಕನನಡ ಭಷ' marks_after=0
+   keep_accents: norm='ಕನ್ನಡ ಭಾಷೆ' tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ' marks_after=3
+   raw SP:       norm='▁ಕನ್ನಡ▁ಭಾಷೆ' tokens=2 ['▁ಕನ್ನಡ', '▁ಭಾಷೆ'] decode='ಕನ್ನಡ ಭಾಷೆ'
+[kan] ಕಿ  input cps: 0C95/Lo 0CBF/Mn  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕಿ' tokens=1 ['▁ಕಿ'] decode='ಕಿ' marks_after=1
+   raw SP:       norm='▁ಕಿ' tokens=1 ['▁ಕಿ'] decode='ಕಿ'
+[kan] ಕೀ  input cps: 0C95/Lo 0CC0/Mc  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕೀ' tokens=1 ['▁ಕೀ'] decode='ಕೀ' marks_after=1
+   raw SP:       norm='▁ಕೀ' tokens=1 ['▁ಕೀ'] decode='ಕೀ'
+[kan] ಕೆ  input cps: 0C95/Lo 0CC6/Mn  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕೆ' tokens=1 ['▁ಕೆ'] decode='ಕೆ' marks_after=1
+   raw SP:       norm='▁ಕೆ' tokens=1 ['▁ಕೆ'] decode='ಕೆ'
+[kan] ಕೇ  input cps: 0C95/Lo 0CC7/Mc  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕೇ' tokens=1 ['▁ಕೇ'] decode='ಕೇ' marks_after=1
+   raw SP:       norm='▁ಕೇ' tokens=1 ['▁ಕೇ'] decode='ಕೇ'
+[kan] ಕೊ  input cps: 0C95/Lo 0CCA/Mc  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕೊ' tokens=1 ['▁ಕೊ'] decode='ಕೊ' marks_after=1
+   raw SP:       norm='▁ಕೊ' tokens=1 ['▁ಕೊ'] decode='ಕೊ'
+[kan] ಕೋ  input cps: 0C95/Lo 0CCB/Mc  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕೋ' tokens=1 ['▁ಕೋ'] decode='ಕೋ' marks_after=1
+   raw SP:       norm='▁ಕೋ' tokens=1 ['▁ಕೋ'] decode='ಕೋ'
+[kan] ಕ್ಕ  input cps: 0C95/Lo 0CCD/Mn 0C95/Lo  marks=1
+   defaults:     norm='ಕಕ' cps=0C95/Lo 0C95/Lo tokens=2 ['▁ಕ', 'ಕ'] decode='ಕಕ' marks_after=0
+   keep_accents: norm='ಕ್ಕ' tokens=2 ['▁', 'ಕ್ಕ'] decode='ಕ್ಕ' marks_after=1
+   raw SP:       norm='▁ಕ್ಕ' tokens=2 ['▁', 'ಕ್ಕ'] decode='ಕ್ಕ'
+[kan] ಕಂ  input cps: 0C95/Lo 0C82/Mc  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕಂ' tokens=1 ['▁ಕಂ'] decode='ಕಂ' marks_after=1
+   raw SP:       norm='▁ಕಂ' tokens=1 ['▁ಕಂ'] decode='ಕಂ'
+[kan] ಕಃ  input cps: 0C95/Lo 0C83/Mc  marks=1
+   defaults:     norm='ಕ' cps=0C95/Lo tokens=1 ['▁ಕ'] decode='ಕ' marks_after=0
+   keep_accents: norm='ಕಃ' tokens=2 ['▁ಕ', 'ಃ'] decode='ಕಃ' marks_after=1
+   raw SP:       norm='▁ಕಃ' tokens=2 ['▁ಕ', 'ಃ'] decode='ಕಃ'
+[tam] தமிழ் மொழி  input cps: 0BA4/Lo 0BAE/Lo 0BBF/Mc 0BB4/Lo 0BCD/Mn 0020/Zs 0BAE/Lo 0BCA/Mc 0BB4/Lo 0BBF/Mc  marks=4
+   defaults:     norm='தமழ மழ' cps=0BA4/Lo 0BAE/Lo 0BB4/Lo 0020/Zs 0BAE/Lo 0BB4/Lo tokens=3 ['▁தம', 'ழ', '▁மழ'] decode='தமழ மழ' marks_after=0
+   keep_accents: norm='தமிழ் மொழி' tokens=2 ['▁தமிழ்', '▁மொழி'] decode='தமிழ் மொழி' marks_after=4
+   raw SP:       norm='▁தமிழ்▁மொழி' tokens=2 ['▁தமிழ்', '▁மொழி'] decode='தமிழ் மொழி'
+[tam] கி  input cps: 0B95/Lo 0BBF/Mc  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='கி' tokens=1 ['▁கி'] decode='கி' marks_after=1
+   raw SP:       norm='▁கி' tokens=1 ['▁கி'] decode='கி'
+[tam] கீ  input cps: 0B95/Lo 0BC0/Mn  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='கீ' tokens=1 ['▁கீ'] decode='கீ' marks_after=1
+   raw SP:       norm='▁கீ' tokens=1 ['▁கீ'] decode='கீ'
+[tam] கு  input cps: 0B95/Lo 0BC1/Mc  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='கு' tokens=1 ['▁கு'] decode='கு' marks_after=1
+   raw SP:       norm='▁கு' tokens=1 ['▁கு'] decode='கு'
+[tam] கெ  input cps: 0B95/Lo 0BC6/Mc  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='கெ' tokens=1 ['▁கெ'] decode='கெ' marks_after=1
+   raw SP:       norm='▁கெ' tokens=1 ['▁கெ'] decode='கெ'
+[tam] கொ  input cps: 0B95/Lo 0BCA/Mc  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='கொ' tokens=1 ['▁கொ'] decode='கொ' marks_after=1
+   raw SP:       norm='▁கொ' tokens=1 ['▁கொ'] decode='கொ'
+[tam] க்  input cps: 0B95/Lo 0BCD/Mn  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='க்' tokens=2 ['▁', 'க்'] decode='க்' marks_after=1
+   raw SP:       norm='▁க்' tokens=2 ['▁', 'க்'] decode='க்'
+[tam] கை  input cps: 0B95/Lo 0BC8/Mc  marks=1
+   defaults:     norm='க' cps=0B95/Lo tokens=1 ['▁க'] decode='க' marks_after=0
+   keep_accents: norm='கை' tokens=1 ['▁கை'] decode='கை' marks_after=1
+   raw SP:       norm='▁கை' tokens=1 ['▁கை'] decode='கை'
+[tel] తెలుగు భాష  input cps: 0C24/Lo 0C46/Mn 0C32/Lo 0C41/Mc 0C17/Lo 0C41/Mc 0020/Zs 0C2D/Lo 0C3E/Mn 0C37/Lo  marks=4
+   defaults:     norm='తలగ భష' cps=0C24/Lo 0C32/Lo 0C17/Lo 0020/Zs 0C2D/Lo 0C37/Lo tokens=4 ['▁తల', 'గ', '▁భ', 'ష'] decode='తలగ భష' marks_after=0
+   keep_accents: norm='తెలుగు భాష' tokens=2 ['▁తెలుగు', '▁భాష'] decode='తెలుగు భాష' marks_after=4
+   raw SP:       norm='▁తెలుగు▁భాష' tokens=2 ['▁తెలుగు', '▁భాష'] decode='తెలుగు భాష'
+[tel] కి  input cps: 0C15/Lo 0C3F/Mn  marks=1
+   defaults:     norm='క' cps=0C15/Lo tokens=1 ['▁క'] decode='క' marks_after=0
+   keep_accents: norm='కి' tokens=1 ['▁కి'] decode='కి' marks_after=1
+   raw SP:       norm='▁కి' tokens=1 ['▁కి'] decode='కి'
+[tel] కీ  input cps: 0C15/Lo 0C40/Mn  marks=1
+   defaults:     norm='క' cps=0C15/Lo tokens=1 ['▁క'] decode='క' marks_after=0
+   keep_accents: norm='కీ' tokens=1 ['▁కీ'] decode='కీ' marks_after=1
+   raw SP:       norm='▁కీ' tokens=1 ['▁కీ'] decode='కీ'
+[tel] కె  input cps: 0C15/Lo 0C46/Mn  marks=1
+   defaults:     norm='క' cps=0C15/Lo tokens=1 ['▁క'] decode='క' marks_after=0
+   keep_accents: norm='కె' tokens=1 ['▁కె'] decode='కె' marks_after=1
+   raw SP:       norm='▁కె' tokens=1 ['▁కె'] decode='కె'
+[tel] కై  input cps: 0C15/Lo 0C48/Mn  marks=1
+   defaults:     norm='క' cps=0C15/Lo tokens=1 ['▁క'] decode='క' marks_after=0
+   keep_accents: norm='కై' tokens=1 ['▁కై'] decode='కై' marks_after=1
+   raw SP:       norm='▁కై' tokens=1 ['▁కై'] decode='కై'
+[tel] క్క  input cps: 0C15/Lo 0C4D/Mn 0C15/Lo  marks=1
+   defaults:     norm='కక' cps=0C15/Lo 0C15/Lo tokens=2 ['▁క', 'క'] decode='కక' marks_after=0
+   keep_accents: norm='క్క' tokens=2 ['▁', 'క్క'] decode='క్క' marks_after=1
+   raw SP:       norm='▁క్క' tokens=2 ['▁', 'క్క'] decode='క్క'
+[tel] కం  input cps: 0C15/Lo 0C02/Mc  marks=1
+   defaults:     norm='క' cps=0C15/Lo tokens=1 ['▁క'] decode='క' marks_after=0
+   keep_accents: norm='కం' tokens=1 ['▁కం'] decode='కం' marks_after=1
+   raw SP:       norm='▁కం' tokens=1 ['▁కం'] decode='కం'
+[tel] కః  input cps: 0C15/Lo 0C03/Mc  marks=1
+   defaults:     norm='క' cps=0C15/Lo tokens=1 ['▁క'] decode='క' marks_after=0
+   keep_accents: norm='కః' tokens=2 ['▁క', 'ః'] decode='కః' marks_after=1
+   raw SP:       norm='▁కః' tokens=2 ['▁క', 'ః'] decode='కః'
+[mal] മലയാളം ഭാഷ  input cps: 0D2E/Lo 0D32/Lo 0D2F/Lo 0D3E/Mc 0D33/Lo 0D02/Mc 0020/Zs 0D2D/Lo 0D3E/Mc 0D37/Lo  marks=3
+   defaults:     norm='മലയള ഭഷ' cps=0D2E/Lo 0D32/Lo 0D2F/Lo 0D33/Lo 0020/Zs 0D2D/Lo 0D37/Lo tokens=4 ['▁മലയ', 'ള', '▁ഭ', 'ഷ'] decode='മലയള ഭഷ' marks_after=0
+   keep_accents: norm='മലയാളം ഭാഷ' tokens=2 ['▁മലയാളം', '▁ഭാഷ'] decode='മലയാളം ഭാഷ' marks_after=3
+   raw SP:       norm='▁മലയാളം▁ഭാഷ' tokens=2 ['▁മലയാളം', '▁ഭാഷ'] decode='മലയാളം ഭാഷ'
+[mal] കി  input cps: 0D15/Lo 0D3F/Mc  marks=1
+   defaults:     norm='ക' cps=0D15/Lo tokens=1 ['▁ക'] decode='ക' marks_after=0
+   keep_accents: norm='കി' tokens=1 ['▁കി'] decode='കി' marks_after=1
+   raw SP:       norm='▁കി' tokens=1 ['▁കി'] decode='കി'
+[mal] കീ  input cps: 0D15/Lo 0D40/Mc  marks=1
+   defaults:     norm='ക' cps=0D15/Lo tokens=1 ['▁ക'] decode='ക' marks_after=0
+   keep_accents: norm='കീ' tokens=1 ['▁കീ'] decode='കീ' marks_after=1
+   raw SP:       norm='▁കീ' tokens=1 ['▁കീ'] decode='കീ'
+[mal] കെ  input cps: 0D15/Lo 0D46/Mc  marks=1
+   defaults:     norm='ക' cps=0D15/Lo tokens=1 ['▁ക'] decode='ക' marks_after=0
+   keep_accents: norm='കെ' tokens=1 ['▁കെ'] decode='കെ' marks_after=1
+   raw SP:       norm='▁കെ' tokens=1 ['▁കെ'] decode='കെ'
+[mal] കൊ  input cps: 0D15/Lo 0D4A/Mc  marks=1
+   defaults:     norm='ക' cps=0D15/Lo tokens=1 ['▁ക'] decode='ക' marks_after=0
+   keep_accents: norm='കൊ' tokens=1 ['▁കൊ'] decode='കൊ' marks_after=1
+   raw SP:       norm='▁കൊ' tokens=1 ['▁കൊ'] decode='കൊ'
+[mal] ക്ക  input cps: 0D15/Lo 0D4D/Mn 0D15/Lo  marks=1
+   defaults:     norm='കക' cps=0D15/Lo 0D15/Lo tokens=2 ['▁ക', 'ക'] decode='കക' marks_after=0
+   keep_accents: norm='ക്ക' tokens=1 ['▁ക്ക'] decode='ക്ക' marks_after=1
+   raw SP:       norm='▁ക്ക' tokens=1 ['▁ക്ക'] decode='ക്ക'
+[mal] കം  input cps: 0D15/Lo 0D02/Mc  marks=1
+   defaults:     norm='ക' cps=0D15/Lo tokens=1 ['▁ക'] decode='ക' marks_after=0
+   keep_accents: norm='കം' tokens=1 ['▁കം'] decode='കം' marks_after=1
+   raw SP:       norm='▁കം' tokens=1 ['▁കം'] decode='കം'
+[mal] കൗ  input cps: 0D15/Lo 0D57/Mc  marks=1
+   defaults:     norm='ക' cps=0D15/Lo tokens=1 ['▁ക'] decode='ക' marks_after=0
+   keep_accents: norm='കൗ' tokens=1 ['▁കൗ'] decode='കൗ' marks_after=1
+   raw SP:       norm='▁കൗ' tokens=1 ['▁കൗ'] decode='കൗ'
+
+Exhaustive mark scan (base consonant + mark, NFC not applied):
+  Deva: 34 assigned marks; defaults leaves a mark for 0; keep_accents leaves a mark for 34
+  Beng: 20 assigned marks; defaults leaves a mark for 1; keep_accents leaves a mark for 20
+     defaults kept: ('U+09FE', 'BENGALI SANDHI MARK', "'ক৾'", '0995/Lo 09FE/Mn')
+  Knda: 23 assigned marks; defaults leaves a mark for 1; keep_accents leaves a mark for 23
+     defaults kept: ('U+0CF3', 'KANNADA SIGN COMBINING ANUSVARA ABOVE RIGHT', "'ಕೳ'", '0C95/Lo 0CF3/Mc')
+  Taml: 14 assigned marks; defaults leaves a mark for 0; keep_accents leaves a mark for 14
+  Telu: 24 assigned marks; defaults leaves a mark for 2; keep_accents leaves a mark for 24
+     defaults kept: ('U+0C04', 'TELUGU SIGN COMBINING ANUSVARA ABOVE', "'కఄ'", '0C15/Lo 0C04/Mn')
+     defaults kept: ('U+0C3C', 'TELUGU SIGN NUKTA', "'క఼'", '0C15/Lo 0C3C/Mn')
+  Mlym: 23 assigned marks; defaults leaves a mark for 3; keep_accents leaves a mark for 23
+     defaults kept: ('U+0D00', 'MALAYALAM SIGN COMBINING ANUSVARA ABOVE', "'കഀ'", '0D15/Lo 0D00/Mn')
+     defaults kept: ('U+0D3B', 'MALAYALAM SIGN VERTICAL BAR VIRAMA', "'ക഻'", '0D15/Lo 0D3B/Mn')
+     defaults kept: ('U+0D3C', 'MALAYALAM SIGN CIRCULAR VIRAMA', "'ക഼'", '0D15/Lo 0D3C/Mn')
+StripAccents also deletes Latin accents? defaults('café naïve') -> 'cafe naive'  keep_accents -> 'café naïve'

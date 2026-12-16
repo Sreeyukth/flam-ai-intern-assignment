@@ -1,0 +1,33 @@
+{
+  "exp_id": "C-CALC-009",
+  "note": "C-FIX-004: VER-013 F1-F11 (within-gate ICC sensitivity, round-repeat sensitivity, full-tier rows 53-58/h, n=299 knife edge, end-to-end probability, scenario 5 / candidate 3 bounds, day-1 order rule)",
+  "command": "submission/.venv/bin/python submission/partC/calculations.py --config submission/partC/config/c_inputs.json --out submission/partC/results/C-CALC-009/calc",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-15T17:17:34+00:00",
+  "duration_s": 3.273,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partC/config/c_inputs.json": "70159d37607bcd08d3b66770edd8299b70841d2834bf2e78da6ddcf93218e452",
+    "submission/partC/calculations.py": "6bef1ecf4047fdcdabae7f648ec7c269ea8cc88588b485ecbadbb47aecda282f"
+  },
+  "hashed_dirs": {},
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

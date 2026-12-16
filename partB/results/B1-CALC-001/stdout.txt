@@ -1,0 +1,13 @@
+KV bytes/token      114,688 B  (no GQA: 344,064 B)
+engine budget       22,080,000,000 B
+weights             8,400,000,000 B
+overhead            1,600,000,000 B
+KV pool             12,080,000,000 B
+token capacity      105,329
+sequences of 4096   25.715 -> 25 full
+blocks of 16        6,583 -> 25 full sequences
+  sensitivity decimal_GB     tokens 105,329  sequences 25.72
+  sensitivity binary_GiB     tokens 118,497  sequences 28.93
+  sensitivity params_4.15B   tokens 106,201  sequences 25.93
+  sensitivity params_4.25B   tokens 104,457  sequences 25.50
+  sensitivity kv_fp8         tokens 210,658  sequences 51.43

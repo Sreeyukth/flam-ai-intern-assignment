@@ -1,0 +1,233 @@
+{
+  "variant_text_hashes_match_audit": true,
+  "n_variant_cells": 64,
+  "hash_mismatches": [],
+  "token_totals_cells_compared": 64,
+  "token_totals_differences": [
+    {
+      "cell": "S1_no_nfc/ben_Beng",
+      "crosscheck": 27774,
+      "benchmark": 27802
+    },
+    {
+      "cell": "S1_no_nfc/kan_Knda",
+      "crosscheck": 27455,
+      "benchmark": 27481
+    },
+    {
+      "cell": "S1_no_nfc/tam_Taml",
+      "crosscheck": 28097,
+      "benchmark": 28101
+    },
+    {
+      "cell": "S1_no_nfc/tel_Telu",
+      "crosscheck": 27245,
+      "benchmark": 27254
+    },
+    {
+      "cell": "S1_no_nfc/mal_Mlym",
+      "crosscheck": 27682,
+      "benchmark": 27687
+    },
+    {
+      "cell": "V0_raw/ben_Beng",
+      "crosscheck": 28095,
+      "benchmark": 28123
+    },
+    {
+      "cell": "V0_raw/kan_Knda",
+      "crosscheck": 27455,
+      "benchmark": 27481
+    },
+    {
+      "cell": "V0_raw/tam_Taml",
+      "crosscheck": 28348,
+      "benchmark": 28352
+    },
+    {
+      "cell": "V0_raw/tel_Telu",
+      "crosscheck": 27673,
+      "benchmark": 27682
+    },
+    {
+      "cell": "V0_raw/mal_Mlym",
+      "crosscheck": 27918,
+      "benchmark": 27923
+    }
+  ],
+  "settings_primary": {
+    "eng_Latn": {
+      "marks_in": {},
+      "marks_keep_decode": {},
+      "marks_default_decode": {},
+      "default_tokens": 30338,
+      "default_tokens_benchmark": 30338,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "hin_Deva": {
+      "marks_in": {
+        "Mn": 20529,
+        "Mc": 19916
+      },
+      "marks_keep_decode": {
+        "Mn": 20529,
+        "Mc": 19916
+      },
+      "marks_default_decode": {},
+      "default_tokens": 43480,
+      "default_tokens_benchmark": 43480,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "mar_Deva": {
+      "marks_in": {
+        "Mn": 20581,
+        "Mc": 23188
+      },
+      "marks_keep_decode": {
+        "Mn": 20581,
+        "Mc": 23188
+      },
+      "marks_default_decode": {},
+      "default_tokens": 44486,
+      "default_tokens_benchmark": 44486,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "ben_Beng": {
+      "marks_in": {
+        "Mc": 28208,
+        "Mn": 12913
+      },
+      "marks_keep_decode": {
+        "Mc": 28208,
+        "Mn": 12913
+      },
+      "marks_default_decode": {},
+      "default_tokens": 47476,
+      "default_tokens_benchmark": 47476,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "kan_Knda": {
+      "marks_in": {
+        "Mc": 21585,
+        "Mn": 25543
+      },
+      "marks_keep_decode": {
+        "Mc": 21585,
+        "Mn": 25543
+      },
+      "marks_default_decode": {},
+      "default_tokens": 51587,
+      "default_tokens_benchmark": 51587,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "tam_Taml": {
+      "marks_in": {
+        "Mn": 22732,
+        "Mc": 31675
+      },
+      "marks_keep_decode": {
+        "Mn": 22732,
+        "Mc": 31675
+      },
+      "marks_default_decode": {},
+      "default_tokens": 56449,
+      "default_tokens_benchmark": 56449,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "tel_Telu": {
+      "marks_in": {
+        "Mn": 34716,
+        "Mc": 12750
+      },
+      "marks_keep_decode": {
+        "Mn": 34716,
+        "Mc": 12750
+      },
+      "marks_default_decode": {},
+      "default_tokens": 48219,
+      "default_tokens_benchmark": 48219,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    },
+    "mal_Mlym": {
+      "marks_in": {
+        "Mn": 27683,
+        "Mc": 25344
+      },
+      "marks_keep_decode": {
+        "Mn": 27683,
+        "Mc": 25344
+      },
+      "marks_default_decode": {},
+      "default_tokens": 56102,
+      "default_tokens_benchmark": 56102,
+      "marks_keep_match_benchmark": true,
+      "marks_in_match_benchmark": true
+    }
+  },
+  "zw_model_map_primary": {
+    "eng_Latn": {
+      "U+200C": {},
+      "U+200D": {}
+    },
+    "hin_Deva": {
+      "U+200C": {},
+      "U+200D": {
+        "to_space": 2
+      }
+    },
+    "mar_Deva": {
+      "U+200C": {},
+      "U+200D": {
+        "to_space": 27
+      }
+    },
+    "ben_Beng": {
+      "U+200C": {
+        "to_space": 9
+      },
+      "U+200D": {
+        "to_space": 2
+      }
+    },
+    "kan_Knda": {
+      "U+200C": {
+        "to_space": 458
+      },
+      "U+200D": {
+        "to_space": 70
+      }
+    },
+    "tam_Taml": {
+      "U+200C": {},
+      "U+200D": {}
+    },
+    "tel_Telu": {
+      "U+200C": {
+        "to_space": 228
+      },
+      "U+200D": {}
+    },
+    "mal_Mlym": {
+      "U+200C": {
+        "to_space": 302
+      },
+      "U+200D": {
+        "to_space": 147
+      }
+    }
+  },
+  "primary_parity_point_max_abs_diff": 0.0,
+  "bootstrap_same_seed_ci_max_abs_diff": 0.0,
+  "bootstrap_other_seed": {
+    "seed": 20261215,
+    "max_relative_endpoint_shift_parity": 0.00044589902464594943,
+    "cell": "parity|P_primary|mar_Deva|indic-bert"
+  }
+}

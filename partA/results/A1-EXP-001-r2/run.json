@@ -1,0 +1,28 @@
+{
+  "exp_id": "A1-EXP-001-r2",
+  "note": "A1 feasibility: tokenizer inspection (re-run of A1-EXP-001 after KeyError fix)",
+  "command": "submission/.venv/bin/python submission/partA/scripts/inspect_tokenizers.py --tiktoken gpt2 --tiktoken o200k_base --hf FacebookAI/xlm-roberta-base@e73636d4f797dec63c3081bb6ed5c7b0bb3f2089 --out submission/partA/results/A1-EXP-001-r2/tokenizers.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T08:43:17+00:00",
+  "duration_s": 3.661,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {},
+  "hashed_dirs": {}
+}

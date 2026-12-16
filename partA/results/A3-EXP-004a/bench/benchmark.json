@@ -1,0 +1,698 @@
+{
+  "spec_version": "A3-design-v2 (methodology approved by user 2026-12-14 with refinements; benchmark not run)",
+  "spec_sha256": "9757e60d2ac24ad62044d6f374ec928a459f0407fc24019afa657ef67d9a611c",
+  "audit_sha256": "fcf19b78fc148b962b963220b318c22ac06f8aaf37df7b5ea1f76806e039f13e",
+  "tiktoken_cache_files": {
+    "6c7ea1a7e38e3a7f062df639a5b80947f075ffe6": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+    "6d1cbeee0f20b3d9449abfede4726ed8212e3aee": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "fb374d419588a4632f3f557e76b4b70aebbca790": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d"
+  },
+  "versions": {
+    "numpy": "2.5.5",
+    "regex": "2026.12.10",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3"
+  },
+  "tokenizers": {
+    "gpt2": {
+      "library": "tiktoken 0.14.0",
+      "encoding": "gpt2",
+      "n_vocab": 50257,
+      "content_call": "encode_ordinary(text)"
+    },
+    "o200k_base": {
+      "library": "tiktoken 0.14.0",
+      "encoding": "o200k_base",
+      "n_vocab": 200019,
+      "content_call": "encode_ordinary(text)"
+    },
+    "xlm-roberta-base": {
+      "library": "transformers 5.27.1 / tokenizers 0.23.3",
+      "id": "FacebookAI/xlm-roberta-base",
+      "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+      "class": "XLMRobertaTokenizer",
+      "is_fast": true,
+      "vocab_size": 250002,
+      "model_max_length": 512,
+      "file_sha256": {
+        "tokenizer.json": "a898ea75433890f6610f4e470b8ebeb0c21dce5c8dd61f892eb09eb5919d2e2c",
+        "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+        "config.json": "d66ed8cd4f2a93b358c245e50736fa389ed4f35c0bae7aad0b32abb20c62b579"
+      },
+      "content_call": "tok(text, add_special_tokens=False, truncation=False)"
+    }
+  },
+  "excluded": {
+    "indic-bert": "BLOCKED: gated; tokenizer files not yet inspected; not verified"
+  },
+  "input_check": {
+    "variants": [
+      "P_primary",
+      "S1_no_nfc",
+      "S2_no_csv_decode",
+      "S3_edges_kept",
+      "S4_spaces_collapsed",
+      "S5_zwsp_removed",
+      "S6_serialized_untrimmed",
+      "V0_raw"
+    ],
+    "languages": [
+      "eng_Latn",
+      "hin_Deva",
+      "mar_Deva",
+      "ben_Beng",
+      "kan_Knda",
+      "tam_Taml",
+      "tel_Telu",
+      "mal_Mlym"
+    ],
+    "sentences_per_language": 1012,
+    "sha256_matches_audit": true,
+    "articles": 281
+  },
+  "checks": {
+    "gpt2": {
+      "roundtrip_failures": {},
+      "over_max_len": 0,
+      "special_overhead_values": {
+        "0": 64768
+      }
+    },
+    "o200k_base": {
+      "roundtrip_failures": {},
+      "over_max_len": 0,
+      "special_overhead_values": {
+        "0": 64768
+      }
+    },
+    "xlm-roberta-base": {
+      "roundtrip_failures": {},
+      "over_max_len": 0,
+      "special_overhead_values": {
+        "2": 64768
+      }
+    }
+  },
+  "normalizer_report_primary": {
+    "xlm-roberta-base": {
+      "eng_Latn": {
+        "sentences_changed": 4,
+        "code_points": {
+          "U+00B2": 2,
+          "U+00BD": 1,
+          "U+00BE": 1,
+          "U+200B": 2
+        }
+      },
+      "hin_Deva": {
+        "sentences_changed": 4,
+        "code_points": {
+          "U+00BD": 1,
+          "U+00BE": 1,
+          "U+200B": 2,
+          "U+200D": 2
+        }
+      },
+      "mar_Deva": {
+        "sentences_changed": 30,
+        "code_points": {
+          "U+00B2": 2,
+          "U+200D": 27,
+          "U+FFFD": 2
+        }
+      },
+      "ben_Beng": {
+        "sentences_changed": 10,
+        "code_points": {
+          "U+200C": 9,
+          "U+200D": 2
+        }
+      },
+      "kan_Knda": {
+        "sentences_changed": 291,
+        "code_points": {
+          "U+00B2": 1,
+          "U+00BD": 1,
+          "U+00BE": 1,
+          "U+200C": 458,
+          "U+200D": 70
+        }
+      },
+      "tam_Taml": {
+        "sentences_changed": 6,
+        "code_points": {
+          "U+00B2": 1,
+          "U+200B": 10
+        }
+      },
+      "tel_Telu": {
+        "sentences_changed": 155,
+        "code_points": {
+          "U+00B2": 2,
+          "U+00BD": 1,
+          "U+00BE": 1,
+          "U+200B": 19,
+          "U+200C": 228
+        }
+      },
+      "mal_Mlym": {
+        "sentences_changed": 250,
+        "code_points": {
+          "U+200C": 302,
+          "U+200D": 147
+        }
+      }
+    }
+  },
+  "totals": {
+    "P_primary": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337439,
+        "graphemes": 85956,
+        "words": 25643,
+        "gpt2": 200688,
+        "o200k_base": 42247,
+        "xlm-roberta-base": 38221
+      },
+      "mar_Deva": {
+        "bytes": 355230,
+        "graphemes": 80007,
+        "words": 19036,
+        "gpt2": 212379,
+        "o200k_base": 48709,
+        "xlm-roberta-base": 37073
+      },
+      "ben_Beng": {
+        "bytes": 348380,
+        "graphemes": 81294,
+        "words": 19491,
+        "gpt2": 259641,
+        "o200k_base": 45892,
+        "xlm-roberta-base": 41739
+      },
+      "kan_Knda": {
+        "bytes": 375341,
+        "graphemes": 90371,
+        "words": 16100,
+        "gpt2": 367366,
+        "o200k_base": 52886,
+        "xlm-roberta-base": 41459
+      },
+      "tam_Taml": {
+        "bytes": 421360,
+        "graphemes": 99449,
+        "words": 16763,
+        "gpt2": 420087,
+        "o200k_base": 53122,
+        "xlm-roberta-base": 41091
+      },
+      "tel_Telu": {
+        "bytes": 353225,
+        "graphemes": 76131,
+        "words": 16936,
+        "gpt2": 350620,
+        "o200k_base": 51758,
+        "xlm-roberta-base": 39945
+      },
+      "mal_Mlym": {
+        "bytes": 411488,
+        "graphemes": 79164,
+        "words": 14924,
+        "gpt2": 409904,
+        "o200k_base": 52516,
+        "xlm-roberta-base": 41949
+      }
+    },
+    "S1_no_nfc": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337073,
+        "graphemes": 85956,
+        "words": 25643,
+        "gpt2": 200467,
+        "o200k_base": 42276,
+        "xlm-roberta-base": 38222
+      },
+      "mar_Deva": {
+        "bytes": 355230,
+        "graphemes": 80007,
+        "words": 19036,
+        "gpt2": 212379,
+        "o200k_base": 48709,
+        "xlm-roberta-base": 37073
+      },
+      "ben_Beng": {
+        "bytes": 344333,
+        "graphemes": 81294,
+        "words": 19491,
+        "gpt2": 258318,
+        "o200k_base": 45473,
+        "xlm-roberta-base": 41767
+      },
+      "kan_Knda": {
+        "bytes": 375380,
+        "graphemes": 90371,
+        "words": 16100,
+        "gpt2": 367405,
+        "o200k_base": 52904,
+        "xlm-roberta-base": 41482
+      },
+      "tam_Taml": {
+        "bytes": 421366,
+        "graphemes": 99449,
+        "words": 16763,
+        "gpt2": 420093,
+        "o200k_base": 53126,
+        "xlm-roberta-base": 41094
+      },
+      "tel_Telu": {
+        "bytes": 353240,
+        "graphemes": 76131,
+        "words": 16936,
+        "gpt2": 350635,
+        "o200k_base": 51766,
+        "xlm-roberta-base": 39950
+      },
+      "mal_Mlym": {
+        "bytes": 411500,
+        "graphemes": 79164,
+        "words": 14924,
+        "gpt2": 409916,
+        "o200k_base": 52520,
+        "xlm-roberta-base": 41956
+      }
+    },
+    "S2_no_csv_decode": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337439,
+        "graphemes": 85956,
+        "words": 25643,
+        "gpt2": 200688,
+        "o200k_base": 42247,
+        "xlm-roberta-base": 38221
+      },
+      "mar_Deva": {
+        "bytes": 355511,
+        "graphemes": 80288,
+        "words": 19046,
+        "gpt2": 212471,
+        "o200k_base": 48783,
+        "xlm-roberta-base": 37330
+      },
+      "ben_Beng": {
+        "bytes": 348729,
+        "graphemes": 81643,
+        "words": 19506,
+        "gpt2": 259769,
+        "o200k_base": 46011,
+        "xlm-roberta-base": 42118
+      },
+      "kan_Knda": {
+        "bytes": 375341,
+        "graphemes": 90371,
+        "words": 16100,
+        "gpt2": 367366,
+        "o200k_base": 52886,
+        "xlm-roberta-base": 41459
+      },
+      "tam_Taml": {
+        "bytes": 421635,
+        "graphemes": 99724,
+        "words": 16775,
+        "gpt2": 420171,
+        "o200k_base": 53195,
+        "xlm-roberta-base": 41354
+      },
+      "tel_Telu": {
+        "bytes": 353661,
+        "graphemes": 76567,
+        "words": 16938,
+        "gpt2": 350748,
+        "o200k_base": 51841,
+        "xlm-roberta-base": 40372
+      },
+      "mal_Mlym": {
+        "bytes": 411741,
+        "graphemes": 79417,
+        "words": 14930,
+        "gpt2": 409983,
+        "o200k_base": 52580,
+        "xlm-roberta-base": 42190
+      }
+    },
+    "S3_edges_kept": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337460,
+        "graphemes": 85977,
+        "words": 25643,
+        "gpt2": 200704,
+        "o200k_base": 42263,
+        "xlm-roberta-base": 38221
+      },
+      "mar_Deva": {
+        "bytes": 355443,
+        "graphemes": 80220,
+        "words": 19036,
+        "gpt2": 212588,
+        "o200k_base": 48901,
+        "xlm-roberta-base": 37073
+      },
+      "ben_Beng": {
+        "bytes": 348395,
+        "graphemes": 81309,
+        "words": 19491,
+        "gpt2": 259656,
+        "o200k_base": 45907,
+        "xlm-roberta-base": 41739
+      },
+      "kan_Knda": {
+        "bytes": 375441,
+        "graphemes": 90471,
+        "words": 16100,
+        "gpt2": 367465,
+        "o200k_base": 52957,
+        "xlm-roberta-base": 41459
+      },
+      "tam_Taml": {
+        "bytes": 421374,
+        "graphemes": 99463,
+        "words": 16763,
+        "gpt2": 420101,
+        "o200k_base": 53134,
+        "xlm-roberta-base": 41091
+      },
+      "tel_Telu": {
+        "bytes": 353263,
+        "graphemes": 76169,
+        "words": 16936,
+        "gpt2": 350657,
+        "o200k_base": 51774,
+        "xlm-roberta-base": 39945
+      },
+      "mal_Mlym": {
+        "bytes": 411497,
+        "graphemes": 79173,
+        "words": 14924,
+        "gpt2": 409913,
+        "o200k_base": 52522,
+        "xlm-roberta-base": 41949
+      }
+    },
+    "S4_spaces_collapsed": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337433,
+        "graphemes": 85950,
+        "words": 25643,
+        "gpt2": 200682,
+        "o200k_base": 42241,
+        "xlm-roberta-base": 38221
+      },
+      "mar_Deva": {
+        "bytes": 355151,
+        "graphemes": 79928,
+        "words": 19036,
+        "gpt2": 212300,
+        "o200k_base": 48632,
+        "xlm-roberta-base": 37073
+      },
+      "ben_Beng": {
+        "bytes": 348300,
+        "graphemes": 81214,
+        "words": 19491,
+        "gpt2": 259561,
+        "o200k_base": 45813,
+        "xlm-roberta-base": 41739
+      },
+      "kan_Knda": {
+        "bytes": 374964,
+        "graphemes": 89994,
+        "words": 16100,
+        "gpt2": 366989,
+        "o200k_base": 52534,
+        "xlm-roberta-base": 41459
+      },
+      "tam_Taml": {
+        "bytes": 421262,
+        "graphemes": 99351,
+        "words": 16763,
+        "gpt2": 419989,
+        "o200k_base": 53042,
+        "xlm-roberta-base": 41091
+      },
+      "tel_Telu": {
+        "bytes": 352987,
+        "graphemes": 75893,
+        "words": 16936,
+        "gpt2": 350382,
+        "o200k_base": 51528,
+        "xlm-roberta-base": 39945
+      },
+      "mal_Mlym": {
+        "bytes": 411420,
+        "graphemes": 79096,
+        "words": 14924,
+        "gpt2": 409836,
+        "o200k_base": 52452,
+        "xlm-roberta-base": 41949
+      }
+    },
+    "S5_zwsp_removed": {
+      "eng_Latn": {
+        "bytes": 132090,
+        "graphemes": 131964,
+        "words": 21901,
+        "gpt2": 27042,
+        "o200k_base": 26872,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337433,
+        "graphemes": 85954,
+        "words": 25643,
+        "gpt2": 200686,
+        "o200k_base": 42246,
+        "xlm-roberta-base": 38221
+      },
+      "mar_Deva": {
+        "bytes": 355230,
+        "graphemes": 80007,
+        "words": 19036,
+        "gpt2": 212379,
+        "o200k_base": 48709,
+        "xlm-roberta-base": 37073
+      },
+      "ben_Beng": {
+        "bytes": 348380,
+        "graphemes": 81294,
+        "words": 19491,
+        "gpt2": 259641,
+        "o200k_base": 45892,
+        "xlm-roberta-base": 41739
+      },
+      "kan_Knda": {
+        "bytes": 375341,
+        "graphemes": 90371,
+        "words": 16100,
+        "gpt2": 367366,
+        "o200k_base": 52886,
+        "xlm-roberta-base": 41459
+      },
+      "tam_Taml": {
+        "bytes": 421330,
+        "graphemes": 99439,
+        "words": 16763,
+        "gpt2": 420082,
+        "o200k_base": 53115,
+        "xlm-roberta-base": 41091
+      },
+      "tel_Telu": {
+        "bytes": 353168,
+        "graphemes": 76097,
+        "words": 16936,
+        "gpt2": 350601,
+        "o200k_base": 51738,
+        "xlm-roberta-base": 39941
+      },
+      "mal_Mlym": {
+        "bytes": 411488,
+        "graphemes": 79164,
+        "words": 14924,
+        "gpt2": 409904,
+        "o200k_base": 52516,
+        "xlm-roberta-base": 41949
+      }
+    },
+    "S6_serialized_untrimmed": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337460,
+        "graphemes": 85977,
+        "words": 25643,
+        "gpt2": 200704,
+        "o200k_base": 42263,
+        "xlm-roberta-base": 38221
+      },
+      "mar_Deva": {
+        "bytes": 355712,
+        "graphemes": 80489,
+        "words": 19046,
+        "gpt2": 212668,
+        "o200k_base": 48965,
+        "xlm-roberta-base": 37330
+      },
+      "ben_Beng": {
+        "bytes": 348729,
+        "graphemes": 81643,
+        "words": 19506,
+        "gpt2": 259769,
+        "o200k_base": 46011,
+        "xlm-roberta-base": 42118
+      },
+      "kan_Knda": {
+        "bytes": 375441,
+        "graphemes": 90471,
+        "words": 16100,
+        "gpt2": 367465,
+        "o200k_base": 52957,
+        "xlm-roberta-base": 41459
+      },
+      "tam_Taml": {
+        "bytes": 421635,
+        "graphemes": 99724,
+        "words": 16775,
+        "gpt2": 420171,
+        "o200k_base": 53195,
+        "xlm-roberta-base": 41354
+      },
+      "tel_Telu": {
+        "bytes": 353696,
+        "graphemes": 76602,
+        "words": 16938,
+        "gpt2": 350782,
+        "o200k_base": 51855,
+        "xlm-roberta-base": 40372
+      },
+      "mal_Mlym": {
+        "bytes": 411741,
+        "graphemes": 79417,
+        "words": 14930,
+        "gpt2": 409983,
+        "o200k_base": 52580,
+        "xlm-roberta-base": 42190
+      }
+    },
+    "V0_raw": {
+      "eng_Latn": {
+        "bytes": 132096,
+        "graphemes": 131966,
+        "words": 21901,
+        "gpt2": 27044,
+        "o200k_base": 26873,
+        "xlm-roberta-base": 30661
+      },
+      "hin_Deva": {
+        "bytes": 337094,
+        "graphemes": 85977,
+        "words": 25643,
+        "gpt2": 200483,
+        "o200k_base": 42292,
+        "xlm-roberta-base": 38222
+      },
+      "mar_Deva": {
+        "bytes": 355712,
+        "graphemes": 80489,
+        "words": 19046,
+        "gpt2": 212668,
+        "o200k_base": 48965,
+        "xlm-roberta-base": 37330
+      },
+      "ben_Beng": {
+        "bytes": 344682,
+        "graphemes": 81643,
+        "words": 19506,
+        "gpt2": 258446,
+        "o200k_base": 45592,
+        "xlm-roberta-base": 42146
+      },
+      "kan_Knda": {
+        "bytes": 375480,
+        "graphemes": 90471,
+        "words": 16100,
+        "gpt2": 367504,
+        "o200k_base": 52975,
+        "xlm-roberta-base": 41482
+      },
+      "tam_Taml": {
+        "bytes": 421641,
+        "graphemes": 99724,
+        "words": 16775,
+        "gpt2": 420177,
+        "o200k_base": 53199,
+        "xlm-roberta-base": 41357
+      },
+      "tel_Telu": {
+        "bytes": 353711,
+        "graphemes": 76602,
+        "words": 16938,
+        "gpt2": 350797,
+        "o200k_base": 51863,
+        "xlm-roberta-base": 40377
+      },
+      "mal_Mlym": {
+        "bytes": 411753,
+        "graphemes": 79417,
+        "words": 14930,
+        "gpt2": 409995,
+        "o200k_base": 52584,
+        "xlm-roberta-base": 42197
+      }
+    }
+  }
+}

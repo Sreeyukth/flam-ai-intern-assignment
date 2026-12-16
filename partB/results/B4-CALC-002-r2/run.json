@@ -1,0 +1,33 @@
+{
+  "exp_id": "B4-CALC-002-r2",
+  "note": "",
+  "command": "submission/.venv/bin/python submission/partB/calculations/b4_check.py --csv bench/bench_log.csv --independent submission/partB/results/B1-CALC-002/independent/independent.json --out submission/partB/results/B4-CALC-002-r2/check/b4_check.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T12:13:19+00:00",
+  "duration_s": 0.027,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "bench/bench_log.csv": "e6081ebfb5898b871929773c24ae1192dcd2e1cc6bf00aea647683ad39e98b89",
+    "submission/partB/results/B1-CALC-002/independent/independent.json": "b5557c8d4ba235edc3da77ae85762f01e4f129965fd398a3dba9ece79d528d54"
+  },
+  "hashed_dirs": {},
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

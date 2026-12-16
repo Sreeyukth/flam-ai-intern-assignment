@@ -1,0 +1,11 @@
+id,hin_original,claude_gloss_of_hin,eng_original_same_line,claude_claimed_match,gloss_correct (Y/N),your_translation_if_wrong,same_meaning_as_eng_line (N or none)
+S01,मुझे सुबह की चाय बहुत पसंद है।,I really like morning tea,Bengaluru International Airport handled record traffic in March.,none,,,
+S02,बेंगलुरु में आज हल्की बारिश हो रही है।,It's raining lightly in Bengaluru today,The Quarterly Review meeting moved to Thursday.,none,,,
+S03,यह किताब मैंने कल ही खरीदी थी।,I bought this book just yesterday,I bought this book yesterday from a small shop near MG Road.,line 3 (partial; eng has extra content),,,
+S04,हम अगले हफ़्ते मैसूर जा रहे हैं।,We're going to Mysuru next week,Children are playing cricket on the ground.,line 8,,,
+S05,क्या तुमने खाना खा लिया?,Have you eaten?,The train arrived exactly on time.,none,,,
+S06,ट्रेन ठीक समय पर पहुँची।,The train arrived right on time,NASA and ISRO announced a joint mission update.,line 5,,,
+S07,बच्चे मैदान में क्रिकेट खेल रहे हैं।,Children are playing cricket in the field,Please keep the books  in the cupboard.,line 4,,,
+S08,मुझे थोड़ा पानी चाहिए।,I need a little water,We are visiting Mysuru next week.,none,,,
+S09,आज दफ़्तर में बहुत काम था।,There was a lot of work at the office today,Do you want tea or coffee?,none,,,
+S10,किताबें  अलमारी में रखी हैं।,The books are kept in the cupboard,The GPU cluster ran out of memory during the night job.,line 7,,,

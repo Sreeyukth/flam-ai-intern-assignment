@@ -1,0 +1,93 @@
+{
+  "units": "1 GB = 1e9 B (ASSUMED)",
+  "block_tokens_assumed": 16,
+  "inputs": {
+    "params": 4200000000.0,
+    "layers": 28,
+    "q_heads": 24,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "d_model": 3072,
+    "weight_bytes_per_param": 2,
+    "kv_bytes_per_elem": 2,
+    "gpu_gb": 24.0,
+    "gpu_memory_utilization": 0.92,
+    "overhead_gb": 1.6,
+    "max_model_len": 4096
+  },
+  "result": {
+    "kv_bytes_per_token": 114688,
+    "engine_budget_bytes": 22080000000.0,
+    "weight_bytes": 8400000000.0,
+    "overhead_bytes": 1600000000.0,
+    "kv_pool_bytes": 12080000000.0,
+    "token_capacity": 105329,
+    "sequences_exact": 25.71514674595424,
+    "full_sequences": 25,
+    "block_capacity": 6583,
+    "full_sequences_by_blocks": 25
+  },
+  "no_gqa_bytes_per_token": 344064,
+  "sensitivity": {
+    "decimal_GB": {
+      "kv_bytes_per_token": 114688,
+      "engine_budget_bytes": 22080000000.0,
+      "weight_bytes": 8400000000.0,
+      "overhead_bytes": 1600000000.0,
+      "kv_pool_bytes": 12080000000.0,
+      "token_capacity": 105329,
+      "sequences_exact": 25.71514674595424,
+      "full_sequences": 25,
+      "block_capacity": 6583,
+      "full_sequences_by_blocks": 25
+    },
+    "binary_GiB": {
+      "kv_bytes_per_token": 114688,
+      "engine_budget_bytes": 23708219473.920002,
+      "weight_bytes": 8400000000.0,
+      "overhead_bytes": 1717986918.4,
+      "kv_pool_bytes": 13590232555.520002,
+      "token_capacity": 118497,
+      "sequences_exact": 28.930035138811387,
+      "full_sequences": 28,
+      "block_capacity": 7406,
+      "full_sequences_by_blocks": 28
+    },
+    "params_4.15B": {
+      "kv_bytes_per_token": 114688,
+      "engine_budget_bytes": 22080000000.0,
+      "weight_bytes": 8300000000.0,
+      "overhead_bytes": 1600000000.0,
+      "kv_pool_bytes": 12180000000.0,
+      "token_capacity": 106201,
+      "sequences_exact": 25.928020477294922,
+      "full_sequences": 25,
+      "block_capacity": 6637,
+      "full_sequences_by_blocks": 25
+    },
+    "params_4.25B": {
+      "kv_bytes_per_token": 114688,
+      "engine_budget_bytes": 22080000000.0,
+      "weight_bytes": 8500000000.0,
+      "overhead_bytes": 1600000000.0,
+      "kv_pool_bytes": 11980000000.0,
+      "token_capacity": 104457,
+      "sequences_exact": 25.50227301461356,
+      "full_sequences": 25,
+      "block_capacity": 6528,
+      "full_sequences_by_blocks": 25
+    },
+    "kv_fp8": {
+      "kv_bytes_per_token": 57344,
+      "engine_budget_bytes": 22080000000.0,
+      "weight_bytes": 8400000000.0,
+      "overhead_bytes": 1600000000.0,
+      "kv_pool_bytes": 12080000000.0,
+      "token_capacity": 210658,
+      "sequences_exact": 51.43029349190848,
+      "full_sequences": 51,
+      "block_capacity": 13166,
+      "full_sequences_by_blocks": 51
+    }
+  }
+}

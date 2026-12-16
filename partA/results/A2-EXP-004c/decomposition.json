@@ -1,0 +1,140 @@
+{
+  "encoding": "gpt2",
+  "preprocessing": "strip, skip blank, NFC, lower(), split(' '), len() (original fertility.py, no H1/H2 fixes)",
+  "languages": {
+    "eng": {
+      "per_line": {
+        "tokens": [
+          12,
+          9,
+          13,
+          8,
+          7,
+          11,
+          10,
+          9,
+          7,
+          13
+        ],
+        "words": [
+          8,
+          7,
+          12,
+          7,
+          6,
+          8,
+          8,
+          6,
+          6,
+          11
+        ],
+        "chars": [
+          64,
+          47,
+          60,
+          43,
+          34,
+          47,
+          39,
+          33,
+          26,
+          55
+        ]
+      },
+      "totals": {
+        "tokens": 99,
+        "words": 79,
+        "chars": 448,
+        "lines": 10
+      },
+      "tok_per_word": {
+        "per_line_mean": 1.2652056277056276,
+        "pooled": 1.2531645569620253,
+        "gap_P_minus_M": -0.012041070743602278,
+        "cov_identity": -0.012041070743602396,
+        "identity_residual": 1.1796119636642288e-16,
+        "rel_gap": -0.009517085981855786
+      },
+      "tok_per_char": {
+        "per_line_mean": 0.2256359380861302,
+        "pooled": 0.22098214285714285,
+        "gap_P_minus_M": -0.004653795228987345,
+        "cov_identity": -0.004653795228987328,
+        "identity_residual": -1.734723475976807e-17,
+        "rel_gap": -0.02062523934999614
+      }
+    },
+    "hin": {
+      "per_line": {
+        "tokens": [
+          47,
+          61,
+          47,
+          51,
+          34,
+          40,
+          59,
+          35,
+          40,
+          45
+        ],
+        "words": [
+          7,
+          8,
+          7,
+          7,
+          5,
+          5,
+          7,
+          4,
+          6,
+          6
+        ],
+        "chars": [
+          30,
+          38,
+          30,
+          32,
+          24,
+          24,
+          36,
+          22,
+          26,
+          28
+        ]
+      },
+      "totals": {
+        "tokens": 459,
+        "words": 62,
+        "chars": 290,
+        "lines": 10
+      },
+      "tok_per_word": {
+        "per_line_mean": 7.44845238095238,
+        "pooled": 7.403225806451613,
+        "gap_P_minus_M": -0.04522657450076739,
+        "cov_identity": -0.04522657450076804,
+        "identity_residual": 6.453171330633722e-16,
+        "rel_gap": -0.006071942490553265
+      },
+      "tok_per_char": {
+        "per_line_mean": 1.5791082199963777,
+        "pooled": 1.5827586206896551,
+        "gap_P_minus_M": 0.003650400693277378,
+        "cov_identity": 0.0036504006932772813,
+        "identity_residual": 9.6710833785707e-17,
+        "rel_gap": 0.002311684941571485
+      }
+    }
+  },
+  "ratios": {
+    "hin/eng tok_per_word": {
+      "mean": 5.887147684016937,
+      "pooled": 5.907624633431085
+    },
+    "hin/eng tok_per_char": {
+      "mean": 6.998478315956908,
+      "pooled": 7.162382445141066
+    }
+  }
+}

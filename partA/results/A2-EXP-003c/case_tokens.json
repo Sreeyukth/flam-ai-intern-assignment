@@ -1,0 +1,293 @@
+{
+  "corpus": "corpus_sample/eng_sample.txt",
+  "tokenizer": "gpt2",
+  "total_cased": 96,
+  "total_lower": 99,
+  "lines": [
+    {
+      "line": 1,
+      "cased_tokens": 12,
+      "lower_tokens": 12,
+      "cased_pieces": [
+        "B",
+        "eng",
+        "al",
+        "uru",
+        " International",
+        " Airport",
+        " handled",
+        " record",
+        " traffic",
+        " in",
+        " March",
+        "."
+      ],
+      "lower_pieces": [
+        "b",
+        "eng",
+        "al",
+        "uru",
+        " international",
+        " airport",
+        " handled",
+        " record",
+        " traffic",
+        " in",
+        " march",
+        "."
+      ]
+    },
+    {
+      "line": 2,
+      "cased_tokens": 8,
+      "lower_tokens": 9,
+      "cased_pieces": [
+        "The",
+        " Quarterly",
+        " Review",
+        " meeting",
+        " moved",
+        " to",
+        " Thursday",
+        "."
+      ],
+      "lower_pieces": [
+        "the",
+        " quarterly",
+        " review",
+        " meeting",
+        " moved",
+        " to",
+        " th",
+        "ursday",
+        "."
+      ]
+    },
+    {
+      "line": 3,
+      "cased_tokens": 13,
+      "lower_tokens": 13,
+      "cased_pieces": [
+        "I",
+        " bought",
+        " this",
+        " book",
+        " yesterday",
+        " from",
+        " a",
+        " small",
+        " shop",
+        " near",
+        " MG",
+        " Road",
+        "."
+      ],
+      "lower_pieces": [
+        "i",
+        " bought",
+        " this",
+        " book",
+        " yesterday",
+        " from",
+        " a",
+        " small",
+        " shop",
+        " near",
+        " mg",
+        " road",
+        "."
+      ]
+    },
+    {
+      "line": 4,
+      "cased_tokens": 8,
+      "lower_tokens": 8,
+      "cased_pieces": [
+        "Children",
+        " are",
+        " playing",
+        " cricket",
+        " on",
+        " the",
+        " ground",
+        "."
+      ],
+      "lower_pieces": [
+        "children",
+        " are",
+        " playing",
+        " cricket",
+        " on",
+        " the",
+        " ground",
+        "."
+      ]
+    },
+    {
+      "line": 5,
+      "cased_tokens": 7,
+      "lower_tokens": 7,
+      "cased_pieces": [
+        "The",
+        " train",
+        " arrived",
+        " exactly",
+        " on",
+        " time",
+        "."
+      ],
+      "lower_pieces": [
+        "the",
+        " train",
+        " arrived",
+        " exactly",
+        " on",
+        " time",
+        "."
+      ]
+    },
+    {
+      "line": 6,
+      "cased_tokens": 10,
+      "lower_tokens": 11,
+      "cased_pieces": [
+        "NASA",
+        " and",
+        " IS",
+        "RO",
+        " announced",
+        " a",
+        " joint",
+        " mission",
+        " update",
+        "."
+      ],
+      "lower_pieces": [
+        "n",
+        "asa",
+        " and",
+        " is",
+        "ro",
+        " announced",
+        " a",
+        " joint",
+        " mission",
+        " update",
+        "."
+      ]
+    },
+    {
+      "line": 7,
+      "cased_tokens": 10,
+      "lower_tokens": 10,
+      "cased_pieces": [
+        "Please",
+        " keep",
+        " the",
+        " books",
+        " ",
+        " in",
+        " the",
+        " cup",
+        "board",
+        "."
+      ],
+      "lower_pieces": [
+        "please",
+        " keep",
+        " the",
+        " books",
+        " ",
+        " in",
+        " the",
+        " cup",
+        "board",
+        "."
+      ]
+    },
+    {
+      "line": 8,
+      "cased_tokens": 9,
+      "lower_tokens": 9,
+      "cased_pieces": [
+        "We",
+        " are",
+        " visiting",
+        " M",
+        "ys",
+        "uru",
+        " next",
+        " week",
+        "."
+      ],
+      "lower_pieces": [
+        "we",
+        " are",
+        " visiting",
+        " my",
+        "sur",
+        "u",
+        " next",
+        " week",
+        "."
+      ]
+    },
+    {
+      "line": 9,
+      "cased_tokens": 7,
+      "lower_tokens": 7,
+      "cased_pieces": [
+        "Do",
+        " you",
+        " want",
+        " tea",
+        " or",
+        " coffee",
+        "?"
+      ],
+      "lower_pieces": [
+        "do",
+        " you",
+        " want",
+        " tea",
+        " or",
+        " coffee",
+        "?"
+      ]
+    },
+    {
+      "line": 10,
+      "cased_tokens": 12,
+      "lower_tokens": 13,
+      "cased_pieces": [
+        "The",
+        " GPU",
+        " cluster",
+        " ran",
+        " out",
+        " of",
+        " memory",
+        " during",
+        " the",
+        " night",
+        " job",
+        "."
+      ],
+      "lower_pieces": [
+        "the",
+        " g",
+        "pu",
+        " cluster",
+        " ran",
+        " out",
+        " of",
+        " memory",
+        " during",
+        " the",
+        " night",
+        " job",
+        "."
+      ]
+    }
+  ]
+}

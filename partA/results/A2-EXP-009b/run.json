@@ -1,0 +1,49 @@
+{
+  "exp_id": "A2-EXP-009b",
+  "note": "E-026 extension, route 1, FLORES devtest nfc, 8 languages",
+  "command": "submission/.venv/bin/python submission/partA/scripts/chat_template_overhead.py --corpus eng_Latn=submission/partA/data/flores200/nfc/eng_Latn.devtest --corpus hin_Deva=submission/partA/data/flores200/nfc/hin_Deva.devtest --corpus mar_Deva=submission/partA/data/flores200/nfc/mar_Deva.devtest --corpus ben_Beng=submission/partA/data/flores200/nfc/ben_Beng.devtest --corpus kan_Knda=submission/partA/data/flores200/nfc/kan_Knda.devtest --corpus tam_Taml=submission/partA/data/flores200/nfc/tam_Taml.devtest --corpus tel_Telu=submission/partA/data/flores200/nfc/tel_Telu.devtest --corpus mal_Mlym=submission/partA/data/flores200/nfc/mal_Mlym.devtest --out submission/partA/results/A2-EXP-009b/overhead/overhead.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T11:09:14+00:00",
+  "duration_s": 2.824,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": null,
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/data/flores200/nfc/eng_Latn.devtest": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+    "submission/partA/data/flores200/nfc/hin_Deva.devtest": "2f872efb379a33e72d3ffeb8d2816fbd38fe812ebf207474299e26a9259f3ed7",
+    "submission/partA/data/flores200/nfc/mar_Deva.devtest": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+    "submission/partA/data/flores200/nfc/ben_Beng.devtest": "1a9eb2414d9a183d259dd8c025480759602fc3db49787accc5374c8edfacfecb",
+    "submission/partA/data/flores200/nfc/kan_Knda.devtest": "aebff045e84f7da1351e8d186e51875f2daa0c4dcc30d108e4c209b9c5e2df9d",
+    "submission/partA/data/flores200/nfc/tam_Taml.devtest": "374e127bb2406d2447fd12a48712d151febdd881cefd3a73c43a9e419a2ce07f",
+    "submission/partA/data/flores200/nfc/tel_Telu.devtest": "134074df4fd8922090ddb4219a98f04d1a4e15619431dd8e54582b61c7576065",
+    "submission/partA/data/flores200/nfc/mal_Mlym.devtest": "b699f0c428a83c8a73acba53db32b2ffb72585a10a30dd5d6d95948bb2d53e98"
+  },
+  "hashed_dirs": {
+    "~/.cache/huggingface/hub/models--Qwen--Qwen2.5-0.5B-Instruct/snapshots/7ae557604adf67be50417f59c2c2f167def9a775": {
+      "config.json": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45",
+      "generation_config.json": "e558847a8b4402616f1273797b015104dc266fe4b520056fca88823ba8f8ebe6",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model.safetensors": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}

@@ -1,0 +1,198 @@
+{
+  "engine_assumption": "vLLM (spec names max_model_len, gpu_memory_utilization; engine not named)",
+  "primary_metric": "vllm:num_requests_running (Gauge; same name in V0 and V1)",
+  "companion_metric": "vllm:num_preemptions_total as scraped (V1 code name vllm:num_preemptions)",
+  "token_capacity": 105329,
+  "concurrency": 25,
+  "prompt_fit": 29,
+  "observed_in_csv": {
+    "16": {
+      "wall_clock_s": 49.97,
+      "preempted_seqs": 0,
+      "n_minus_preempted": 16,
+      "kv_cache_util_peak": 0.62
+    },
+    "24": {
+      "wall_clock_s": 61.16,
+      "preempted_seqs": 0,
+      "n_minus_preempted": 24,
+      "kv_cache_util_peak": 0.93
+    },
+    "32": {
+      "wall_clock_s": 94.71,
+      "preempted_seqs": 7,
+      "n_minus_preempted": 25,
+      "kv_cache_util_peak": 0.97
+    },
+    "48": {
+      "wall_clock_s": 151.41,
+      "preempted_seqs": 23,
+      "n_minus_preempted": 25,
+      "kv_cache_util_peak": 0.97
+    }
+  },
+  "predicted_metric": {
+    "16": {
+      "kv_demand_tokens": 65536,
+      "fits": true,
+      "peak_running_range": [
+        16,
+        16
+      ],
+      "running_before_wave1_ends": 16,
+      "waiting_during_wave1_range": [
+        0,
+        0
+      ],
+      "two_wave_phases_model": [
+        {
+          "wave": 1,
+          "requests": 16,
+          "duration_s": 49.97
+        }
+      ],
+      "predicted_end_s": 49.97,
+      "preemptions_total_increase_at_least_if_csv_is_engine_count": 0,
+      "gap_vs_observed_wall_s": 0.0
+    },
+    "24": {
+      "kv_demand_tokens": 98304,
+      "fits": true,
+      "peak_running_range": [
+        24,
+        24
+      ],
+      "running_before_wave1_ends": 24,
+      "waiting_during_wave1_range": [
+        0,
+        0
+      ],
+      "two_wave_phases_model": [
+        {
+          "wave": 1,
+          "requests": 24,
+          "duration_s": 61.16
+        }
+      ],
+      "predicted_end_s": 61.16,
+      "preemptions_total_increase_at_least_if_csv_is_engine_count": 0,
+      "gap_vs_observed_wall_s": 0.0
+    },
+    "32": {
+      "kv_demand_tokens": 131072,
+      "fits": false,
+      "peak_running_range": [
+        26,
+        29
+      ],
+      "running_before_wave1_ends": 25,
+      "waiting_during_wave1_range": [
+        3,
+        7
+      ],
+      "two_wave_phases_model": [
+        {
+          "wave": 1,
+          "requests": 25,
+          "duration_s": 62.56
+        },
+        {
+          "wave": 2,
+          "requests": 7,
+          "duration_s": 34.47
+        }
+      ],
+      "predicted_end_s": 97.03,
+      "preemptions_total_increase_at_least_if_csv_is_engine_count": 7,
+      "staircase_wave1": [
+        {
+          "running": 29,
+          "first_step": 0,
+          "last_step": 48
+        },
+        {
+          "running": 28,
+          "first_step": 49,
+          "last_step": 177
+        },
+        {
+          "running": 27,
+          "first_step": 178,
+          "last_step": 317
+        },
+        {
+          "running": 26,
+          "first_step": 318,
+          "last_step": 467
+        },
+        {
+          "running": 25,
+          "first_step": 468,
+          "last_step": 512
+        }
+      ],
+      "running_at_median_decode_step": 27,
+      "itl_implied_running": 26.78,
+      "running_after_wave1": 7,
+      "gap_vs_observed_wall_s": -2.32
+    },
+    "48": {
+      "kv_demand_tokens": 196608,
+      "fits": false,
+      "peak_running_range": [
+        26,
+        29
+      ],
+      "running_before_wave1_ends": 25,
+      "waiting_during_wave1_range": [
+        19,
+        23
+      ],
+      "two_wave_phases_model": [
+        {
+          "wave": 1,
+          "requests": 25,
+          "duration_s": 62.56
+        },
+        {
+          "wave": 2,
+          "requests": 23,
+          "duration_s": 59.76
+        }
+      ],
+      "predicted_end_s": 122.32,
+      "preemptions_total_increase_at_least_if_csv_is_engine_count": 23,
+      "staircase_wave1": [
+        {
+          "running": 29,
+          "first_step": 0,
+          "last_step": 48
+        },
+        {
+          "running": 28,
+          "first_step": 49,
+          "last_step": 177
+        },
+        {
+          "running": 27,
+          "first_step": 178,
+          "last_step": 317
+        },
+        {
+          "running": 26,
+          "first_step": 318,
+          "last_step": 467
+        },
+        {
+          "running": 25,
+          "first_step": 468,
+          "last_step": 512
+        }
+      ],
+      "running_at_median_decode_step": 27,
+      "itl_implied_running": 25.96,
+      "running_after_wave1": 23,
+      "gap_vs_observed_wall_s": 29.09
+    }
+  }
+}

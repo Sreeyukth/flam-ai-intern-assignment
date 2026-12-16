@@ -1,0 +1,39 @@
+cells with any normalized-string difference (sentence ids):
+  ('P_primary', 'mal_Mlym') 2 [49, 520]
+  ('P_primary', 'mar_Deva') 3 [334, 344, 533]
+  ('S1_no_nfc', 'ben_Beng') 11 [539, 542, 543, 544, 546, 549, 563, 567, 577, 580, 858]
+  ('S1_no_nfc', 'kan_Knda') 7 [215, 321, 730, 879, 881, 898, 972]
+  ('S1_no_nfc', 'mal_Mlym') 6 [49, 369, 468, 520, 559, 1000]
+  ('S1_no_nfc', 'mar_Deva') 3 [334, 344, 533]
+  ('S1_no_nfc', 'tam_Taml') 2 [103, 868]
+  ('S1_no_nfc', 'tel_Telu') 1 [855]
+  ('S2_no_csv_decode', 'mal_Mlym') 2 [49, 520]
+  ('S2_no_csv_decode', 'mar_Deva') 3 [334, 344, 533]
+  ('S3_edges_kept', 'mal_Mlym') 2 [49, 520]
+  ('S3_edges_kept', 'mar_Deva') 3 [334, 344, 533]
+  ('S4_spaces_collapsed', 'mal_Mlym') 2 [49, 520]
+  ('S4_spaces_collapsed', 'mar_Deva') 3 [334, 344, 533]
+  ('S5_zwsp_removed', 'mal_Mlym') 2 [49, 520]
+  ('S5_zwsp_removed', 'mar_Deva') 3 [334, 344, 533]
+  ('S6_serialized_untrimmed', 'mal_Mlym') 2 [49, 520]
+  ('S6_serialized_untrimmed', 'mar_Deva') 3 [334, 344, 533]
+  ('V0_raw', 'ben_Beng') 11 [539, 542, 543, 544, 546, 549, 563, 567, 577, 580, 858]
+  ('V0_raw', 'kan_Knda') 7 [215, 321, 730, 879, 881, 898, 972]
+  ('V0_raw', 'mal_Mlym') 6 [49, 369, 468, 520, 559, 1000]
+  ('V0_raw', 'mar_Deva') 3 [334, 344, 533]
+  ('V0_raw', 'tam_Taml') 2 [103, 868]
+  ('V0_raw', 'tel_Telu') 1 [855]
+
+S1_no_nfc span catalogue: (lang, HF span, SP span) -> occurrences
+  ('ben_Beng', 'U+09C7 U+09BE', 'U+09CB') 22
+  ('ben_Beng', 'U+09C7 U+09D7', 'U+09CC') 2
+  ('kan_Knda', 'U+0CBF U+0CD5', 'U+0CC0') 3
+  ('kan_Knda', 'U+0CC6 U+0CC2', 'U+0CCA') 3
+  ('kan_Knda', 'U+0CC6 U+0CC2 U+0CD5', 'U+0CCB') 2
+  ('kan_Knda', 'U+0CC6 U+0CD5', 'U+0CC7') 3
+  ('mal_Mlym', 'U+0022', 'U+0027 U+0027') 2
+  ('mal_Mlym', 'U+0D46 U+0D3E', 'U+0D4A') 1
+  ('mal_Mlym', 'U+0D47 U+0D3E', 'U+0D4B') 3
+  ('mar_Deva', 'U+0022', 'U+0027 U+0027') 5
+  ('tam_Taml', 'U+0BC6 U+0BBE', 'U+0BCA') 2
+  ('tel_Telu', 'U+0C46 U+0C56', 'U+0C48') 5

@@ -1,0 +1,9 @@
+P_primary: indic-bert content tokens (parity vs eng_Latn); keep_accents=True
+eng_Latn      30363 ( 1.000)  default-settings   30338  roundtrip exact/own-norm/other 0/1006/6
+hin_Deva      32272 ( 1.063)  default-settings   43480  roundtrip exact/own-norm/other 965/47/0
+mar_Deva      28716 ( 0.946)  default-settings   44486  roundtrip exact/own-norm/other 875/137/0
+ben_Beng      27774 ( 0.915)  default-settings   47476  roundtrip exact/own-norm/other 882/127/3
+kan_Knda      27455 ( 0.904)  default-settings   51587  roundtrip exact/own-norm/other 524/488/0
+tam_Taml      28097 ( 0.925)  default-settings   56449  roundtrip exact/own-norm/other 876/136/0
+tel_Telu      27245 ( 0.897)  default-settings   48219  roundtrip exact/own-norm/other 649/363/0
+mal_Mlym      27682 ( 0.912)  default-settings   56102  roundtrip exact/own-norm/other 696/316/0

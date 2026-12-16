@@ -1,0 +1,11 @@
+--- fertility.py	2026-07-13 18:46:00
++++ submission/partA/experiments/A2-EXP-008/fertility_f4a_nostrip.py	2026-12-14 13:52:23
+@@ -42,7 +42,7 @@
+     lines = []
+     with open(path, "r", encoding="utf-8") as f:
+         for raw in f:
+-            line = raw.strip()
++            line = raw  # A2-EXP-008 (F4a): was raw.strip()
+             if not line:
+                 continue
+             # normalize just in case -- some corpora are messy

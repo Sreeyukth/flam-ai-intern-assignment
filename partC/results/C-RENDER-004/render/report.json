@@ -1,0 +1,43 @@
+{
+  "memo_lines": 44,
+  "memo_bytes": 3692,
+  "results": [
+    {
+      "renderer": "weasyprint",
+      "setting": "letter_11pt_1in",
+      "pages": 1,
+      "last_page_body_fill": 0.892,
+      "submission_setting": true
+    },
+    {
+      "renderer": "weasyprint",
+      "setting": "letter_12pt_1in",
+      "pages": 2,
+      "last_page_body_fill": 0.088,
+      "submission_setting": false
+    },
+    {
+      "renderer": "weasyprint",
+      "setting": "A4_11pt_2cm",
+      "pages": 1,
+      "last_page_body_fill": 0.793,
+      "submission_setting": false
+    },
+    {
+      "renderer": "weasyprint",
+      "setting": "A4_12pt_2.5cm",
+      "pages": 2,
+      "last_page_body_fill": 0.102,
+      "submission_setting": false
+    },
+    {
+      "renderer": "libreoffice (ignores @page: A4, 1in margins, own block spacing)",
+      "setting": "letter_12pt_1in.html",
+      "pages": 2,
+      "last_page_bottom_pt": [
+        761.6,
+        345.3
+      ]
+    }
+  ]
+}

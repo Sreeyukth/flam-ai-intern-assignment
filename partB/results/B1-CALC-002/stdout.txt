@@ -1,0 +1,12 @@
+exact: 114688 B/token; pool 12080000000 B; tokens 11796875/112 = 105329.2411; sequences 25.7151
+log-only capacity range: 105,138.0 .. 105,703.2 tokens (from 8 runs)
+   bs   8 P  512 util 0.06: 94,523 .. 111,709
+   bs  16 P  512 util 0.12: 98,304 .. 106,852
+   bs  32 P  512 util 0.23: 104,579 .. 109,227
+   bs  64 P  512 util 0.47: 103,478 .. 105,703
+   bs   4 P 3584 util 0.16: 99,297 .. 105,703
+   bs   8 P 3584 util 0.31: 104,025 .. 107,436
+   bs  16 P 3584 util 0.62: 104,858 .. 106,563
+   bs  24 P 3584 util 0.93: 105,138 .. 106,275
+spec capacity 105,329.2 inside: True; GiB capacity 118,497.4 inside: False
+implied non-KV overhead: 1.5571 .. 1.6219 GB (spec: ~1.6)

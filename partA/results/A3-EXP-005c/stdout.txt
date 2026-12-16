@@ -1,0 +1,74 @@
+{
+  "variant_text_hashes_match_audit": true,
+  "n_variant_cells": 64,
+  "hash_mismatches": [],
+  "token_totals_cells_compared": 64,
+  "token_totals_differences": [
+    {
+      "cell": "S1_no_nfc/ben_Beng",
+      "crosscheck": 27774,
+      "benchmark": 27802
+    },
+    {
+      "cell": "S1_no_nfc/kan_Knda",
+      "crosscheck": 27455,
+      "benchmark": 27481
+    },
+    {
+      "cell": "S1_no_nfc/tam_Taml",
+      "crosscheck": 28097,
+      "benchmark": 28101
+    },
+    {
+      "cell": "S1_no_nfc/tel_Telu",
+      "crosscheck": 27245,
+      "benchmark": 27254
+    },
+    {
+      "cell": "S1_no_nfc/mal_Mlym",
+      "crosscheck": 27682,
+      "benchmark": 27687
+    },
+    {
+      "cell": "V0_raw/ben_Beng",
+      "crosscheck": 28095,
+      "benchmark": 28123
+    },
+    {
+      "cell": "V0_raw/kan_Knda",
+      "crosscheck": 27455,
+      "benchmark": 27481
+    },
+    {
+      "cell": "V0_raw/tam_Taml",
+      "crosscheck": 28348,
+      "benchmark": 28352
+    },
+    {
+      "cell": "V0_raw/tel_Telu",
+      "crosscheck": 27673,
+      "benchmark": 27682
+    },
+    {
+      "cell": "V0_raw/mal_Mlym",
+      "crosscheck": 27918,
+      "benchmark": 27923
+    }
+  ],
+  "primary_parity_point_max_abs_diff": 0.0,
+  "bootstrap_same_seed_ci_max_abs_diff": 0.0,
+  "bootstrap_other_seed": {
+    "seed": 20261215,
+    "max_relative_endpoint_shift_parity": 0.00044589902464594943,
+    "cell": "parity|P_primary|mar_Deva|indic-bert"
+  }
+}
+eng_Latn: default tokens 30338 (benchmark 30338); marks in {} keep-decode {} default-decode {}; ZW {'U+200C': {}, 'U+200D': {}}
+hin_Deva: default tokens 43480 (benchmark 43480); marks in {'Mn': 20529, 'Mc': 19916} keep-decode {'Mn': 20529, 'Mc': 19916} default-decode {}; ZW {'U+200C': {}, 'U+200D': {'to_space': 2}}
+mar_Deva: default tokens 44486 (benchmark 44486); marks in {'Mn': 20581, 'Mc': 23188} keep-decode {'Mn': 20581, 'Mc': 23188} default-decode {}; ZW {'U+200C': {}, 'U+200D': {'to_space': 27}}
+ben_Beng: default tokens 47476 (benchmark 47476); marks in {'Mc': 28208, 'Mn': 12913} keep-decode {'Mc': 28208, 'Mn': 12913} default-decode {}; ZW {'U+200C': {'to_space': 9}, 'U+200D': {'to_space': 2}}
+kan_Knda: default tokens 51587 (benchmark 51587); marks in {'Mc': 21585, 'Mn': 25543} keep-decode {'Mc': 21585, 'Mn': 25543} default-decode {}; ZW {'U+200C': {'to_space': 458}, 'U+200D': {'to_space': 70}}
+tam_Taml: default tokens 56449 (benchmark 56449); marks in {'Mn': 22732, 'Mc': 31675} keep-decode {'Mn': 22732, 'Mc': 31675} default-decode {}; ZW {'U+200C': {}, 'U+200D': {}}
+tel_Telu: default tokens 48219 (benchmark 48219); marks in {'Mn': 34716, 'Mc': 12750} keep-decode {'Mn': 34716, 'Mc': 12750} default-decode {}; ZW {'U+200C': {'to_space': 228}, 'U+200D': {}}
+mal_Mlym: default tokens 56102 (benchmark 56102); marks in {'Mn': 27683, 'Mc': 25344} keep-decode {'Mn': 27683, 'Mc': 25344} default-decode {}; ZW {'U+200C': {'to_space': 302}, 'U+200D': {'to_space': 147}}
+CROSSCHECK FAIL

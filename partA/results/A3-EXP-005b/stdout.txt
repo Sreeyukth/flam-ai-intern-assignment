@@ -1,0 +1,13 @@
+P_primary: parity vs eng_Latn [95% article-bootstrap CI], B=10000, seed=20261214
+eng_Latn   gpt2=1.000 [1.000,1.000]  o200k_base=1.000 [1.000,1.000]  xlm-roberta-base=1.000 [1.000,1.000]  indic-bert=1.000 [1.000,1.000]
+hin_Deva   gpt2=7.421 [7.304,7.537]  o200k_base=1.572 [1.554,1.590]  xlm-roberta-base=1.247 [1.233,1.260]  indic-bert=1.063 [1.050,1.076]
+mar_Deva   gpt2=7.853 [7.739,7.966]  o200k_base=1.813 [1.793,1.833]  xlm-roberta-base=1.209 [1.196,1.222]  indic-bert=0.946 [0.936,0.956]
+ben_Beng   gpt2=9.601 [9.458,9.744]  o200k_base=1.708 [1.688,1.727]  xlm-roberta-base=1.361 [1.347,1.376]  indic-bert=0.915 [0.904,0.925]
+kan_Knda   gpt2=13.584 [13.382,13.787]  o200k_base=1.968 [1.944,1.992]  xlm-roberta-base=1.352 [1.335,1.369]  indic-bert=0.904 [0.894,0.915]
+tam_Taml   gpt2=15.533 [15.298,15.762]  o200k_base=1.977 [1.951,2.002]  xlm-roberta-base=1.340 [1.324,1.356]  indic-bert=0.925 [0.916,0.935]
+tel_Telu   gpt2=12.965 [12.756,13.171]  o200k_base=1.926 [1.900,1.953]  xlm-roberta-base=1.303 [1.285,1.320]  indic-bert=0.897 [0.886,0.909]
+mal_Mlym   gpt2=15.157 [14.919,15.392]  o200k_base=1.954 [1.931,1.978]  xlm-roberta-base=1.368 [1.352,1.385]  indic-bert=0.912 [0.901,0.922]
+ranking gpt2: same order by sentence and by word: False (cluster replicates agreeing: 0.000)
+ranking o200k_base: same order by sentence and by word: False (cluster replicates agreeing: 0.002)
+ranking xlm-roberta-base: same order by sentence and by word: False (cluster replicates agreeing: 0.000)
+ranking indic-bert: same order by sentence and by word: False (cluster replicates agreeing: 0.000)

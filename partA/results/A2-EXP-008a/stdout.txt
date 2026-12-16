@@ -1,0 +1,8 @@
+lang  metric          original     variant      abs Δ    rel Δ
+eng   tok/word        1.265206    1.398701  +0.133496  +10.55%
+eng   tok/char        0.225636    0.243637  +0.018001   +7.98%
+      changed lines (1-based, non-empty): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+hin   tok/word        7.448452    7.616429  +0.167976   +2.26%
+hin   tok/char        1.579108    1.559384  -0.019724   -1.25%
+      changed lines (1-based, non-empty): [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+ratio hin/eng fertility: original 5.8871x  variant 5.4454x  Δ -0.4418 (-7.50%)

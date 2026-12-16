@@ -1,0 +1,28 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "transformers": "5.27.1",
+  "tokenizer_class": "Qwen2Tokenizer",
+  "render": "hand (jinja2 absent)",
+  "pieces": [
+    "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n",
+    "<|im_start|>user\n",
+    "<|im_start|>assistant\n"
+  ],
+  "languages": {
+    "eng": {
+      "path": "corpus_sample/eng_sample.txt",
+      "lines": 10,
+      "overhead_values": {
+        "29": 10
+      }
+    },
+    "hin": {
+      "path": "corpus_sample/hin_sample.txt",
+      "lines": 10,
+      "overhead_values": {
+        "29": 10
+      }
+    }
+  }
+}

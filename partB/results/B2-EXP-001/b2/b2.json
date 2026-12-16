@@ -1,0 +1,257 @@
+{
+  "rows_used": "bench_log.csv file lines 9-14 (P=3584); focus N=16, 24, 32, 48",
+  "theory": {
+    "token_capacity": 105329,
+    "full_seq_concurrency": 25,
+    "block_capacity": 6583
+  },
+  "measured": [
+    {
+      "N": 4,
+      "wall_s": 28.98,
+      "generated_tokens": 2048,
+      "goodput": 70.67,
+      "kv_cache_util": 0.16,
+      "preempted_seqs": 0,
+      "ttft_p50_ms": 483.2,
+      "itl_p50_ms": 51.33,
+      "e2e_p95_s": 32.6733
+    },
+    {
+      "N": 8,
+      "wall_s": 36.3,
+      "generated_tokens": 4096,
+      "goodput": 112.84,
+      "kv_cache_util": 0.31,
+      "preempted_seqs": 0,
+      "ttft_p50_ms": 519.0,
+      "itl_p50_ms": 62.26,
+      "e2e_p95_s": 39.9829
+    },
+    {
+      "N": 16,
+      "wall_s": 49.97,
+      "generated_tokens": 8192,
+      "goodput": 163.94,
+      "kv_cache_util": 0.62,
+      "preempted_seqs": 0,
+      "ttft_p50_ms": 498.3,
+      "itl_p50_ms": 77.2,
+      "e2e_p95_s": 54.6021
+    },
+    {
+      "N": 24,
+      "wall_s": 61.16,
+      "generated_tokens": 12288,
+      "goodput": 200.92,
+      "kv_cache_util": 0.93,
+      "preempted_seqs": 0,
+      "ttft_p50_ms": 500.5,
+      "itl_p50_ms": 96.07,
+      "e2e_p95_s": 69.2213
+    },
+    {
+      "N": 32,
+      "wall_s": 94.71,
+      "generated_tokens": 16384,
+      "goodput": 172.99,
+      "kv_cache_util": 0.97,
+      "preempted_seqs": 7,
+      "ttft_p50_ms": 636.9,
+      "itl_p50_ms": 101.79,
+      "e2e_p95_s": 97.4657
+    },
+    {
+      "N": 48,
+      "wall_s": 151.41,
+      "generated_tokens": 24576,
+      "goodput": 162.31,
+      "kv_cache_util": 0.97,
+      "preempted_seqs": 23,
+      "ttft_p50_ms": 955.4,
+      "itl_p50_ms": 100.0,
+      "e2e_p95_s": 105.4275
+    }
+  ],
+  "calculated": {
+    "marginal_wall": [
+      {
+        "from": 4,
+        "to": 8,
+        "s_per_added_request": 1.83
+      },
+      {
+        "from": 8,
+        "to": 16,
+        "s_per_added_request": 1.709
+      },
+      {
+        "from": 16,
+        "to": 24,
+        "s_per_added_request": 1.399
+      },
+      {
+        "from": 24,
+        "to": 32,
+        "s_per_added_request": 4.194
+      },
+      {
+        "from": 32,
+        "to": 48,
+        "s_per_added_request": 3.544
+      }
+    ],
+    "single_wave_bound": [
+      {
+        "N": 4,
+        "single_wave_s": 26.71,
+        "wall_over_bound": 1.08
+      },
+      {
+        "N": 8,
+        "single_wave_s": 32.33,
+        "wall_over_bound": 1.12
+      },
+      {
+        "N": 16,
+        "single_wave_s": 39.95,
+        "wall_over_bound": 1.25
+      },
+      {
+        "N": 24,
+        "single_wave_s": 49.59,
+        "wall_over_bound": 1.23
+      },
+      {
+        "N": 32,
+        "single_wave_s": 52.65,
+        "wall_over_bound": 1.8
+      },
+      {
+        "N": 48,
+        "single_wave_s": 52.06,
+        "wall_over_bound": 2.91
+      }
+    ],
+    "itl_fit": {
+      "fit_on": [
+        4,
+        8,
+        16,
+        24
+      ],
+      "intercept_ms": 43.341,
+      "slope_ms_per_seq": 2.1826,
+      "predicted_if_all_ran": {
+        "25": 97.9,
+        "32": 113.2,
+        "48": 148.1
+      },
+      "observed": {
+        "32": 101.79,
+        "48": 100.0
+      },
+      "implied_running": {
+        "32": 26.8,
+        "48": 26.0
+      }
+    },
+    "bandwidth_reading": {
+      "weights_ms": 28.0,
+      "kv_ms_per_seq": 1.4680064,
+      "efficiency_intercept": 0.646,
+      "efficiency_slope": 0.673
+    },
+    "two_wave_model": {
+      "32": {
+        "waves": [
+          25,
+          7
+        ],
+        "predicted_s": 97.03,
+        "observed_s": 94.71,
+        "extrapolated": true,
+        "unexplained_s": -2.32,
+        "unexplained_frac": -0.024
+      },
+      "48": {
+        "waves": [
+          25,
+          23
+        ],
+        "predicted_s": 122.32,
+        "observed_s": 151.41,
+        "extrapolated": true,
+        "unexplained_s": 29.09,
+        "unexplained_frac": 0.192
+      }
+    },
+    "cap_predictions": {
+      "cap24_N32": {
+        "waves": [
+          24,
+          8
+        ],
+        "predicted_s": 97.46,
+        "extrapolated": false,
+        "predicted_goodput": 168.11,
+        "observed_goodput": 172.99,
+        "change_vs_observed": -0.0282
+      },
+      "cap24_N48": {
+        "waves": [
+          24,
+          24
+        ],
+        "predicted_s": 122.32,
+        "extrapolated": false,
+        "predicted_goodput": 200.92,
+        "observed_goodput": 162.31,
+        "change_vs_observed": 0.2378
+      },
+      "cap25_N32": {
+        "waves": [
+          25,
+          7
+        ],
+        "predicted_s": 97.03,
+        "extrapolated": true,
+        "predicted_goodput": 168.86,
+        "observed_goodput": 172.99,
+        "change_vs_observed": -0.0239
+      },
+      "cap25_N48": {
+        "waves": [
+          25,
+          23
+        ],
+        "predicted_s": 122.32,
+        "extrapolated": true,
+        "predicted_goodput": 200.92,
+        "observed_goodput": 162.31,
+        "change_vs_observed": 0.2378
+      }
+    },
+    "fp8_prediction": {
+      "capacity_tokens": 210658,
+      "concurrency": 51,
+      "itl_48_ms": 95.7,
+      "non_decode_s_per_request": 0.503,
+      "predicted_s_N48": 73.1,
+      "predicted_goodput_N48": 336.4,
+      "change_vs_observed": 1.073
+    },
+    "utilisation_blocks": {
+      "blocks_total": 6583,
+      "blocks_per_full_seq": 256,
+      "blocks_per_prompt": 224,
+      "full_seqs": 25,
+      "util_25_full": 0.9722,
+      "free_blocks_at_25_full": 183,
+      "util_right_after_preempting_one_seq": [
+        0.966,
+        0.9611
+      ]
+    }
+  }
+}

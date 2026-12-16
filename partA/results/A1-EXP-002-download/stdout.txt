@@ -1,0 +1,18 @@
+HTTP/2 200 
+content-type: application/x-tar
+content-length: 25585843
+accept-ranges: bytes
+server: AmazonS3
+last-modified: Thu, 14 Jul 2022 04:18:34 GMT
+x-amz-version-id: KJZoZnGvyduN3osrx.67C_UQ7C9oNDic
+x-amz-server-side-encryption: AES256
+x-amz-storage-class: INTELLIGENT_TIERING
+date: Mon, 14 Dec 2026 08:40:40 GMT
+etag: "b6580e4f865a6cad1bb83cdbbc5f662d-4"
+x-cache: Hit from cloudfront
+via: 1.1 ceddb0501f3b8ad978cfa8c6f0ac508a.cloudfront.net (CloudFront)
+x-amz-cf-pop: BLR50-P4
+x-amz-cf-id: Fu20jThTPic_8o6bJpR08gVP3IsTVurP_XhJkMO92VLOIwBfD-ArWQ==
+age: 82948
+
+http=200 bytes=25585843 time=1.992702s url=https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz

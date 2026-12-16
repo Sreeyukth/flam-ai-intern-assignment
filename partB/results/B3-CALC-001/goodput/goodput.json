@@ -1,0 +1,234 @@
+{
+  "goodput_definition": "num_requests * gen_len / wall_clock_s (ASSUMED; no SLO filter)",
+  "formula_fits": {
+    "(prompt+gen)*N/wall": {
+      "rows_within_rounding": 13,
+      "max_abs_residual": 0.19324227174683983
+    },
+    "gen*N/wall (goodput)": {
+      "rows_within_rounding": 0,
+      "max_abs_residual": 1511.5804428044282
+    },
+    "prompt*N/wall": {
+      "rows_within_rounding": 0,
+      "max_abs_residual": 755.8608856088563
+    },
+    "(prompt+gen)*N/e2e_p95": {
+      "rows_within_rounding": 0,
+      "max_abs_residual": 566.3644803300847
+    },
+    "N/itl (decode rate)": {
+      "rows_within_rounding": 0,
+      "max_abs_residual": 1357.5821588425108
+    }
+  },
+  "formula_residuals": {
+    "(prompt+gen)*N/wall": [
+      -0.001,
+      0.0,
+      -0.003,
+      -0.084,
+      -0.193,
+      0.145,
+      0.141,
+      0.045,
+      -0.1,
+      -0.107,
+      0.075,
+      0.07,
+      -0.014
+    ],
+    "gen*N/wall (goodput)": [
+      46.8,
+      88.2,
+      173.999,
+      330.239,
+      588.736,
+      993.115,
+      1511.58,
+      494.731,
+      789.763,
+      1147.462,
+      1406.484,
+      1211.009,
+      1136.186
+    ],
+    "prompt*N/wall": [
+      23.399,
+      44.1,
+      86.998,
+      165.077,
+      294.271,
+      496.63,
+      755.861,
+      70.714,
+      112.738,
+      163.831,
+      200.991,
+      173.061,
+      162.3
+    ],
+    "(prompt+gen)*N/e2e_p95": [
+      10.497,
+      14.56,
+      31.909,
+      60.799,
+      95.119,
+      161.369,
+      246.555,
+      63.951,
+      83.05,
+      111.153,
+      187.259,
+      39.199,
+      -566.364
+    ],
+    "N/itl (decode rate)": [
+      47.201,
+      85.896,
+      172.778,
+      324.569,
+      552.143,
+      919.901,
+      1324.876,
+      487.473,
+      774.107,
+      1104.146,
+      1357.582,
+      1069.627,
+      818.5
+    ]
+  },
+  "runs": [
+    {
+      "batch_size": 1,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 10.94,
+      "reported_tok_s": 70.2,
+      "goodput_tok_s": 23.4,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 23.0
+    },
+    {
+      "batch_size": 2,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 11.61,
+      "reported_tok_s": 132.3,
+      "goodput_tok_s": 44.1,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 46.4
+    },
+    {
+      "batch_size": 4,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 11.77,
+      "reported_tok_s": 261.0,
+      "goodput_tok_s": 87.001,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 88.2
+    },
+    {
+      "batch_size": 8,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 12.4,
+      "reported_tok_s": 495.4,
+      "goodput_tok_s": 165.161,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 170.8
+    },
+    {
+      "batch_size": 16,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 13.91,
+      "reported_tok_s": 883.2,
+      "goodput_tok_s": 294.464,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 331.1
+    },
+    {
+      "batch_size": 32,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 16.5,
+      "reported_tok_s": 1489.6,
+      "goodput_tok_s": 496.485,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 569.7
+    },
+    {
+      "batch_size": 64,
+      "prompt_len": 512,
+      "gen_len": 256,
+      "wall_clock_s": 21.68,
+      "reported_tok_s": 2267.3,
+      "goodput_tok_s": 755.72,
+      "prompt_share_of_counter": 0.6666666666666666,
+      "decode_rate_bound_tok_s": 942.4
+    },
+    {
+      "batch_size": 4,
+      "prompt_len": 3584,
+      "gen_len": 512,
+      "wall_clock_s": 28.98,
+      "reported_tok_s": 565.4,
+      "goodput_tok_s": 70.669,
+      "prompt_share_of_counter": 0.875,
+      "decode_rate_bound_tok_s": 77.9
+    },
+    {
+      "batch_size": 8,
+      "prompt_len": 3584,
+      "gen_len": 512,
+      "wall_clock_s": 36.3,
+      "reported_tok_s": 902.6,
+      "goodput_tok_s": 112.837,
+      "prompt_share_of_counter": 0.875,
+      "decode_rate_bound_tok_s": 128.5
+    },
+    {
+      "batch_size": 16,
+      "prompt_len": 3584,
+      "gen_len": 512,
+      "wall_clock_s": 49.97,
+      "reported_tok_s": 1311.4,
+      "goodput_tok_s": 163.938,
+      "prompt_share_of_counter": 0.875,
+      "decode_rate_bound_tok_s": 207.3
+    },
+    {
+      "batch_size": 24,
+      "prompt_len": 3584,
+      "gen_len": 512,
+      "wall_clock_s": 61.16,
+      "reported_tok_s": 1607.4,
+      "goodput_tok_s": 200.916,
+      "prompt_share_of_counter": 0.875,
+      "decode_rate_bound_tok_s": 249.8
+    },
+    {
+      "batch_size": 32,
+      "prompt_len": 3584,
+      "gen_len": 512,
+      "wall_clock_s": 94.71,
+      "reported_tok_s": 1384.0,
+      "goodput_tok_s": 172.991,
+      "prompt_share_of_counter": 0.875,
+      "decode_rate_bound_tok_s": 314.4
+    },
+    {
+      "batch_size": 48,
+      "prompt_len": 3584,
+      "gen_len": 512,
+      "wall_clock_s": 151.41,
+      "reported_tok_s": 1298.5,
+      "goodput_tok_s": 162.314,
+      "prompt_share_of_counter": 0.875,
+      "decode_rate_bound_tok_s": 480.0
+    }
+  ]
+}

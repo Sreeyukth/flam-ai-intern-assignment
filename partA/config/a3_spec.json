@@ -1,0 +1,145 @@
+{
+  "spec_version": "A3-design-v2 (methodology approved by user 2026-12-14 with refinements; benchmark not run)",
+  "corpus": {
+    "path": "submission/partA/data/flores200",
+    "dataset": "FLORES-200, original Meta release",
+    "tarball_sha256": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6",
+    "split": "devtest",
+    "sentences_per_language": 1012,
+    "sentence_id": "devtest-NNNN = 1-based line number, identical across languages (README: same order in every file)",
+    "cluster_key": "metadata_devtest.tsv column URL (281 articles)"
+  },
+  "languages": [
+    "eng_Latn",
+    "hin_Deva",
+    "mar_Deva",
+    "ben_Beng",
+    "kan_Knda",
+    "tam_Taml",
+    "tel_Telu",
+    "mal_Mlym"
+  ],
+  "reference_language": "eng_Latn",
+  "primary_variant": "P_primary",
+  "variants": {
+    "V0_raw": {
+      "ops": [],
+      "role": "reference: file text exactly as distributed"
+    },
+    "P_primary": {
+      "ops": [
+        "csv_decode",
+        "nfc",
+        "trim_edges"
+      ],
+      "role": "primary pipeline"
+    },
+    "S1_no_nfc": {
+      "ops": [
+        "csv_decode",
+        "trim_edges"
+      ],
+      "role": "sensitivity: raw Unicode (primary minus nfc)"
+    },
+    "S2_no_csv_decode": {
+      "ops": [
+        "nfc",
+        "trim_edges"
+      ],
+      "role": "sensitivity: combined serialization-and-exposed-whitespace effect (primary minus csv_decode; also keeps the trailing spaces hidden inside quotes)"
+    },
+    "S3_edges_kept": {
+      "ops": [
+        "csv_decode",
+        "nfc"
+      ],
+      "role": "sensitivity: edge spaces kept (primary minus trim_edges)"
+    },
+    "S4_spaces_collapsed": {
+      "ops": [
+        "csv_decode",
+        "nfc",
+        "trim_edges",
+        "collapse_spaces"
+      ],
+      "role": "sensitivity: primary plus collapse_spaces"
+    },
+    "S5_zwsp_removed": {
+      "ops": [
+        "csv_decode",
+        "nfc",
+        "trim_edges",
+        "remove_zwsp"
+      ],
+      "role": "sensitivity: primary plus remove_zwsp"
+    },
+    "S6_serialized_untrimmed": {
+      "ops": [
+        "nfc"
+      ],
+      "role": "contrast partner of S3_edges_kept: S6 -> S3 is the pure serialization effect (csv_decode alone, no trimming on either side)"
+    }
+  },
+  "tokenizers": {
+    "gpt2": {
+      "library": "tiktoken 0.14.0",
+      "id": "gpt2",
+      "content_call": "encode_ordinary(text)",
+      "native_normalization": "none (byte-level BPE, lossless)"
+    },
+    "o200k_base": {
+      "library": "tiktoken 0.14.0",
+      "id": "o200k_base",
+      "file_sha256": "446a9538cb6c348e3516120d7c08b09f57c36495e2acfffe59a5bf8b0cfb1a2d",
+      "content_call": "encode_ordinary(text)",
+      "native_normalization": "none (byte-level BPE, lossless)",
+      "licence_status": "ASSUMED usable for measurement"
+    },
+    "xlm-roberta-base": {
+      "library": "transformers 5.27.1 / tokenizers 0.23.3",
+      "id": "FacebookAI/xlm-roberta-base",
+      "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+      "content_call": "tok(text, add_special_tokens=False)",
+      "native_normalization": "Precompiled charsmap (maps U+200B/200C/200D/00A0/0009/FEFF to space) + WhitespaceSplit + Metaspace; E-038"
+    },
+    "indic-bert": {
+      "library": "transformers 5.27.1 + sentencepiece 0.2.3",
+      "id": "ai4bharat/indic-bert",
+      "revision": "4842dd258ecc0546f0d660b76a3b22a9c632f401",
+      "settings": {
+        "keep_accents": true,
+        "do_lower_case": "default (true)"
+      },
+      "content_call": "tok(text, add_special_tokens=False)",
+      "status": "BLOCKED: gated; tokenizer files not yet inspected; not verified"
+    }
+  },
+  "measurement": {
+    "unit": "one sentence per tokenizer call, no newline, no batching side effects",
+    "content_tokens": "token count with special tokens disabled",
+    "special_overhead": "k = len(with specials) - len(without), reported separately per tokenizer",
+    "truncation": "disabled; abort if any sentence would exceed model_max_length",
+    "input_check": "SHA-256 of the exact sentence list passed to each tokenizer must equal variant_hashes.json",
+    "absolute_counts": "report absolute content-token totals per language x tokenizer x variant, with article-bootstrap CIs, next to every ratio"
+  },
+  "denominators": {
+    "parallel_sentence": "tokens(lang) / tokens(eng) over the same sentence IDs (pooled sums)",
+    "utf8_byte": "len(text.encode('utf-8'))",
+    "grapheme": "len(regex.findall(r'\\X', text))",
+    "whitespace_word": "len(text.split())"
+  },
+  "estimator": "pooled ratio: sum of tokens / sum of denominator over the sentence set (not a mean of per-sentence ratios; E-014)",
+  "uncertainty": {
+    "method": "article-level (cluster) bootstrap, percentile interval",
+    "resampling_unit": "URL",
+    "replicates": 10000,
+    "seed": 20261214,
+    "level": 0.95,
+    "pairing": "one set of resampled articles shared by all languages, tokenizers and variants in a replicate",
+    "diagnostic": "sentence-level iid bootstrap width reported next to the cluster width"
+  },
+  "csv_decoding": {
+    "max_depth": 2,
+    "validation": "each layer must be a full RFC-4180 field (manual rule) and Python csv (strict=True, delimiter U+001F) must return the same single field; deeper or invalid input raises"
+  }
+}

@@ -1,0 +1,32 @@
+sha256 8c3c668744b3ae971a7be645201746e6da98810a55014055d2d6e1658ae8f4da corpus_sample/hin_sample.txt
+sha256 a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed corpus_sample/eng_sample.txt
+sha256 11c956a38a19ce5f6366ebd2d779e4b114242b99e21758ea51d6c142cd1ada00 submission/reports/human_review/E-004_review_sheet.csv
+hin_sample.txt: 774 bytes, LF=0, CR=0, BOM=False, ends_LF=False
+eng_sample.txt: 458 bytes, LF=0, CR=0, BOM=False, ends_LF=False
+n_hin 10 n_eng 10
+n_rows 10 ids ['S01', 'S02', 'S03', 'S04', 'S05', 'S06', 'S07', 'S08', 'S09', 'S10']
+S01 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S02 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S03 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S04 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S05 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S06 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S07 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=True
+S08 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S09 id_ok=True hin_eq=True eng_eq=True dblspace_hin=False dblspace_eng=False
+S10 id_ok=True hin_eq=True eng_eq=True dblspace_hin=True dblspace_eng=False
+byte mismatches: 0
+A1 counts: {'incorrect': 9, 'questionable': 1}
+same-index matches (acceptable|questionable): ['S03']
+human A2: {'S01': None, 'S02': None, 'S03': 3, 'S04': 8, 'S05': None, 'S06': 5, 'S07': 4, 'S08': None, 'S09': None, 'S10': None}
+A2 same-index: ['S03'] off-index: ['S04', 'S06', 'S07'] none: ['S01', 'S02', 'S05', 'S08', 'S09', 'S10'] 6
+AI claimed: {'S01': None, 'S02': None, 'S03': 3, 'S04': 8, 'S05': None, 'S06': 5, 'S07': 4, 'S08': None, 'S09': None, 'S10': 7} none: ['S01', 'S02', 'S05', 'S08', 'S09'] 5
+rows where human != AI: ['S10']
+B1 values: {'correct'}
+shift -3: 1 matched
+shift -1: 1 matched
+shift +0: 1 matched
+shift +4: 1 matched
+reversed (S_i<->E_{11-i}): 2
+distinct English targets: [3, 4, 5, 8] -> max any 1:1 alignment = 4
+English lines with no Hindi counterpart (human): [1, 2, 6, 7, 9, 10]

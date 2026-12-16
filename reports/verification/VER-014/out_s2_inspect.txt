@@ -1,0 +1,20 @@
+=== keep_accents arg: True AlbertTokenizer is_fast True do_lower_case True keep_accents True
+normalizer: [{"type": "Replace", "pattern": {"String": "``"}, "content": "\""}, {"type": "Replace", "pattern": {"String": "''"}, "content": "\""}, {"type": "Lowercase"}, {"type": "Precompiled", "precompiled_charsmap": "<316720 b64 chars>"}]
+pre_tokenizer: {"type": "Sequence", "pretokenizers": [{"type": "WhitespaceSplit"}, {"type": "Metaspace", "replacement": "▁", "prepend_scheme": "always", "split": true}]}
+post_processor: {"type": "TemplateProcessing", "single": [{"SpecialToken": {"id": "[CLS]", "type_id": 0}}, {"Sequence": {"id": "A", "type_id": 0}}, {"SpecialToken": {"id": "[SEP]", "type_id": 0}}], "pair": [{"SpecialToken": {"id": "[CLS]", "type_id": 0}}, {"Sequence": {"id": "A", "type_id": 0}}, {"SpecialToken": {"id": "[SEP]", "type_id": 0}}, {"Sequence": {"id": "B", "type_id": 1}}, {"SpecialToken": {"id": "[SEP
+decoder: {"type": "Metaspace", "replacement": "▁", "prepend_scheme": "always", "split": true}
+model type Unigram unk_id 1 byte_fallback False vocab 200000
+special ids [CLS] 2 [SEP] 3 <unk> 1 model_max_length 1000000000000000019884624838656
+with specials: ['[CLS]', '▁he', 'llo', '▁world', '[SEP]']
+=== keep_accents arg: None AlbertTokenizer is_fast True do_lower_case True keep_accents False
+normalizer: [{"type": "Replace", "pattern": {"String": "``"}, "content": "\""}, {"type": "Replace", "pattern": {"String": "''"}, "content": "\""}, {"type": "NFKD"}, {"type": "StripAccents"}, {"type": "Lowercase"}, {"type": "Precompiled", "precompiled_charsmap": "<316720 b64 chars>"}]
+pre_tokenizer: {"type": "Sequence", "pretokenizers": [{"type": "WhitespaceSplit"}, {"type": "Metaspace", "replacement": "▁", "prepend_scheme": "always", "split": true}]}
+post_processor: {"type": "TemplateProcessing", "single": [{"SpecialToken": {"id": "[CLS]", "type_id": 0}}, {"Sequence": {"id": "A", "type_id": 0}}, {"SpecialToken": {"id": "[SEP]", "type_id": 0}}], "pair": [{"SpecialToken": {"id": "[CLS]", "type_id": 0}}, {"Sequence": {"id": "A", "type_id": 0}}, {"SpecialToken": {"id": "[SEP]", "type_id": 0}}, {"Sequence": {"id": "B", "type_id": 1}}, {"SpecialToken": {"id": "[SEP
+decoder: {"type": "Metaspace", "replacement": "▁", "prepend_scheme": "always", "split": true}
+model type Unigram unk_id 1 byte_fallback False vocab 200000
+special ids [CLS] 2 [SEP] 3 <unk> 1 model_max_length 1000000000000000019884624838656
+with specials: ['[CLS]', '▁he', 'llo', '▁world', '[SEP]']
+SP vocab 200000 unk 1 bos -1 eos -1
+SP normalizer_spec name: nmt_nfkc add_dummy_prefix True remove_extra_whitespaces True escape_whitespaces True charsmap bytes 237539
+denormalizer:  0
+trainer: model_type 1 vocab 200000 split_by_whitespace True byte_fallback False treat_ws_as_suffix False split_digits False control ['[CLS]', '[SEP]', '[MASK]'] user []

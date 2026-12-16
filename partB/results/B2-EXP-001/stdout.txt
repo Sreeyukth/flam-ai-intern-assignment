@@ -1,0 +1,31 @@
+MEASURED (P=3584)
+   N  wall_s  gen_tok  goodput  util  preempt  ttft_ms  itl_ms  e2e_p95_s
+   4   28.98     2048     70.7  0.16       0    483.2   51.33     32.67
+   8   36.30     4096    112.8  0.31       0    519.0   62.26     39.98
+  16   49.97     8192    163.9  0.62       0    498.3   77.20     54.60
+  24   61.16    12288    200.9  0.93       0    500.5   96.07     69.22
+  32   94.71    16384    173.0  0.97       7    636.9  101.79     97.47
+  48  151.41    24576    162.3  0.97      23    955.4  100.00    105.43
+
+CALCULATED from the log
+  wall per added request  4-> 8: 1.83 s
+  wall per added request  8->16: 1.71 s
+  wall per added request 16->24: 1.40 s
+  wall per added request 24->32: 4.19 s
+  wall per added request 32->48: 3.54 s
+  N= 4 single-wave bound  26.71 s; wall/bound 1.08
+  N= 8 single-wave bound  32.33 s; wall/bound 1.12
+  N=16 single-wave bound  39.95 s; wall/bound 1.25
+  N=24 single-wave bound  49.59 s; wall/bound 1.23
+  N=32 single-wave bound  52.65 s; wall/bound 1.80
+  N=48 single-wave bound  52.06 s; wall/bound 2.91
+  ITL fit on N=[4, 8, 16, 24]: 43.34 + 2.183*N ms; if all ran: {25: 97.9, 32: 113.2, 48: 148.1}; observed {32: 101.79, 48: 100.0}; implied running {32: 26.8, 48: 26.0}
+  bandwidth reading: weights 28.0 ms/step (fit 43.3, eff 0.646); KV 1.468 ms/seq (fit 2.183, eff 0.673)
+  two-wave model N=32: waves [25, 7] -> 97.03 s vs observed 94.71 s (unexplained -2.32 s, -2.4%)
+  two-wave model N=48: waves [25, 23] -> 122.32 s vs observed 151.41 s (unexplained 29.09 s, 19.2%)
+  cap24_N32: waves [24, 8] -> 97.46 s, goodput 168.11 vs observed 172.99 (-2.8%)
+  cap24_N48: waves [24, 24] -> 122.32 s, goodput 200.92 vs observed 162.31 (+23.8%)
+  cap25_N32: waves [25, 7] -> 97.03 s, goodput 168.86 vs observed 172.99 (-2.4%)
+  cap25_N48: waves [25, 23] -> 122.32 s, goodput 200.92 vs observed 162.31 (+23.8%)
+  fp8 KV N=48: concurrency 51, ITL 95.7 ms, 73.1 s, goodput 336.4 (+107.3%)  [low confidence]
+  blocks: {'blocks_total': 6583, 'blocks_per_full_seq': 256, 'blocks_per_prompt': 224, 'full_seqs': 25, 'util_25_full': 0.9722, 'free_blocks_at_25_full': 183, 'util_right_after_preempting_one_seq': [0.966, 0.9611]}

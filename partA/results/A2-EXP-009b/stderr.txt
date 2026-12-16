@@ -1,0 +1,9 @@
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+eng_Latn: 1012 lines, overhead values {29: 1012}
+hin_Deva: 1012 lines, overhead values {29: 1012}
+mar_Deva: 1012 lines, overhead values {29: 1012}
+ben_Beng: 1012 lines, overhead values {29: 1012}
+kan_Knda: 1012 lines, overhead values {29: 1012}
+tam_Taml: 1012 lines, overhead values {29: 1012}
+tel_Telu: 1012 lines, overhead values {29: 1012}
+mal_Mlym: 1012 lines, overhead values {29: 1012}

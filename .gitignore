@@ -1,0 +1,16 @@
+# environments and caches (reproducible from requirements.lock / downloads)
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+*.pyc
+# OS
+.DS_Store
+# secrets (none expected)
+.env
+*.key
+
+# A1: original FLORES-200 tarball, preserved locally; SHA-256 recorded in partA/data/flores200/manifest.json
+partA/data/downloads/
+# A1: working/ is a byte-identical copy of raw/; rebuild with prepare_flores.py --rebuild-working
+partA/data/flores200/working/

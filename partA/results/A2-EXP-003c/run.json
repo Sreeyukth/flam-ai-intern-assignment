@@ -1,0 +1,37 @@
+{
+  "exp_id": "A2-EXP-003c",
+  "note": "H2 diagnostic: GPT-2 token pieces per English line, cased vs lowercased",
+  "command": "submission/.venv/bin/python submission/partA/scripts/case_token_diff.py --corpus corpus_sample/eng_sample.txt --tokenizer gpt2 --out submission/partA/results/A2-EXP-003c/case_tokens.json",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T07:42:03+00:00",
+  "duration_s": 0.141,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "~/starter_kit/submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "fertility.py": "93528e332d552adad2bda677e82b6615a0d024be3a529fd146c6b4756e81d9d4",
+    "submission/partA/scripts/case_token_diff.py": "819f21c6d943c3d5011906d8f468a90fa5ce656c3e95157c84cf14c624d350a2",
+    "corpus_sample/eng_sample.txt": "a9a232fdaab367df3eae3476d84bb91ed092d76f32fd0b4bb54ce4f8802473ed"
+  },
+  "hashed_dirs": {
+    "submission/.cache/tiktoken": {
+      "6c7ea1a7e38e3a7f062df639a5b80947f075ffe6": "196139668be63f3b5d6574427317ae82f612a97c5d1cdaf36ed2256dbf636783",
+      "6d1cbeee0f20b3d9449abfede4726ed8212e3aee": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+    }
+  }
+}

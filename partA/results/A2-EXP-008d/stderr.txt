@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "~/starter_kit/submission/partA/experiments/A2-EXP-008/fertility_f4b_noskip.py", line 105, in <module>
+    main()
+  File "~/starter_kit/submission/partA/experiments/A2-EXP-008/fertility_f4b_noskip.py", line 90, in main
+    fert, tpc = analyze(lines, encode)
+                ^^^^^^^^^^^^^^^^^^^^^^
+  File "~/starter_kit/submission/partA/experiments/A2-EXP-008/fertility_f4b_noskip.py", line 64, in analyze
+    per_line_tpc.append(len(tokens) / chars)
+                        ~~~~~~~~~~~~^~~~~~~
+ZeroDivisionError: division by zero

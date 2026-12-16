@@ -1,0 +1,17 @@
+--- fertility.py	2026-07-13 18:46:00
++++ submission/partA/experiments/A2-EXP-004/fertility_h3.py	2026-12-14 13:34:15
+@@ -61,10 +61,11 @@
+         tokens = encode(line)
+         words = line.split(" ")
+         chars = len(line)
+-        per_line_fertility.append(len(tokens) / len(words))
+-        per_line_tpc.append(len(tokens) / chars)
++        per_line_fertility.append((len(tokens), len(words)))  # A2-EXP-004 (H3): keep counts
++        per_line_tpc.append((len(tokens), chars))  # A2-EXP-004 (H3): keep counts
+     n = len(per_line_fertility)
+-    return sum(per_line_fertility) / n, sum(per_line_tpc) / n
++    return (sum(t for t, _ in per_line_fertility) / sum(w for _, w in per_line_fertility),  # pooled
++            sum(t for t, _ in per_line_tpc) / sum(c for _, c in per_line_tpc))  # A2-EXP-004 (H3)
+ 
+ 
+ def main():

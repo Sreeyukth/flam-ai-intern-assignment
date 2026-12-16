@@ -1,0 +1,509 @@
+{
+  "_readme": "Every Part C input. status: GIVEN (assignment text or bench/model_spec.md), SOURCE-BACKED (primary source, see sources/S*.md), ASSUMED (our choice; sensitivity via low/medium/high), CALCULATED-INPUT (derived in prose from other inputs). Scenario keys: low = least demanding plausible value, high = most demanding. Verified results read from files, not this config: L4 KV pool and bytes/token (Part B E-046/E-047), language parity (Part A E-042).",
+  "main_arch": {
+    "_status": "ASSUMED applicable: bench/model_spec.md describes the serving stack of 'our' benchmark; Part C names no model",
+    "layers": 28,
+    "d_model": 3072,
+    "q_heads": 24,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "vocab": 128000,
+    "_vocab_note": "spec says '128k'; 128000 vs 131072 changes the inferred MLP width by under 1%"
+  },
+  "inputs": {
+    "a100_days": {
+      "value": 14,
+      "status": "GIVEN",
+      "source": "assignment Part C: one A100-80GB for 2 weeks"
+    },
+    "a100_usable_fraction": {
+      "value": {
+        "low": 0.85,
+        "medium": 0.7,
+        "high": 0.5
+      },
+      "status": "ASSUMED",
+      "source": "share of wall-clock hours doing useful GPU work (setup, debugging, failed runs, idle nights excluded)"
+    },
+    "a100_bandwidth_gb_s": {
+      "value": {
+        "low": 2039,
+        "medium": 2039,
+        "high": 1935
+      },
+      "status": "SOURCE-BACKED (S1 §1)",
+      "source": "NVIDIA A100 datasheet (Jun21): 2,039 GB/s 80GB SXM; 1,935 GB/s 80GB PCIe. Form factor not given, so high uses PCIe"
+    },
+    "a100_bf16_dense_tflops": {
+      "value": 312,
+      "status": "SOURCE-BACKED (S1 §1)",
+      "source": "NVIDIA A100 datasheet: BF16 Tensor Core 312 TFLOPS dense (624 only with sparsity)"
+    },
+    "training_mfu": {
+      "value": {
+        "low": 0.45,
+        "medium": 0.3,
+        "high": 0.15
+      },
+      "status": "ASSUMED (S1 §8: reported MFU at scale 21.3-46.2%, MT-NLG on A100 30.2%; no source for a single-GPU LoRA run)",
+      "source": "S1 §8"
+    },
+    "main_params": {
+      "value": 4200000000.0,
+      "status": "GIVEN (spec) / ASSUMED applicable",
+      "source": "bench/model_spec.md"
+    },
+    "l4_bandwidth_gb_s": {
+      "value": 300,
+      "status": "GIVEN (spec) / ASSUMED production GPU",
+      "source": "bench/model_spec.md"
+    },
+    "l4_fp16_dense_tflops": {
+      "value": 121,
+      "status": "GIVEN (spec) / ASSUMED production GPU",
+      "source": "bench/model_spec.md"
+    },
+    "reviewer_hours_per_week": {
+      "value": 10,
+      "status": "GIVEN",
+      "source": "assignment Part C"
+    },
+    "reviewer_weeks_before_review": {
+      "value": 3,
+      "status": "GIVEN",
+      "source": "assignment: launch review in three weeks at 10 h/week = 30 h. Revised 2026-12-14 (C-FIX-001): was ASSUMED 3/2.5/2; the launch-review hour is now an explicit block in the schedule instead of a shortened third week"
+    },
+    "judgments_per_hour": {
+      "value": {
+        "low": 90,
+        "medium": 60,
+        "high": 30
+      },
+      "status": "ASSUMED; measured on day 1",
+      "source": "blind pairwise judgment of two short replies plus a meaning-change flag"
+    },
+    "calibration_hours": {
+      "value": {
+        "low": 2,
+        "medium": 3,
+        "high": 4
+      },
+      "status": "ASSUMED",
+      "source": "rubric agreement with the reviewer before any scored judgment"
+    },
+    "duplicate_fraction": {
+      "value": 0.1,
+      "status": "ASSUMED",
+      "source": "share of items repeated blind to measure test-retest consistency"
+    },
+    "target_win_rate": {
+      "value": {
+        "low": 0.7,
+        "medium": 0.65,
+        "high": 0.6
+      },
+      "status": "ASSUMED effect size",
+      "source": "share of blind pairwise judgments preferring the candidate as more conversational"
+    },
+    "meaning_change_cap": {
+      "value": 0.05,
+      "status": "ASSUMED (policy)",
+      "source": "maximum tolerated meaning-change rate, upper 95% bound"
+    },
+    "sft_pairs": {
+      "value": {
+        "low": 1000,
+        "medium": 2000,
+        "high": 9200
+      },
+      "status": "ASSUMED, anchored on sources (S3 §1, S1 §3)",
+      "source": "low: LIMA 1,000 (65B, English); medium: LIMA footnote 5, >=2,000 for stability at 7B; high: ~9.2k (QLoRA OASST1 9,209; AlpaGasus 9,229 kept). None measured register, a 4B model or Indic languages"
+    },
+    "reply_english_tokens": {
+      "value": {
+        "low": 120,
+        "medium": 200,
+        "high": 350
+      },
+      "status": "ASSUMED",
+      "source": "length of one assistant reply if it were English; scaled per language by parity"
+    },
+    "prompt_tokens_per_example": {
+      "value": {
+        "low": 100,
+        "medium": 150,
+        "high": 250
+      },
+      "status": "ASSUMED",
+      "source": "user turn and template per training example"
+    },
+    "generation_oversample": {
+      "value": {
+        "low": 2,
+        "medium": 3,
+        "high": 5
+      },
+      "status": "ASSUMED",
+      "source": "casual candidates generated per kept pair (filtering discards the rest)"
+    },
+    "generation_batch": {
+      "value": {
+        "low": 64,
+        "medium": 32,
+        "high": 16
+      },
+      "status": "ASSUMED",
+      "source": "concurrent sequences during offline generation on the A100"
+    },
+    "generation_efficiency": {
+      "value": {
+        "low": 0.6,
+        "medium": 0.4,
+        "high": 0.25
+      },
+      "status": "ASSUMED",
+      "source": "achieved share of the bandwidth-bound decode ceiling"
+    },
+    "epochs": {
+      "value": {
+        "low": 2,
+        "medium": 3,
+        "high": 4
+      },
+      "status": "ASSUMED",
+      "source": "passes over the SFT set"
+    },
+    "lora_flops_per_param_token": {
+      "value": {
+        "low": 6,
+        "medium": 6,
+        "high": 8
+      },
+      "status": "ASSUMED (derived)",
+      "source": "4N (forward 2N + activation-gradient backward 2N; PaLM App. B split, S1 §7) plus 2N for the forward recompute that the checkpointed-memory estimate assumes (Korthikanti: 30-40% time overhead with full recomputation, VER-010 E-066 item 3); high keeps 6N + 2N. Was 4/4/6"
+    },
+    "tied_embeddings": {
+      "value": {
+        "low": 0,
+        "medium": 0,
+        "high": 1
+      },
+      "status": "UNKNOWN -> ASSUMED",
+      "source": "spec does not say; only changes the inferred MLP width"
+    },
+    "lora_rank": {
+      "value": {
+        "low": 8,
+        "medium": 16,
+        "high": 64
+      },
+      "status": "ASSUMED",
+      "source": "S1 (LoRA paper ranks)"
+    },
+    "lora_mlp": {
+      "value": {
+        "low": 0,
+        "medium": 1,
+        "high": 1
+      },
+      "status": "ASSUMED",
+      "source": "adapters on MLP matrices too"
+    },
+    "train_seq_len": {
+      "value": {
+        "low": 1024,
+        "medium": 1024,
+        "high": 2048
+      },
+      "status": "ASSUMED",
+      "source": "padded/packed training sequence length"
+    },
+    "train_micro_batch": {
+      "value": {
+        "low": 4,
+        "medium": 8,
+        "high": 16
+      },
+      "status": "ASSUMED",
+      "source": "sequences per micro-batch"
+    },
+    "live_layer_factor": {
+      "value": 34,
+      "status": "SOURCE-BACKED (S1 §10c) with caveat",
+      "source": "Korthikanti et al. 2022 Eq. 1: s*b*h*(34 + 5as/h) bytes/layer, GPT-style layer; the 5as/h term dropped assuming FlashAttention (our inference, S1 §10d). SwiGLU/GQA constants differ"
+    },
+    "base_weight_bytes_per_param": {
+      "value": {
+        "low": 0.5159,
+        "medium": 2,
+        "high": 2
+      },
+      "status": "SOURCE-BACKED (S1 §3)",
+      "source": "QLoRA: NF4 4 bits + double-quantized constants 0.127 bits = 4.127/8 B/param (low); bf16 2 B/param (medium, high)"
+    },
+    "full_ft_bytes_per_param": {
+      "value": {
+        "low": 16,
+        "medium": 16,
+        "high": 18
+      },
+      "status": "SOURCE-BACKED (S1 §4, §10): ZeRO 16 B/param (fp16 grads); HF memory guide 18 B/param (fp32 grads)",
+      "source": "S1"
+    },
+    "rewriter_params": {
+      "value": {
+        "low": 494032768.0,
+        "medium": 999885952.0,
+        "high": 751632384.0
+      },
+      "status": "SOURCE-BACKED (S2: Hub metadata + config recount)",
+      "source": "S2 §2: low Qwen2.5-0.5B-Instruct; medium gemma-3-1b-it; high Qwen3-0.6B as stored (output layer stored separately)"
+    },
+    "rewriter_kv_bytes_per_token": {
+      "value": {
+        "low": 12288,
+        "medium": 26624,
+        "high": 114688
+      },
+      "status": "CALCULATED from configs (S2 §2)",
+      "source": "2 x layers x kv_heads x head_dim x 2 B; Gemma value is an upper bound (sliding-window layers)"
+    },
+    "prefill_mfu": {
+      "value": {
+        "low": 0.5,
+        "medium": 0.4,
+        "high": 0.3
+      },
+      "status": "ASSUMED",
+      "source": "achieved share of L4 peak during rewriter prefill"
+    },
+    "instruction_tokens": {
+      "value": {
+        "low": 100,
+        "medium": 200,
+        "high": 400
+      },
+      "status": "ASSUMED",
+      "source": "English style instruction added to the system prompt"
+    },
+    "few_shot_k": {
+      "value": {
+        "low": 0,
+        "medium": 2,
+        "high": 4
+      },
+      "status": "ASSUMED",
+      "source": "in-language casual examples in the prompt"
+    },
+    "shot_english_tokens": {
+      "value": {
+        "low": 80,
+        "medium": 120,
+        "high": 200
+      },
+      "status": "ASSUMED",
+      "source": "one example exchange, English-equivalent length"
+    },
+    "typical_request_tokens": {
+      "value": {
+        "low": 1000,
+        "medium": 1500,
+        "high": 2500
+      },
+      "status": "ASSUMED",
+      "source": "prompt + history + reply of a typical chat request"
+    },
+    "rewriter_concurrent_rewrites": {
+      "value": {
+        "low": 8,
+        "medium": 16,
+        "high": 25
+      },
+      "status": "ASSUMED",
+      "source": "rewrites in flight at once; 25 = one per full main-model sequence (E-047)"
+    },
+    "rewrite_instruction_tokens": {
+      "value": 100,
+      "status": "ASSUMED",
+      "source": "rewriter instruction per call"
+    },
+    "rewriter_parity_same_as_main": {
+      "value": 1,
+      "status": "ASSUMED",
+      "source": "rewriter tokenizer parity taken equal to the main-model proxy parity (S2: not measured for the candidates)"
+    },
+    "logits_bytes_per_elem": {
+      "value": {
+        "low": 2,
+        "medium": 10,
+        "high": 14
+      },
+      "status": "ASSUMED",
+      "source": "low: fused/chunked cross-entropy keeps only bf16 logits; medium/high: Hugging Face-style loss keeps bf16 logits, an fp32 upcast and an fp32 gradient, 10-14 B/element (VER-010, E-066 item 1). Was 2/4/4"
+    },
+    "meaning_change_assumed": {
+      "value": {
+        "low": 0.01,
+        "medium": 0.02,
+        "high": 0.03
+      },
+      "status": "ASSUMED (not observed; measured from day 1)",
+      "source": "share of candidate replies flagged as differing in a fact, number, name, instruction or intent. Renamed from meaning_change_observed per VER-010 / QR-02: nothing was observed"
+    },
+    "embedding_weight_bytes_per_param": {
+      "value": 2,
+      "status": "ASSUMED",
+      "source": "embedding and output layer kept in bf16 even when the rest of the base is 4-bit (QLoRA practice; VER-010 E-066 item 2)"
+    },
+    "full_ft_8bit_adam_bytes_per_param": {
+      "value": 12,
+      "status": "SOURCE-BACKED (HF memory guide, quoted in VER-010)",
+      "source": "6 B weights + 2 B 8-bit Adam states + 4 B gradients: 'a quantized version of Adam from bitsandbytes to compress it to 2 bytes per parameter'"
+    },
+    "n_screen": {
+      "value": 81,
+      "status": "ASSUMED (allocation)",
+      "source": "items per language per screen stage: 81 unique prompts + 9 blind repeats = 90 judgments per language (VER-012 V12-23)"
+    },
+    "screen_stop_max_wins": {
+      "value": 40,
+      "status": "ASSUMED (policy)",
+      "source": "stage-1 futility stop: 40 or fewer of 81 wins means the point estimate is at or below parity"
+    },
+    "meaning_screen_alpha": {
+      "value": 0.05,
+      "status": "ASSUMED (policy)",
+      "source": "screens kill when the flag count rejects the assumed 2% rate at one-sided alpha 0.05"
+    },
+    "meaning_cap": {
+      "value": 0.05,
+      "status": "ASSUMED (policy)",
+      "source": "launched candidate must show a meaning-change rate below 5% (one-sided bound)"
+    },
+    "meaning_cert_alpha": {
+      "value": 0.05,
+      "status": "ASSUMED (policy)",
+      "source": "one-sided exact (Clopper-Pearson) level for the final meaning bound; was a two-sided 95% Wilson interval"
+    },
+    "n_adapter": {
+      "value": 100,
+      "status": "ASSUMED (allocation)",
+      "source": "adapter vs best prompt, items per language"
+    },
+    "adapter_noninferiority_margin": {
+      "value": 0.35,
+      "status": "ASSUMED (policy)",
+      "source": "adapter passes the cost-motivated gate unless the reviewer clearly prefers the prompt: Wilson lower bound of adapter share > 0.35"
+    },
+    "n_spot": {
+      "value": 60,
+      "status": "ASSUMED (allocation)",
+      "source": "fallback teacher spot-check, items per language"
+    },
+    "n_final_target": {
+      "value": 324,
+      "status": "ASSUMED (allocation)",
+      "source": "final evaluation items per language; 12 h for two languages at 60/h"
+    },
+    "power_target": {
+      "value": 0.8,
+      "status": "ASSUMED (policy)",
+      "source": "minimum planned probability that a candidate at the planning values passes the COMPLETE success metric (wins, meaning flags, repeat agreement, language/script) at the final n; planning uses the Bonferroni lower bound 1 - sum of the gates' failure probabilities, which needs no independence assumption (VER-012 V12-04). Revisions 2-3 applied it to the wins and meaning tests only. Tested per n, because whole-count thresholds make it saw-toothed (VER-011 D2)"
+    },
+    "repeat_agreement_min": {
+      "value": 0.75,
+      "status": "ASSUMED (policy)",
+      "source": "test-retest agreement on repeated items; below it the reviewer's judgments are not trusted and launch is deferred"
+    },
+    "cost_budget_concurrency_loss": {
+      "value": 0.1,
+      "status": "ASSUMED (product decision)",
+      "source": "largest acceptable loss of concurrent sequences at a typical request, measured with prefix caching on"
+    },
+    "capability_margin_points": {
+      "value": 2,
+      "status": "ASSUMED (policy)",
+      "source": "largest acceptable drop on a held-out non-style task set"
+    },
+    "launch_review_hours": {
+      "value": 1,
+      "status": "ASSUMED (allocation)",
+      "source": "reviewer time at the day-21 launch review"
+    },
+    "calibration_hours_schedule": {
+      "value": 3,
+      "status": "ASSUMED",
+      "source": "calibration in the schedule sensitivity (held fixed while the rate varies)"
+    },
+    "p_target": {
+      "value": 0.65,
+      "status": "ASSUMED effect size",
+      "source": "naturalness win rate a useful candidate is assumed to reach"
+    },
+    "q_target": {
+      "value": 0.02,
+      "status": "ASSUMED",
+      "source": "meaning-change rate a useful candidate is assumed to have"
+    },
+    "a100_memory_bytes": {
+      "value": 80000000000.0,
+      "status": "SOURCE-BACKED (S1 §1) / ASSUMED decimal unit",
+      "source": "NVIDIA A100 datasheet: '80GB HBM2e'; read as 80e9 bytes, the same decimal-GB convention as every memory estimate here (VER-011 D10)"
+    },
+    "a100_cuda_visible_bytes": {
+      "value": 85198045184,
+      "status": "SECONDARY SOURCE (not NVIDIA)",
+      "source": "deviceQuery output for 'NVIDIA A100-SXM4-80GB': 'Total amount of global memory: 81251 MBytes (85198045184 bytes)', https://gist.github.com/gengwg/3520df2ebf8872e5ee4818367e3a4122 (quoted in VER-011; not re-fetched by the lead)"
+    },
+    "memory_planning_margin_fraction": {
+      "value": 0.1,
+      "status": "ASSUMED (policy)",
+      "source": "an estimate 'fits' only if it leaves >= 10% of 80e9 B (8 GB): the estimates exclude CUDA context, cuBLAS workspace, allocator fragmentation and loss/optimizer temporaries, and use GPT-style activation constants (VER-011 D10)"
+    },
+    "chunked_loss_bytes_per_elem": {
+      "value": 2,
+      "status": "ASSUMED",
+      "source": "logits bytes per element when the loss is computed in chunks so only bf16 logits are held (the 'low' value of logits_bytes_per_elem); used for the chunked-loss alternatives in VER-011 D10/D11"
+    },
+    "language_script_min": {
+      "value": 0.99,
+      "status": "ASSUMED (policy)",
+      "source": "share of candidate replies in the requested language and script (automatic check, all six languages); the threshold was quoted in the memo without a source until VER-011 D12; holds only if the product rules out English words and Roman script"
+    },
+    "spot_check_deadline_day": {
+      "value": 10,
+      "status": "ASSUMED (policy)",
+      "source": "fallback teacher spot-check runs in week 2, before the day-10 adapter gate; 'by day 5' broke the 10 h weekly cap at 60/h (week 1 would hold 11.2 h) and fits only at >= 71/h (VER-011 D3)"
+    },
+    "repeat_agreement_plan": {
+      "value": 0.85,
+      "status": "ASSUMED (planning value)",
+      "source": "the reviewer's true test-retest agreement on blind repeats after calibration, used only to plan the evaluation; no source. Break-even for the 0.8 planning bound at 324 items is about 0.83 (C-CALC-007); day 1 gives a first estimate from 18 repeats"
+    },
+    "script_correct_plan": {
+      "value": 0.995,
+      "status": "ASSUMED (planning value)",
+      "source": "true share of candidate replies in the requested language and script, used only to plan; no source; depends on the open code-mixing decision"
+    },
+    "script_check_n": {
+      "value": 2000,
+      "status": "ASSUMED (allocation)",
+      "source": "replies per certified language checked automatically for language and script on day 19 (no reviewer hours; about 0.7M generated tokens at medium). Added in C-FIX-003: at 324 replies the 99% gate passed a 99.5%-correct candidate only 0.919 of the time (VER-012 V12-04)"
+    },
+    "repeat_rule": {
+      "value": "floor",
+      "status": "ASSUMED (convention)",
+      "source": "whole blind repeats per language = floor(n x dup / (1 - dup)), i.e. floor(n/9) at 10%; hours are charged on n/(1-dup) judgments (fractional repeats, conservative). The tier floors 53/44/26/22 hold under this convention only: rounding gives 43/h for two languages, and a freely chosen repeat count gives 52/41/21 (VER-013 F2, F4)"
+    },
+    "day1_first_language": {
+      "value": "hin",
+      "status": "ASSUMED (policy)",
+      "source": "language the reviewer judges first on day 1 and the language fixed in advance for the 22-25/h tier; chosen before any outcome is seen (VER-013 F7)"
+    },
+    "day1_second_language": {
+      "value": "kan",
+      "status": "ASSUMED (policy)",
+      "source": "screened on day 1 only if the rate measured on the first language's judgments reaches the one-language-both-screened minimum (26/h); the decision uses the rate, never the wins (VER-013 F7)"
+    }
+  }
+}

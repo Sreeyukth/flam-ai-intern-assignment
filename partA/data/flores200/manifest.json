@@ -1,0 +1,150 @@
+{
+ "dataset": "FLORES-200 (original NLLB release)",
+ "licence": "CC-BY-SA 4.0",
+ "source_url": "https://dl.fbaipublicfiles.com/nllb/flores200_dataset.tar.gz",
+ "split": "devtest",
+ "languages": [
+  "eng_Latn",
+  "hin_Deva",
+  "mar_Deva",
+  "ben_Beng",
+  "kan_Knda",
+  "tam_Taml",
+  "tel_Telu",
+  "mal_Mlym"
+ ],
+ "tarball": {
+  "path": "submission/partA/data/downloads/flores200_dataset.tar.gz",
+  "bytes": 25585843,
+  "sha256": "b8b0b76783024b85797e5cc75064eb83fc5288b41e9654dabc7be6ae944011f6"
+ },
+ "expected_count": 1012,
+ "expected_count_source": "HF dataset card facebook/flores@71abf77d (devtest num_examples: 1012); cross-checked against metadata_devtest.tsv row count",
+ "preprocessing": {
+  "raw": "none (tar member bytes)",
+  "working": "none (byte copy of raw; not committed, rebuild with --rebuild-working)",
+  "nfc": "unicodedata.normalize('NFC', line) per line; nothing else"
+ },
+ "tools": {
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "unicodedata_unidata_version": "15.0.0",
+  "regex": "2026.12.10"
+ },
+ "files": {
+  "raw/eng_Latn.devtest": {
+   "sha256": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+   "bytes": 133108,
+   "tar_member": "./flores200_dataset/devtest/eng_Latn.devtest"
+  },
+  "working/eng_Latn.devtest": {
+   "sha256": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+   "identical_to_raw": true
+  },
+  "nfc/eng_Latn.devtest": {
+   "sha256": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+   "identical_to_raw": true
+  },
+  "raw/hin_Deva.devtest": {
+   "sha256": "5f5fd39acadca29fb044a0398e81869e48f37de979df086f2fad4a7d1fd2d015",
+   "bytes": 338106,
+   "tar_member": "./flores200_dataset/devtest/hin_Deva.devtest"
+  },
+  "working/hin_Deva.devtest": {
+   "sha256": "5f5fd39acadca29fb044a0398e81869e48f37de979df086f2fad4a7d1fd2d015",
+   "identical_to_raw": true
+  },
+  "nfc/hin_Deva.devtest": {
+   "sha256": "2f872efb379a33e72d3ffeb8d2816fbd38fe812ebf207474299e26a9259f3ed7",
+   "identical_to_raw": false
+  },
+  "raw/mar_Deva.devtest": {
+   "sha256": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+   "bytes": 356724,
+   "tar_member": "./flores200_dataset/devtest/mar_Deva.devtest"
+  },
+  "working/mar_Deva.devtest": {
+   "sha256": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+   "identical_to_raw": true
+  },
+  "nfc/mar_Deva.devtest": {
+   "sha256": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+   "identical_to_raw": true
+  },
+  "raw/ben_Beng.devtest": {
+   "sha256": "6699aa77b4c93d520971868cd5ff06a1e3b5ddfde852da13337f5194bc23086f",
+   "bytes": 345694,
+   "tar_member": "./flores200_dataset/devtest/ben_Beng.devtest"
+  },
+  "working/ben_Beng.devtest": {
+   "sha256": "6699aa77b4c93d520971868cd5ff06a1e3b5ddfde852da13337f5194bc23086f",
+   "identical_to_raw": true
+  },
+  "nfc/ben_Beng.devtest": {
+   "sha256": "1a9eb2414d9a183d259dd8c025480759602fc3db49787accc5374c8edfacfecb",
+   "identical_to_raw": false
+  },
+  "raw/kan_Knda.devtest": {
+   "sha256": "58e8ed5ef79cfd9994e7d4010d22b5ce72c3559f0c8e988fbde11fa58a720cd8",
+   "bytes": 376492,
+   "tar_member": "./flores200_dataset/devtest/kan_Knda.devtest"
+  },
+  "working/kan_Knda.devtest": {
+   "sha256": "58e8ed5ef79cfd9994e7d4010d22b5ce72c3559f0c8e988fbde11fa58a720cd8",
+   "identical_to_raw": true
+  },
+  "nfc/kan_Knda.devtest": {
+   "sha256": "aebff045e84f7da1351e8d186e51875f2daa0c4dcc30d108e4c209b9c5e2df9d",
+   "identical_to_raw": false
+  },
+  "raw/tam_Taml.devtest": {
+   "sha256": "a18b26bf278e458f085c70173d6789d6108cb2e3346c81a1bd0f8aceb4ea30e4",
+   "bytes": 422653,
+   "tar_member": "./flores200_dataset/devtest/tam_Taml.devtest"
+  },
+  "working/tam_Taml.devtest": {
+   "sha256": "a18b26bf278e458f085c70173d6789d6108cb2e3346c81a1bd0f8aceb4ea30e4",
+   "identical_to_raw": true
+  },
+  "nfc/tam_Taml.devtest": {
+   "sha256": "374e127bb2406d2447fd12a48712d151febdd881cefd3a73c43a9e419a2ce07f",
+   "identical_to_raw": false
+  },
+  "raw/tel_Telu.devtest": {
+   "sha256": "2dc641b4fb69347efe4b0c0f2063372c643f20c664b41a1f4421b69ba2a06420",
+   "bytes": 354723,
+   "tar_member": "./flores200_dataset/devtest/tel_Telu.devtest"
+  },
+  "working/tel_Telu.devtest": {
+   "sha256": "2dc641b4fb69347efe4b0c0f2063372c643f20c664b41a1f4421b69ba2a06420",
+   "identical_to_raw": true
+  },
+  "nfc/tel_Telu.devtest": {
+   "sha256": "134074df4fd8922090ddb4219a98f04d1a4e15619431dd8e54582b61c7576065",
+   "identical_to_raw": false
+  },
+  "raw/mal_Mlym.devtest": {
+   "sha256": "fe08cf95fc451a0c462224539a7070695b7bf0b36d586679d33ae871e7b7dfb6",
+   "bytes": 412765,
+   "tar_member": "./flores200_dataset/devtest/mal_Mlym.devtest"
+  },
+  "working/mal_Mlym.devtest": {
+   "sha256": "fe08cf95fc451a0c462224539a7070695b7bf0b36d586679d33ae871e7b7dfb6",
+   "identical_to_raw": true
+  },
+  "nfc/mal_Mlym.devtest": {
+   "sha256": "b699f0c428a83c8a73acba53db32b2ffb72585a10a30dd5d6d95948bb2d53e98",
+   "identical_to_raw": false
+  },
+  "raw/metadata_devtest.tsv": {
+   "sha256": "8edac47f861fcf6b54dad2068c10ba8f741da8b8676861c6bc27fcd9f5483b36",
+   "bytes": 105761,
+   "tar_member": "./flores200_dataset/metadata_devtest.tsv"
+  },
+  "raw/README": {
+   "sha256": "a1b7eb3a097fd332fd541b563d9311c609f07f18b03ac7c0ca48e3cc9b6b937b",
+   "bytes": 285,
+   "tar_member": "./flores200_dataset/README"
+  }
+ }
+}

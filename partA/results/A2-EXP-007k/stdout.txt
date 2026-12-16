@@ -1,0 +1,7 @@
+tokenizer: hf:Qwen/Qwen2.5-0.5B-Instruct
+lang      fertility (tok/word)    tok/char
+------------------------------------------
+eng                       1.23       0.218
+hin                       4.47       0.947
+
+hin is 3.64x the fertility of eng (worse tokenization)

@@ -1,0 +1,47 @@
+{
+  "exp_id": "A3-EXP-004d-r3",
+  "note": "Mojibake scan re-run after escaping literal characters in the script (no logic change)",
+  "command": "submission/.venv/bin/python submission/partA/scripts/mojibake_check.py --spec submission/partA/config/a3_spec.json --corpus submission/partA/data/flores200 --bench submission/partA/results/A3-EXP-004a/bench/benchmark.json --out submission/partA/results/A3-EXP-004d-r3/mojibake",
+  "cwd": "~/starter_kit",
+  "started_utc": "2026-12-14T10:18:30+00:00",
+  "duration_s": 2.202,
+  "returncode": 0,
+  "launch_error": null,
+  "python": "3.12.11",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "packages": {
+    "numpy": "2.5.5",
+    "tiktoken": "0.14.0",
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentencepiece": "0.2.3",
+    "regex": "2026.12.10",
+    "huggingface_hub": "2.7.0",
+    "pytest": "9.2.0"
+  },
+  "env": {
+    "TIKTOKEN_CACHE_DIR": "submission/.cache/tiktoken",
+    "HF_HOME": null,
+    "PYTHONHASHSEED": null
+  },
+  "inputs_sha256": {
+    "submission/partA/config/a3_spec.json": "9757e60d2ac24ad62044d6f374ec928a459f0407fc24019afa657ef67d9a611c",
+    "submission/partA/scripts/mojibake_check.py": "813d601e99cc7cb12a191a4027996ac2a6c0b75d4dac6cdf534ad8296b1dfa5f",
+    "submission/partA/results/A3-EXP-004a/bench/benchmark.json": "14ab8607023a1a15c4ce24999cd8130080d1df8bb521b18c5d6ea65885001d7b"
+  },
+  "hashed_dirs": {
+    "submission/partA/data/flores200/raw": {
+      "README": "a1b7eb3a097fd332fd541b563d9311c609f07f18b03ac7c0ca48e3cc9b6b937b",
+      "ben_Beng.devtest": "6699aa77b4c93d520971868cd5ff06a1e3b5ddfde852da13337f5194bc23086f",
+      "eng_Latn.devtest": "612e9fbe87997617c0fa8fa8929654a4f49b728d96738112c2b86ef6a1d78d88",
+      "hin_Deva.devtest": "5f5fd39acadca29fb044a0398e81869e48f37de979df086f2fad4a7d1fd2d015",
+      "kan_Knda.devtest": "58e8ed5ef79cfd9994e7d4010d22b5ce72c3559f0c8e988fbde11fa58a720cd8",
+      "mal_Mlym.devtest": "fe08cf95fc451a0c462224539a7070695b7bf0b36d586679d33ae871e7b7dfb6",
+      "mar_Deva.devtest": "63d0d1bfdcfa7f8a1538c87cab65b0e5e010515529ed286b1f8b2a51cc62b99f",
+      "metadata_devtest.tsv": "8edac47f861fcf6b54dad2068c10ba8f741da8b8676861c6bc27fcd9f5483b36",
+      "tam_Taml.devtest": "a18b26bf278e458f085c70173d6789d6108cb2e3346c81a1bd0f8aceb4ea30e4",
+      "tel_Telu.devtest": "2dc641b4fb69347efe4b0c0f2063372c643f20c664b41a1f4421b69ba2a06420"
+    }
+  },
+  "redaction": "home directory replaced by '~' in run.json, stdout.txt and stderr.txt"
+}
